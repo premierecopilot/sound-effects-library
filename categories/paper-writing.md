@@ -1,6 +1,6 @@
 # Paper & Writing
 
-479 sounds.
+495 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -14,10 +14,13 @@
 | Brown Paper Parcel Rustle.mp3 | 2.0 s | A brown paper parcel set on bare floorboards with a rustle and light knock |
 | Cake Box Tissue Opening.mp3 | 3.0 s | A cardboard box opens and tissue paper crinkles as it settles |
 | Cardboard Banner Snap Board.mp3 | 2.0 s | A stiff cardboard banner slides across and snaps crisply into place on a wooden board |
+| Cardboard Box Concrete Drag.mp3 | 2.0 s | A soft cardboard box is dragged slowly across a gritty concrete floor |
 | Cardboard Box Crushing Crumple.mp3 | 3.5 s | Cardboard box slowly crushed under weight, descending crumple of collapsing wood fibre |
 | Cardboard Box Floor Set.mp3 | 2.2 s | Cardboard box lifted and set down on hard concrete, with papery texture |
 | Cardboard Box Knuckle Tap.mp3 | 2.0 s | A hollow cardboard box is knocked once with a knuckle, resonating dryly |
 | Cardboard Box Lid Lift.mp3 | 2.0 s | A cardboard box lid lifted and set down on a wooden floor with a hollow slide |
+| Cardboard Box Lid Snap.mp3 | 1.5 s | Thick cardboard box lid snapping shut on a wooden floor |
+| Cardboard Box Lift Scrape.mp3 | 2.0 s | Cardboard takeout box is lifted off a plastic tray with a soft scrape |
 | Cardboard Box Nudge Scrape.mp3 | 2.0 s | A short hollow scrape of cardboard sliding across a wooden table |
 | Cardboard Box QR Beep.mp3 | 2.0 s | A papery cardboard tap is followed by a short clean scanner beep |
 | Cardboard Box Scrape.mp3 | 3.0 s | Soft cardboard box scraping and settling under a light foot |
@@ -25,10 +28,12 @@
 | Cardboard Box Set Down.mp3 | 2.0 s | A cardboard carton is placed firmly on a stone counter with a solid low-mid thump |
 | Cardboard Box Slam Hit.mp3 | 3.0 s | Corrugated cardboard box slams down with a dense, controlled sub thump |
 | Cardboard Box Tap.mp3 | 2.5 s | Rubber mallet tapping a cardboard box with a papery hollow thump |
+| Cardboard Box Tray Scrape.mp3 | 2.0 s | Cardboard takeout box slides across a plastic tray with a soft gritty scrape |
 | Cardboard Box Wooden Settle.mp3 | 2.0 s | A cardboard box settling onto a wooden tabletop with a soft thump |
 | Cardboard Boxes Shifting Softly.mp3 | 3.0 s | Dry cardboard boxes sliding on metal shelving with light plastic wrap rustle nearby |
 | Cardboard Boxes Thump.mp3 | 3.0 s | Cardboard boxes set down on a wooden floor with a soft thump |
 | Cardboard Card Snap.mp3 | 2.0 s | A thin cardboard card flips quickly and snaps sharply onto a corkboard |
+| Cardboard Carton Fold Close.mp3 | 2.0 s | A cardboard food carton lid folds closed with stiff board flex and light paper rustle |
 | Cardboard Cup Lid Crinkle.mp3 | 2.0 s | Paper cup lid pressed onto cardboard cup, soft crinkle and light plastic tick |
 | Cardboard Cup Sleeve Lift.mp3 | 2.5 s | A cardboard cup sleeve is lifted from a carton with paper rustle and gentle edge taps |
 | Cardboard Cups Nudged Table.mp3 | 2.0 s | Stacked cardboard cups get nudged on a wooden table with a dry paper knock and scuff |
@@ -71,7 +76,9 @@
 | Hand Rummaging Cardboard Box.mp3 | 2.0 s | Delicate wrapper rustle and fingertip shuffling inside a paperboard box |
 | Hands Resting On Cardboard.mp3 | 2.0 s | Soft palms resting on cardboard with faint paper texture and low body |
 | Light Cardboard Desk Swish.mp3 | 3.0 s | Light cardboard slides quickly across a glossy desk, accelerating to a clean peak |
+| Loose Fries Carton Shake.mp3 | 2.5 s | Crisp fries shift and tap inside a stiff cardboard carton when it is gently shaken |
 | Metal Seal Cardboard Strike.mp3 | 2.8 s | A heavy metal seal strikes thick cardboard over a wooden table with a crisp impact |
+| Paper Bag Crinkle Fold.mp3 | 2.0 s | A paper bag top is folded over and crinkled softly on a plastic surface |
 | Paper Bag Floor Drag.mp3 | 3.0 s | A paper gift bag is dragged roughly across a wooden floor with crinkling tissue |
 | Paper Bag Release Crinkle.mp3 | 2.0 s | Fingers letting go of a paper bag with a small settling crinkle |
 | Paper Bags Shifting Crinkle.mp3 | 2.0 s | Paper bags shifting and crinkling inside a cardboard delivery box |
@@ -89,6 +96,7 @@
 | Sachet Contents Into Bowl.mp3 | 3.2 s | Contents from two sachets emptied into a bowl, granular pour with paper crinkle |
 | Salt Sachet Shake Down.mp3 | 3.0 s | A small salt sachet shaken then set down on a table, granular paper texture |
 | Snack Box Panel Creak.mp3 | 2.0 s | Large cardboard box handled with muted panel flex and a small paperboard creak |
+| Soft Cardboard Box Slide.mp3 | 2.5 s | A cardboard box slides across a wooden shelf and settles with a dry papery texture |
 | Stiff Cardboard Folder Lift.mp3 | 1.8 s | Fingers lift a stiff cardboard folder from a wooden desk, with a brief flex |
 | Wooden Floor Creak Box.mp3 | 2.5 s | Soft floorboard creaks, then a cardboard box lid lifts with dry paper rustle |
 
@@ -96,6 +104,7 @@
 
 | File | Duration | Description |
 |---|---|---|
+| Adhesive Tape Tear Stick.mp3 | 2.0 s | Strip of adhesive tape torn slowly from a roll and pressed onto rough surface |
 | Brass Seal Paper Stamp.mp3 | 2.8 s | A brass seal presses onto thick paper over a hardwood desk with a crisp, dense stamp |
 | Card Slides Leather Wallet.mp3 | 2.0 s | A thin card slides into a leather wallet with quiet papery friction |
 | Card Swish Glass Breath.mp3 | 1.8 s | A thin paper card slides quickly over smooth glass, breathy and airy |
@@ -123,6 +132,7 @@
 | Paper Name Cards Flicking.mp3 | 2.5 s | Stiff cardstock name cards flicked and shuffled on a wooden table |
 | Paper Photo Clip Flutter.mp3 | 3.0 s | Soft papery flutter and a small metal clip tick from a hanging photo |
 | Plastic Lid Peel Pop.mp3 | 3.0 s | Sticky plastic lid peels back slowly, ending in a soft pop and gentle release |
+| Plastic Strip Tiny Tick.mp3 | 1.5 s | A thin plastic strip settles against a hard plate with a tiny flexing tick |
 | Price Sticker Peel.mp3 | 2.5 s | Adhesive sticker tearing slowly with a soft paper flick at the end |
 | Price Tag Click.mp3 | 3.0 s | Small price tag swinging and clicking against a clothing rack in a shop |
 | Rubber Stamp Click.mp3 | 2.0 s | A rubber stamp presses firmly onto a thick paper pad with a crisp click |
@@ -163,6 +173,8 @@
 | Felt Pad Stone Lift.mp3 | 2.0 s | A soft felt pad lifts from a stone table with a faint rustle |
 | Metal Clip Leather Snap.mp3 | 1.2 s | A small metal clip snaps shut on a leather folder with a bright tight attack |
 | Oak Sign Knock Paper.mp3 | 2.0 s | A dry knock on aged oak planks followed by a soft paper rustle |
+| Plastic Strip Friction Scrape.mp3 | 2.5 s | A flexible plastic strip is dragged slowly across a textured black plate |
+| Plastic Tool Gentle Tap.mp3 | 2.0 s | A blue plastic tool presses a thin yellow plastic strip onto a hard plate |
 | Scurrying Debris On Ceiling.mp3 | 3.0 s | Small dry debris scurrying quickly across plasterboard with rapid soft ticks |
 | Tape Stop Descending Whine.mp3 | 3.0 s | A tape machine motor whining down in pitch and cutting off sharply |
 | Vinyl Record Flip Crackle.mp3 | 2.2 s | A felt slipmat record flip with warm plastic crackle and a muted needle drop |
@@ -264,6 +276,7 @@
 | Photo Page Turn.mp3 | 2.0 s | Delicate paper and cloth rustle of a photo being picked up and turned |
 | Pop And Page Flip.mp3 | 1.5 s | A small rounded pop is followed by a light papery page flip |
 | Quick Paper Flip Crinkle.mp3 | 2.5 s | Paper flips over quickly with a bright attack and light crinkling tail |
+| Quick Paper Notebook Flip.mp3 | 2.0 s | Paper notebook pages flip quickly and snap shut on a desk |
 | Quick Paper Page Flip.mp3 | 3.0 s | Crisp paper pages riffling quickly under a thumb on a desk |
 | Quick Paper Shuffle Riffle.mp3 | 3.0 s | Thin documents quickly riffled on a wooden desk with crisp papery attack |
 | Script Pages Flipping.mp3 | 4.0 s | Two or three crisp paper flips with light rustle settle onto a wooden desk |
@@ -379,12 +392,14 @@
 
 | File | Duration | Description |
 |---|---|---|
+| Banknote Bundle Shuffle.mp3 | 2.5 s | Thick banded paper currency bundles shuffled and fanned across a rough wooden table |
 | Banknote Envelope Slide.mp3 | 2.5 s | Thick envelope of banknotes pulled from a pocket and slid across a table |
 | Banknotes Quickly Counted.mp3 | 3.0 s | Stack of paper banknotes quickly counted and flicked between fingers on a wooden desk |
 | Cardboard Folder Glass Slide.mp3 | 2.5 s | A cardboard folder slides smoothly across glass and ends in a soft stop |
 | Cardboard Folder Lift Rustle.mp3 | 2.5 s | Stiff cardboard folder lifted from a desk with a thin paper rustle |
 | Cardboard Folder Page Flutter.mp3 | 3.0 s | Loose papers flipped open inside a thin cardboard folder on a wooden desk |
 | Cardboard Folder Paper Rustle.mp3 | 2.5 s | Thick cardboard folder set on a wooden workbench, stiff paper sheets rustling softly |
+| Cardboard Folder Snap.mp3 | 3.0 s | Cardboard folder snapped shut on a steel desk in a small office |
 | Cardboard Folder Swish Pass.mp3 | 4.5 s | A cardboard folder sweeps across a glass table in one accelerating whoosh |
 | Cardboard Tube Paper Rustle.mp3 | 2.5 s | A rolled cardboard tube is pulled quickly through thin paper with a rustling sweep |
 | Cardstock Wiggle Cloth Shuffle.mp3 | 3.0 s | Stiff paper signs wiggling against soft fabric as a small group shifts together |
@@ -417,6 +432,7 @@
 | Glossy Paper Pamphlet Slide.mp3 | 2.0 s | Glossy cardstock pamphlet slid off a table with a quick papery flick |
 | Heavy Paper Crease Fold.mp3 | 2.0 s | A sheet of heavy paper folded in thirds with a dry crisp crease and fiber slide |
 | Knuckle Tap Manila Folder.mp3 | 2.0 s | A soft knuckle taps a closed manila folder resting on a wooden desk |
+| Kraft Paper Chicken Wrap.mp3 | 2.5 s | A crispy fried chicken piece is lifted from thick kraft paper that folds and rustles softly |
 | Kraft Paper Tape Scissors.mp3 | 5.0 s | Kraft paper crinkles, tape tears and presses, and scissors snip on a wooden table |
 | Large Hand Fan Snap.mp3 | 2.0 s | Woven paper fan snapped open with a crisp airy whoosh and firm snap |
 | Leaflet Paper Crackle.mp3 | 2.0 s | Thin cardboard leaflet unfolded slowly on a smooth matte desk, dry crackle |

@@ -1,6 +1,6 @@
 # Cloth & Body Moves
 
-606 sounds.
+615 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -19,6 +19,7 @@
 | Basket Handle Handover.mp3 | 2.0 s | Woven basket fabric rustling with light wooden handle contact and a short tail |
 | Batting Glove Snap.mp3 | 1.5 s | A batting glove snaps sharply against a leather strap with a tight fabric crack |
 | Beekeeper Hive Handling.mp3 | 3.0 s | Protective suit fabric shifts while wooden hive boxes are handled gently nearby |
+| Black Cloth Rustle Pull.mp3 | 2.5 s | Black fabric dragged over a hard surface with soft rustle and a plastic clip |
 | Black Fabric Shake Rustle.mp3 | 2.5 s | Thick black fabric shaken and smoothed over a wooden table with soft rustling |
 | Blanket Pulled Shaken Rustle.mp3 | 2.0 s | Grey cotton blanket pulled and shaken over a mattress with fabric rustle |
 | Blanket Smooth Fabric Rustle.mp3 | 2.0 s | Grey cotton blanket smoothed across a mattress with soft fabric rustle |
@@ -46,6 +47,7 @@
 | Cloth Brush Phone Lift.mp3 | 2.5 s | Fabric brushes a wooden desk, then a phone is gently lifted away |
 | Cloth Curtain Descending Whoosh.mp3 | 5.0 s | Long cloth curtain falling gently to a wooden floor with a fading airy whoosh |
 | Cloth Curtain Drawn.mp3 | 5.0 s | Heavy cloth curtain drawn quickly across a wooden rail settles with a gentle arrival |
+| Cloth Curtain Snap Rattle.mp3 | 1.5 s | A cloth curtain snaps shut along a metal rail with a quick rattle |
 | Cloth Doll Snatched Grab.mp3 | 1.5 s | Cloth doll snatched from a hand with a sharp fabric rustle |
 | Cloth Drag Floor Whoosh.mp3 | 3.0 s | Cloth fabric dragged across a wooden floor, accelerating then fading away |
 | Cloth Drape Damp Thud.mp3 | 2.5 s | Heavy cloth drape falling onto a wet stone floor with a soft damp thud |
@@ -142,6 +144,9 @@
 | Face Mask Unfold Pressed.mp3 | 6.0 s | A face mask unfolds and presses onto skin with moist fabric and light peel |
 | Falcon Glove Feather Rustle.mp3 | 3.0 s | Soft leather glove and feathers rustling as a bird shifts on a hand |
 | Falling Cloth Banner Swoosh.mp3 | 4.0 s | A wide cloth banner drops through air with a slowing pitch and soft hollow settle |
+| Fast Silk Whoosh 02.mp3 | 3.5 s | Heavy silk drawn quickly across a polished wooden table, building to a sharp peak |
+| Fast Silk Whoosh 03.mp3 | 4.0 s | Heavy silk drawn quickly across a polished wooden table, building to a sharp peak |
+| Fast Silk Whoosh.mp3 | 3.5 s | Heavy silk drawn quickly across a polished wooden table, building to a sharp peak |
 | Feather Pillows Headboard Push.mp3 | 2.5 s | A stack of feather pillows is pushed against a wooden headboard with a dull rustle |
 | Felt Tap Accent.mp3 | 2.5 s | A muted felt tap on fabric with a rounded wooden tone |
 | Fingers Inspecting Cotton Stitching.mp3 | 2.5 s | Delicate cotton rustling under fingers with small crisp touches |
@@ -205,6 +210,7 @@
 | Muffled Canvas Wall Slap.mp3 | 2.5 s | A thick canvas jacket slaps against a padded wall with a soft muffled thud |
 | Neoprene Sleeve Smoothing Squeak.mp3 | 2.0 s | A neoprene wetsuit sleeve is smoothed and tugged over a forearm with rubbery squeaks |
 | Nylon Bibs Rustling.mp3 | 2.0 s | Several loose nylon bibs rustle together as a close group shifts softly |
+| Nylon Flag Snap Flutter.mp3 | 2.5 s | A large nylon flag snaps once in steady wind, fabric fluttering with a soft tail outdoors |
 | Nylon Trouser Swish.mp3 | 2.5 s | Technical nylon trousers swish and flutter as they are shaken |
 | Old Stuffed Doll Creak.mp3 | 2.5 s | An old stuffed cloth doll is lifted and lowered slowly with fabric creaks |
 | Padded Cloth Thump.mp3 | 2.0 s | Gentle cloth swish followed by a soft padded thump landing on a frame |
@@ -316,6 +322,7 @@
 | Wing Spar Deep Groan.mp3 | 3.0 s | Stretched fabric and lines flexing with one deep resonant groan |
 | Woody Cloth Swish Impact.mp3 | 3.0 s | Bright riser swish flipping into a soft dry woody hit with airy cloth |
 | Wool Blanket Floor Drop.mp3 | 3.2 s | A heavy wool blanket drops softly onto a thick wooden floor with a muted attack |
+| Wool Blanket Shake Open.mp3 | 4.0 s | A thick wool blanket is shaken open in a wide room, rising and arriving with a clean peak |
 | Wool Cloak Ground Settle.mp3 | 2.5 s | Heavy wool cloak fabric shifts and falls softly as a figure lowers onto packed earth |
 | Wool Cloth Doorframe Swish.mp3 | 2.0 s | Heavy wool cloth is pulled across a wooden doorframe, ending with a brief wood knock |
 | Wool Cloth Folding.mp3 | 2.5 s | Heavy wool cloth gathered and folded slowly over a wooden table |
@@ -577,6 +584,7 @@
 | Reverse Leather Strap Swell.mp3 | 5.0 s | A soft leather strap drags slowly across wood, swelling into a crisp arrival |
 | Seated Man Shift.mp3 | 1.5 s | A seated man shifts slightly, clothing brushing and a chair creaking softly |
 | Soft Cloth Leather Rustle.mp3 | 2.0 s | Cloth rubs against leather with a dry natural friction and light rustle |
+| Soft Leather Desk Brush.mp3 | 2.0 s | A soft leather glove slowly brushes across a smooth wooden desk surface |
 | Suede Jacket Reverse Whoosh.mp3 | 3.0 s | Suede jacket is lifted through air in a reverse whoosh that slows to rest |
 | Wet Hide Tearing.mp3 | 3.0 s | Heavy wet animal pelt is pulled taut and torn once, dense fibrous body with a short dry tail |
 
@@ -590,6 +598,7 @@
 | Foam Pad Frame Thud.mp3 | 2.0 s | Dense foam padding presses against metal with a muted soft fibrous thud |
 | Hemp Rope Cut Falling.mp3 | 2.5 s | Thick hemp rope cut and falling slack onto dusty ground |
 | Light Head Turn Whoosh.mp3 | 1.0 s | A brief air whoosh with faint cloth rustle as a head turns |
+| Metal Pot Set Down.mp3 | 2.0 s | A small metal pot placed on a wooden counter while cloth rustles nearby |
 | Metal Railing Rattle.mp3 | 2.0 s | A hand runs along a metal mesh railing, producing a light metallic rattle |
 | Mic Stand Metal Flex.mp3 | 2.0 s | Light metal stand flexes with a tiny click and dry metallic midrange |
 | Monofilament Line Ping.mp3 | 1.8 s | A thin nylon thread pulled taut and released, giving a bright short ping |

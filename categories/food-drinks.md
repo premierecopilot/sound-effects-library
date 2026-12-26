@@ -1,6 +1,6 @@
 # Food & Drinks
 
-376 sounds.
+380 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -21,6 +21,7 @@
 | Chocolate Ribbon Snap.mp3 | 1.5 s | A brittle chocolate ribbon snaps in half with a crisp, sharp click |
 | Crisp Apple Bite Pop.mp3 | 3.0 s | A crisp, juicy apple crunch with rounded pop attack and fresh tail |
 | Crisp Apple Bite Snap.mp3 | 2.0 s | Firm juicy apple flesh breaks with a wet fibrous snap |
+| Crisp Fried Chicken Bite.mp3 | 2.0 s | A teeth bite fractures a thin breaded chicken crust with a bright crackling crunch |
 | Crisp Pasta Snap.mp3 | 1.5 s | A dry brittle pasta fracture with a short, clean snapping sound |
 | Crisp Taco Crunch Chewing.mp3 | 4.0 s | One crisp taco shell crunch followed by relaxed moist chewing |
 | Crispy Taco Shell Shatter.mp3 | 2.5 s | Fried taco shell shatters with layered brittle crackle and tiny room |
@@ -185,6 +186,7 @@
 | Glass Bottle Metal Clink.mp3 | 2.0 s | Glass bottle set down on a metal table with a light clink |
 | Glass Bowl Fruit Stirring.mp3 | 3.0 s | Fresh fruit lightly stirs in a glass bowl with a crisp resonant ring |
 | Gloved Hand Fry Clicks.mp3 | 3.0 s | Gloved fingers arrange fries with light scraping and delicate clicks on ceramic |
+| Heavy Lid Thud.mp3 | 3.0 s | A cast iron pan lid set down onto a thick wooden table, dense and dry |
 | Knife Placed Steel Counter.mp3 | 2.0 s | Chef's knife set down on stainless steel with bright metallic contact and quick decay |
 | Ladle Drip Splash.mp3 | 2.0 s | Metal ladle lifted from liquid, dripping and splashing back into the broth |
 | Ladle Plop Broth Bowl.mp3 | 2.0 s | Wooden ladle lowered into a deep ceramic bowl with a soft liquid plop |
@@ -231,6 +233,7 @@
 | Sauce Pouring Into Steel.mp3 | 3.0 s | Thick sauce pours from a ladle, splashing wetly against steel |
 | Sausage Fries Paper Rustle.mp3 | 2.5 s | A crisp paper rustle and light ceramic touch as fries are set down |
 | Silicone Brush Stroke.mp3 | 3.0 s | A silicone brush drags across a stainless tray with a soft rubbery stroke |
+| Silver Cutlery Chime.mp3 | 2.5 s | Silverware laid gently on a linen-covered wooden table in a dining room |
 | Sleeved Hand Lifting Roll.mp3 | 2.0 s | A fabric sleeve brushing a bread tray as a roll is lifted |
 | Spatula Scrape Griddle.mp3 | 2.0 s | A soft spatula scrapes across a hot iron griddle with muted metal contact |
 | Spoon Bowl Tap.mp3 | 2.8 s | A metal spoon taps a ceramic bowl with a clean resonant ring |
@@ -409,6 +412,7 @@
 | Rising Metallic Lid Riser.mp3 | 5.0 s | Smooth rising metallic hum ending in a lid seating on steel |
 | Sausage Slices Dense Thud.mp3 | 2.0 s | A soft dense thud with a subtle juicy squish as sausage slices land |
 | Soft Grape Cluster Shift.mp3 | 2.0 s | Soft, squishy grapes roll gently against each other in a cluster |
+| Soft Plastic Bottle Squeeze.mp3 | 1.5 s | A soft plastic bottle is squeezed and set down on a hard table |
 | Sorting Dates Table.mp3 | 3.0 s | Careful hands sort sticky dates across a metal table with faint taps |
 | Tamper Press Metal Thud.mp3 | 2.5 s | Firm press onto coffee grounds with a solid dull thud and metal contact |
 | Tomatoes Settling Thud.mp3 | 2.0 s | Ripe tomatoes settle softly onto a wooden surface with a dense thud |

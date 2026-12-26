@@ -1,6 +1,6 @@
 # Sports & Games
 
-127 sounds.
+128 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -91,6 +91,7 @@
 | Racket Grip Tightening.mp3 | 1.6 s | A hand slowly tightens a carbon racket grip with dry plastic and rubber friction |
 | Racket Mid-Air Boom.mp3 | 2.5 s | Aggressive racket strikes a airborne ball with metallic crack and resonant boom |
 | Rubber Paddle Ball Slap.mp3 | 2.5 s | A flexible rubber paddle slaps a solid rubber ball with a bright snap |
+| Sharp Wood Tile Tap.mp3 | 2.5 s | A wooden cue stick taps once against a hard tile floor in a dry space |
 | Snapping Foam Paddle Hit.mp3 | 2.5 s | A hard foam paddle smacks a stiff leather target with a crisp snap |
 | Tennis String Snap Ping.mp3 | 2.5 s | Racket strings snap a tennis ball with crisp bright ping and short tail |
 | Willow Bat Crack.mp3 | 2.5 s | A bright cricket bat strikes a leather ball with a crisp willow crack |

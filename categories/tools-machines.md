@@ -1,6 +1,6 @@
 # Tools & Machines
 
-467 sounds.
+478 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -23,6 +23,7 @@
 | Camera Rig Adjustment Clicks.mp3 | 5.0 s | Soft mechanical clicks and a light metal touch as equipment is adjusted |
 | Carnival Prize Wheel Spin.mp3 | 4.0 s | Plastic ticks clicking over a smooth humming wheel slowing as it spins |
 | Carnival Wheel Ticking Spin.mp3 | 4.0 s | Rhythmic plastic clicks over a smooth rotating hum from a prize wheel |
+| Cash Counting Machine Ticks.mp3 | 3.0 s | Mechanical banknote counter feeding paper through rollers with rapid ticks |
 | Circular Metal Lock Turn.mp3 | 3.0 s | Heavy circular metal lock turning with oiled steel pins and a soft clunk |
 | Clockwork Ticking Rhythm.mp3 | 4.0 s | Steady metered clockwork clicks and small wooden levers ticking in a dry close room |
 | Clockwork Toy Motor Whirr.mp3 | 3.0 s | Small clockwork toy motor whirring briefly with plastic gear ticks |
@@ -67,6 +68,7 @@
 | Turntable Gear Grind.mp3 | 6.0 s | Heavy motorised platform rotating slowly with steel gears and bearings grinding smoothly |
 | Two Metallic Clock Ticks.mp3 | 2.0 s | Two precise metallic clock ticks with a small resonant body and dry close space |
 | Ultrasonic Scaler Ticking.mp3 | 4.0 s | Fine high ticking against enamel with soft watery spray and small metal body |
+| Vault Bolt Ratchet Clack.mp3 | 2.5 s | Heavy steel bolt drawn back with rough ratchet grind and solid mechanical clack |
 | VHS Cassette Deck Clunk.mp3 | 4.5 s | A plastic cassette clunks into a deck as plastic gears whir and a reel spins softly |
 | Vintage Film Camera Whir.mp3 | 3.0 s | Old wooden film camera motor whirring with turning reel and clicking gears |
 | Watch Dial Ratchet Clicks.mp3 | 4.0 s | Finely machined ratchet clicks turn smoothly over a soft bearing texture |
@@ -130,6 +132,10 @@
 | Scissors Cut Through Felt.mp3 | 1.8 s | Sharp scissors cut cleanly through thick felt with a crisp double snip |
 | Scissors Cutting Ribbon.mp3 | 2.0 s | Close scissors snip cleanly through taut ribbon, followed by a soft fabric release |
 | Scissors Snipping Thick Fabric.mp3 | 3.0 s | Stainless steel scissors snipping slowly through thick cotton fabric with crisp metallic attack |
+| Screwdriver Metal Plate Thud.mp3 | 3.0 s | A screwdriver handle strikes a metal plate with a short dull metallic thud |
+| Screwdriver Ratchet Clicks.mp3 | 2.5 s | A screwdriver ratchets on a steel screw, producing quick repeated metallic clicks |
+| Screwdriver Steel Screw Grind.mp3 | 3.0 s | A hand screwdriver turns slowly into a steel screw with a steady grinding rotation |
+| Screwdriver Tip Gritty Click.mp3 | 2.0 s | A metal screwdriver tip scrapes and catches on a steel screw head with a click |
 | Screwdriver Tip Tick.mp3 | 2.0 s | A small metal screwdriver tip sets down on a tabletop with a clean tick |
 | Sharp Metal Tool Tick.mp3 | 1.0 s | A metal tool ticks sharply against a bicycle frame with a tiny ring |
 | Shovel Biting Mud.mp3 | 4.0 s | Shovel blade bites wet mud and soil with a gritty metallic scrape |
@@ -225,6 +231,7 @@
 | Heavy Iron Chain Settle.mp3 | 2.0 s | A heavy iron chain settles once against a dark metal cleat nearby |
 | Heavy Iron Dumbbell Clang.mp3 | 3.0 s | Clanging iron plates strike rubber gym flooring with a short metallic tail |
 | Heavy Machine Padded Thunk.mp3 | 4.5 s | Padded seat contact and steel frame resonance with a dense low thunk |
+| Heavy Metal Clamp Thud.mp3 | 3.0 s | A solid aluminium clamp drops onto a rigid metal frame with one firm ring |
 | Heavy Metal Gate Clang.mp3 | 2.5 s | Heavy metal gate swinging shut slowly on its hinge with a resonant clang |
 | Heavy Metal Gate Rolling.mp3 | 3.0 s | Large steel gate rolling along a track, guide wheel clicks and heavy metal rumble |
 | Heavy Metal Ramp Scrape.mp3 | 3.0 s | Aluminium plate dragged across steel with a dull scrape and rubber rumble |
@@ -340,6 +347,7 @@
 | Compact Generator Putter Idle.mp3 | 6.0 s | Low rhythmic engine putter with warm metallic body and faint panel vibration |
 | Compact Pump Spin Up.mp3 | 3.0 s | A compact cast iron pump motor spins up with a soft electronic whine |
 | Conveyor Belt Steel Rollers.mp3 | 4.0 s | A rubber conveyor belt rolls over steel rollers with rhythmic ticks and a low hum |
+| Deep Industrial Motor Hum.mp3 | 4.0 s | A heavy electric motor starts up with humming copper windings and meshing gear teeth |
 | Diesel Machinery Pass By.mp3 | 5.0 s | Heavy diesel growl swells and passes across open air |
 | Diesel Paver Chug Rattle.mp3 | 4.0 s | Heavy diesel paving machine with rhythmic engine chug, metallic rattles and hydraulic hiss |
 | Distant Excavator Idle Rumble.mp3 | 4.0 s | Low diesel rumble of a distant excavator idling with slow mechanical rhythm |
@@ -375,6 +383,7 @@
 | Rowing Flywheel Whoosh Build.mp3 | 4.0 s | A rowing machine flywheel accelerating from slow spin to a fast rush |
 | Rusty Engine Knock Thuds.mp3 | 3.0 s | Three irregular metallic thuds of a rusty engine rod bearing in a dry garage |
 | Seat Motor Servo Chirp.mp3 | 3.0 s | A soft electric motor whirs with a small servo tick and cushion air |
+| Sewing Machine Needle Tick.mp3 | 1.5 s | A quick mechanical tick of a sewing needle on a metal plate, with light fabric rustle |
 | Sewing Machine Stitch Ticks.mp3 | 6.0 s | Rhythmic mechanical needle ticks and soft fabric pull from a sewing machine |
 | Slow Ceiling Fan Whirr.mp3 | 4.0 s | Slow wooden ceiling fan blades turning on a steel rod with soft rhythmic whirr |
 | Small Generator Rotor Hum.mp3 | 5.0 s | Smooth low rotor tone with faint metallic rattle from a small quiet generator |
@@ -435,6 +444,7 @@
 | Rubber Mat Friction Scrape.mp3 | 2.5 s | A heavy rubber mat drags across a hard floor, ending in a soft thump |
 | Small Chain Links Jingle.mp3 | 2.0 s | Small metal chain links picked up and dropped once, producing a thin bright jingle |
 | Soft Dumbbell Weight Shift.mp3 | 1.5 s | Weight shifting in a hand with a small steel click and rubber grip creak |
+| Soft Metal Latch Click.mp3 | 2.0 s | A small metal bracket clicks firmly into place on a frame |
 | Soft Metal Rattle Settle.mp3 | 2.0 s | Faint rattling metal object settling briefly onto a close dry surface |
 | Soft Plastic Object Tapping.mp3 | 4.0 s | A colorful plastic circular object lightly tapped and rotated in hands, dry clicks |
 | Soft Wooden Scale Clicks.mp3 | 2.0 s | Two soft wooden clicks settle a balancing scale into equilibrium in a small room |
@@ -466,6 +476,7 @@
 | Circular Saw Chain-Link Cutting.mp3 | 6.0 s | A circular saw grinds metal on metal as it cuts through chain-link fence |
 | Coffee Bean Grinder Motor.mp3 | 3.0 s | Coffee beans grinding with granular texture and steady motor hum |
 | Construction Hammer Drill Riser.mp3 | 8.0 s | Hammer strikes and concrete drilling accelerate into a tight resonant masonry peak outdoors |
+| Cordless Drill Screw Bite.mp3 | 4.0 s | A cordless drill whirs as it drives a steel screw into a metal bracket |
 | Deep Chainsaw Log Groove.mp3 | 5.0 s | Sustained chainsaw engine growl cutting through a log with dense splitting wood |
 | Dental Handpiece Spin Up.mp3 | 4.0 s | A small metal dental drill spinning up with a steady mechanical whine |
 | Dusty Sander Grind.mp3 | 3.0 s | Gritty sander grinding with faint fine dust particles falling nearby |

@@ -1,6 +1,6 @@
 # Weapons & Fights
 
-121 sounds.
+122 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -118,6 +118,7 @@
 | Hand Slap Tree Stump.mp3 | 2.5 s | Dry woody smack on a freshly cut stump with a hollow resonant body |
 | Heavy Body Slam Pavement.mp3 | 4.0 s | A heavy cloth-and-gear body hits pavement with a dusty, blunt, layered thud |
 | Heavy Kick Pad Impact.mp3 | 3.5 s | A padded shin guard kicks a thick leather strike pad with a heavy smack |
+| Hollow Wooden Paddle Slap.mp3 | 1.5 s | A stiff hollow wooden paddle slapped once onto thick leather with a short tail |
 | Leather Boxing Mitt Punch.mp3 | 2.0 s | Sharp punch landing on a padded leather mitt with a tight thump |
 | Leather Glove Pad Thud.mp3 | 3.0 s | A dense leather glove lands on a punching pad with a deep muffled thud |
 | Leather Kick Pad Hit.mp3 | 3.0 s | Heavy leather kick pad struck by a sparring boot, punchy mid crack |

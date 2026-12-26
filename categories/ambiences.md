@@ -1,6 +1,6 @@
 # Ambiences
 
-657 sounds.
+658 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -205,6 +205,7 @@
 | High Rpm Engine Drone.mp3 | 8.0 s | A tense, low mechanical hum of a cockpit engine running at high speed |
 | Hospital Delivery Room Hum.mp3 | 10.0 s | Sterile air hum with a faint distant monitor tone fading into stillness |
 | Idle Motorcycle Engine Pulse.mp3 | 10.0 s | Warm motorcycle engine idles with a steady thumping exhaust pulse |
+| Idle Printer Hum Loop.mp3 | 10.0 s | A desktop 3D printer idles with a soft stepper motor hum and fan drone |
 | Idling Car Driving Away.mp3 | 10.0 s | A dark car engine idles then slowly drives away into the night |
 | Idling Diesel Excavator Chug.mp3 | 10.0 s | A diesel excavator engine idles with a low rhythmic chug and faint hydraulic hiss |
 | Idling Loader Engine Chug.mp3 | 10.0 s | A close diesel loader engine idles with low chugging exhaust pulses and metallic rattles |

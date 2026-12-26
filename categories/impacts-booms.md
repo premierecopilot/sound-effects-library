@@ -1,6 +1,6 @@
 # Impacts & Booms
 
-490 sounds.
+494 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -94,6 +94,7 @@
 | Deep Bronze Gong Hit.mp3 | 6.0 s | A dark bronze gong strike with a long shimmering tail in a wide hall |
 | Deep Canvas Drum Thud.mp3 | 4.0 s | Thick canvas drum head struck softly with a mallet, ringing into a large space |
 | Deep Ceremonial Drum Hit.mp3 | 3.0 s | Taut hide drum struck once with a deep, dry, grounded boom |
+| Deep Leather Drum Boom 02.mp3 | 4.0 s | A deep low boom with a leather drum attack blends with a distant rumbling metal sheet |
 | Deep Leather Drum Boom.mp3 | 4.0 s | A struck taut leather drum booms with a short metal edge and warehouse tail |
 | Deep Leather Temple Drum.mp3 | 4.0 s | A muted leather drum strikes with warm low body and a reverberant stone tail |
 | Deep Taiko Drum Boom.mp3 | 4.0 s | Large taiko drum struck once, with a sharp attack and a long hall echo |
@@ -120,6 +121,7 @@
 | Padded Drum Taiko Impact 03.mp3 | 3.5 s | A padded leather drum strikes over a low taiko body with gentle metallic shimmer |
 | Padded Drum Taiko Impact 04.mp3 | 3.5 s | A padded leather drum strikes over a low taiko body with gentle metallic shimmer |
 | Padded Drum Taiko Impact.mp3 | 3.5 s | A padded leather drum strikes over a low taiko body with gentle metallic shimmer |
+| Padded Mallet Metal Drum Hit.mp3 | 4.5 s | A large metal drum is struck with a padded mallet, ringing into a hall |
 | Padded Warm Drum Impact.mp3 | 3.0 s | Padded drum-like hit with soft attack, full warm body and wooden-room tail |
 | Powerful Drum Kick Snare.mp3 | 4.5 s | A heavy kick and snare crack hit with a long natural tail |
 | Rounded Membrane Thump.mp3 | 3.0 s | A muted organic membrane thump with a subtle glassy tonal edge and rounded body |
@@ -232,6 +234,7 @@
 | Stacked Bronze Bell Hit.mp3 | 4.0 s | Three stacked metal ticks landing into one warm bronze hit with a tail |
 | Steel Cable Metal Hit.mp3 | 4.0 s | Taut steel cable drone swelling into a sharp forged metal hit with deep weight |
 | Steel Rack Panel Boom.mp3 | 4.0 s | Heavy steel rack panel struck once, producing a deep forged resonant boom |
+| Steel Roof Rack Drop.mp3 | 2.5 s | Heavy steel bars are set down on a car roof, knocking against painted sheet metal with a brief rattle |
 | Steel Vault Bolt Drop.mp3 | 3.5 s | A heavy steel bolt drops into a metal housing with a forged decisive impact |
 | Stone Drop Steel Plate.mp3 | 3.0 s | A heavy stone drops onto a steel plate with a metallic strike |
 | Struck Steel Plate Stinger.mp3 | 4.0 s | A heavy steel plate is struck with a sharp, forged metallic impact |
@@ -513,6 +516,7 @@
 | Whoosh Into Padded Slam.mp3 | 4.0 s | Air rising quickly into one tight padded slam with a deep warm tail |
 | Wooden Block Counting Ticks.mp3 | 4.0 s | Rapid evenly spaced wooden block strikes with dry percussive attacks |
 | Wooden Block Placing.mp3 | 2.0 s | A dry wooden thock with soft stone grain as a block is placed |
+| Wooden Block Stone Strike.mp3 | 4.0 s | A heavy wooden block strikes a stone floor, a decisive attack with short resonant tail |
 | Wooden Block Strike.mp3 | 3.0 s | Dense wooden block struck once on a rubber mat with a tight dry attack |
 | Wooden Board Hits Cabinet.mp3 | 3.5 s | A wooden board strikes a heavy oak cabinet with a firm, dense impact |
 | Wooden Crates Hall Clap.mp3 | 3.0 s | Two heavy wooden crates slam together in a large brick hall with a short echo |

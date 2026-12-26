@@ -1,6 +1,6 @@
 # Dings & Notifications
 
-221 sounds.
+223 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -124,6 +124,7 @@
 | Light Metal Bell Accent.mp3 | 1.2 s | A small metal bell is tapped and lightly filtered, with a bright, clean attack |
 | Light Wooden Chime Tick.mp3 | 1.5 s | Single small wooden chime tick with rounded attack and clean short decay |
 | Metal Disc Soft Ting.mp3 | 3.0 s | A small metal disc taps a wooden staff with a soft metallic ting |
+| Metal Spoon Tin Stinger.mp3 | 3.0 s | A metal spoon struck sharply on a hollow tin pot, ringing briefly then fading quickly |
 | Metallic Investigative Alert Ping.mp3 | 1.5 s | A metallic ping rings with a short resonant tail and authority |
 | Metallic Steel Ping Hit.mp3 | 2.5 s | A bright metallic ping rings from steel with a short decaying mid-range resonance |
 | Modest Wooden Chime Tap.mp3 | 1.5 s | Modest wooden chime tap, bell-like with rounded attack and clean short decay |
@@ -203,6 +204,7 @@
 | Coins Tumbling Metal Palm.mp3 | 2.5 s | Coins tumbling into a metal palm with bright brass ring and short decay |
 | Copper Coins Glass Jar.mp3 | 2.5 s | Loose copper coins pour into a thick glass jar, cascading into metallic clinks on wood |
 | Crisp Cash Tick Snap.mp3 | 1.2 s | A subtle cash tick with crisp paper texture and a light snap |
+| Gold Band Metallic Roll.mp3 | 2.5 s | A thin metal ring drops onto hard marble and rolls to rest, ringing briefly |
 | Heavy Metallic Coin Drop.mp3 | 4.0 s | Single heavy metal coin impact with dense ringing tail and resonance |
 | Loose Coins Ceramic Dish.mp3 | 2.5 s | A handful of loose coins drops into a ceramic dish with bright metallic ringing |
 | Metal Coin Glass Set.mp3 | 2.0 s | A small metal coin is set down on a glass tabletop with a bright ringing tail |

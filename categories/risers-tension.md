@@ -1,6 +1,6 @@
 # Risers & Tension
 
-221 sounds.
+224 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -74,6 +74,7 @@
 | Glassy Tone Swell.mp3 | 4.2 s | Smooth glassy tone swells over a soft brushed metal resonance |
 | Granular Glitch Riser.mp3 | 3.0 s | A subtle glitchy granular texture rising to one light airy peak |
 | Granular Upward Glitch Riser.mp3 | 3.0 s | A glitchy granular texture rising upward into a clean airy peak |
+| Gritty Sand Riser Sweep.mp3 | 6.0 s | Sand and rushing air swell upward into a single bright peak |
 | Hollow Box Wind Riser.mp3 | 6.0 s | Swept wind breath rises through a hollow wooden box, accelerating to one peak |
 | Industrial Machinery Riser.mp3 | 6.0 s | Building machinery hum and rising air pressure building steadily to one peak |
 | Laminar Air Riser.mp3 | 4.0 s | Smooth air rises to one soft peak with gentle sub bloom |
@@ -159,6 +160,7 @@
 | Creaking Metal Tension Riser.mp3 | 4.0 s | Sustained creaking metal tension slowly rises to one exact peak in a narrow space |
 | Drawer Rising Riser.mp3 | 6.0 s | Wooden drawer slides slowly over brushed metal rails, rising in pitch |
 | Felt Wood Riser Sweep.mp3 | 6.0 s | Accelerating air riser of felt pad scraping across a wooden tabletop |
+| Low Wooden Tension Drone.mp3 | 5.0 s | A slowly tightening low wooden tone with deep room reverb and sustained weight |
 | Metal Spring Tension.mp3 | 6.0 s | Tightened metal spring coil wound faster, building up to a sharp peak |
 | Nylon Fabric Tension Riser.mp3 | 3.5 s | Thin nylon fabric creaking under strain, rising in pitch to one sharp peak |
 | Nylon Rope Pulley Riser.mp3 | 5.0 s | A taut nylon rope is pulled faster across a metal pulley, rising to a sharp peak |
@@ -185,6 +187,7 @@
 | Descending Cello Downer.mp3 | 4.0 s | Bowed cello drone slides downward in pitch with a dark fading tail |
 | Descending Downer Sweep.mp3 | 8.0 s | A soft filtered tone sinking slowly in pitch and fading into silence |
 | Double Bass Descending Swell.mp3 | 5.5 s | Bowed double bass swelling downward with soft brass breath, resolving gently to rest |
+| Hollow Wooden Drum Downer.mp3 | 4.0 s | Detuned wooden drum and soft rope pull falling in pitch and fading |
 
 ## Other
 

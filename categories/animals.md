@@ -1,6 +1,6 @@
 # Animals
 
-78 sounds.
+79 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -42,6 +42,7 @@
 | Single Dog Woof.mp3 | 2.0 s | One short mid-sized dog woof with warm chest body in a close yard |
 | Small Animal Mat Rustle.mp3 | 3.0 s | Small animal scratching claws and shifting on a woven mat with straw rustle |
 | Small Dog Panting.mp3 | 2.0 s | Small fluffy dog panting with a short breathy exhale outdoors |
+| Soft Cat Paw Steps.mp3 | 2.5 s | A cat's soft rubbery paw taps lightly and dryly on a glossy tabletop |
 
 ## Horses & Farm
 

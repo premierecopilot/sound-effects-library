@@ -1,6 +1,6 @@
 # Clicks & UI
 
-527 sounds.
+536 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -26,11 +26,13 @@
 | Camera Shutter Half Press.mp3 | 3.0 s | A camera shutter half-presses with a muted mechanical clunk |
 | Camera Shutter Mechanical Snap.mp3 | 2.5 s | Crisp mechanical shutter snap with a faint lens motor hum |
 | Camera Snap Children Laughter.mp3 | 2.5 s | Single camera snap followed by distant children laughing in outdoor space |
+| Cassette Eject Latch Click.mp3 | 2.0 s | Plastic cassette recorder eject spring release followed by a sharp latch click |
 | Classic Telephone Ring Buzz.mp3 | 2.0 s | A short classic double-buzz handset ring with analog character in a small office |
 | Compact Camera Shutter Clack.mp3 | 1.5 s | Small mechanical camera shutter clack with a light spring settle up close |
 | Crisp Shutter Click.mp3 | 1.5 s | Crisp shutter-style click with woody body and a subtle spring snap |
 | Dense DSLR Shutter Sequence.mp3 | 3.0 s | A dense sequence of camera shutter clicks with clean metallic resonance |
 | Drawer Slide Phone Tap.mp3 | 2.0 s | Wooden drawer slides shut, then a gentle phone taps a smooth plastic tabletop |
+| Electronics Set Down Table.mp3 | 2.5 s | Several hard-cased gadgets are placed onto a hollow wooden tabletop with soft clicks |
 | Finger Taps Metal Mic.mp3 | 2.0 s | Two firm finger taps on a metal microphone grille with a thumpy body |
 | Gentle Plastic Device Handling.mp3 | 2.0 s | Delicate grip creaks and a light touch on a small hollow plastic device |
 | Mechanical Camera Shutter Click.mp3 | 1.5 s | Precise metallic shutter click with crisp transient and instant dry decay |
@@ -203,12 +205,14 @@
 | Brass Button Aluminium Click.mp3 | 1.2 s | Clean brass push button clicked on a polished aluminium control panel |
 | Brass Buttons Fastening Clicks.mp3 | 2.0 s | Three heavy brass buttons fastened in turn on a thick jacket, metallic clicks |
 | Brass Clasp Snap Tick.mp3 | 1.2 s | Small brass clasp snapping shut with crisp muted metallic tick |
+| Brass Scope Mount Click.mp3 | 1.0 s | A small brass rifle scope clicks precisely into a metal mount |
 | Brass Stud Pin Click.mp3 | 2.5 s | A small brass stud pin is placed onto a velvet pad with a crisp metallic click |
 | Brass Tap Handle Click.mp3 | 2.0 s | Brass tap handle turned and released on a concrete station |
 | Bright Plastic Dial Pop.mp3 | 2.5 s | A bright plastic click and pop with crisp attack and tiny dry tail |
 | Brushed Glass Button Tap.mp3 | 1.5 s | A tactile tap on a brushed glass button with a soft ceramic click |
 | Brushed Metal Tick Click.mp3 | 1.5 s | A tiny precise mechanical switch engaging with a clean brushed-metal tick |
 | Brushed Steel Lever Snap.mp3 | 1.2 s | A brushed steel lever snaps with a thin high attack and small metal resonance |
+| Cable Slip Tap Desk.mp3 | 1.5 s | A rubber charging cable slides out of a plastic socket and taps a wooden desk |
 | Camera Latch Snap Click.mp3 | 1.0 s | Precise plastic latch snapping shut with a tiny spring detail up close |
 | Car Key Fob Lock Chirp.mp3 | 1.5 s | A metal car key fob button gives a plastic click and a short mechanical lock chirp |
 | Car Radio Dial Tuning.mp3 | 4.0 s | Car radio dial turned slowly through stations, settling into a locked tuning click |
@@ -265,6 +269,7 @@
 | Matte Wood Button Press.mp3 | 2.0 s | A firm fingertip pressing a small matte wooden control with a soft click |
 | Mechanical Spring Action Click.mp3 | 2.5 s | Snappy spring-loaded click with a compact wooden body and dry close sound |
 | Mechanism Release Click.mp3 | 1.0 s | A crisp high click as a mechanism releases tension in a small space |
+| Metal Alarm Button Press.mp3 | 1.5 s | Plastic dome button clicking with a tight mechanical snap and faint electronic tick |
 | Metal Buckle Leather Click.mp3 | 2.0 s | A small metal buckle clicks shut on a leather strap with a crisp mechanical click |
 | Metal Button Desk Click.mp3 | 1.0 s | Small metal button clicked once on a wooden desk, crisp and tiny |
 | Metal Button Tiny Click.mp3 | 1.5 s | Small dark metal button tapped against another hard button, making a tiny click |
@@ -303,6 +308,7 @@
 | Plastic Button Press Click.mp3 | 1.5 s | Firm plastic button pressed on metal console, crisp click then short beep |
 | Plastic Button Press.mp3 | 1.0 s | Small plastic button pressed once on a hard metal panel with a crisp tick |
 | Plastic Button Release Pop.mp3 | 1.0 s | A small bubbly plastic button releases with a quick rounded pop and tiny body |
+| Plastic Cable Clicks Port.mp3 | 2.0 s | A small plastic charging cable clicks firmly into a rigid power bank port on wood |
 | Plastic Cartridge Click.mp3 | 2.0 s | A small plastic cartridge seats into a rigid plastic housing with a crisp double click |
 | Plastic Controller Button Click.mp3 | 2.0 s | A small plastic game controller button clicks with a light stick nudge |
 | Plastic Controller Button Clicks.mp3 | 2.0 s | Game controller face buttons pressed twice, crisp hollow plastic clicks in a bedroom |
@@ -352,6 +358,7 @@
 | Soft Wooden Switch Click.mp3 | 1.2 s | Small precise plastic switch clicking with a soft wooden body and tiny tail |
 | Soft Wooden UI Click.mp3 | 2.0 s | Small rounded click with light wooden body and a brief dry tail |
 | Spring Selector Switch Flick.mp3 | 1.5 s | Spring-loaded selector switch flicking with a metallic ping and tight tail |
+| Steel Handcuffs Click.mp3 | 1.5 s | Steel handcuffs clicking closed on a metal table edge |
 | Stopwatch Button Clicks.mp3 | 3.0 s | Plastic stopwatch buttons clicking quickly and slowly in an alternating rhythm |
 | Sunglasses Mechanism Snap.mp3 | 1.5 s | Plastic sunglasses clicked shut with a precise small mechanism snap |
 | Thermostat Dial Ratchet Click.mp3 | 1.5 s | A brushed metal dial turns one notch with a short ratchet click and soft plastic settle |
@@ -461,6 +468,7 @@
 | Metal Mic Clip Snap.mp3 | 1.5 s | A tiny metal microphone clip snaps onto a steel stand with a bright click |
 | Metal Pendant Glass Ring.mp3 | 2.0 s | Metal pendant cap taps a thin glass shade, small bright ring with soft decay |
 | Metal Plate Slide Tick.mp3 | 2.0 s | Small thin metal plate sliding across an aluminium tray and seating crisply |
+| Metal Rod Plastic Click.mp3 | 1.5 s | A thin metal rod clicks against the rim of a black plastic box |
 | Metal Stylus Tick 02.mp3 | 1.5 s | A metal stylus point taps lightly against a glass tablet surface |
 | Metal Stylus Tick.mp3 | 2.5 s | A thin metal stylus touching a glass plate with a bright tick |
 | Metal Watch Strap Tap.mp3 | 1.5 s | A thin metal strap lightly tapping a wooden frame, brief crisp click |
@@ -475,6 +483,7 @@
 | Plastic Card Glass Pop.mp3 | 1.5 s | A light plastic card flicks against taut glass, producing a soft airy pop |
 | Plastic Card Glass Tap.mp3 | 2.0 s | Plastic card tapped lightly against glass, giving a brief clean chime-like ring |
 | Plastic Clip Bright Snap.mp3 | 1.8 s | A small plastic lure clicked into a metal clip, producing a bright crisp snap |
+| Plastic Cup Lid Click.mp3 | 1.5 s | A plastic lid is pressed firmly onto a paper cup with a quick snap |
 | Plastic Gadget Metal Tap.mp3 | 1.5 s | Small lightweight plastic gadget tapped once against a hard metal tabletop |
 | Plastic Label Click.mp3 | 1.5 s | Small glossy plastic label snapping onto a hard matte surface with a click |
 | Plastic Lid Pop.mp3 | 2.5 s | Plastic lid pops off a container with airy expansion and elastic rebound |

@@ -1,6 +1,6 @@
 # Vehicles
 
-189 sounds.
+192 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -34,6 +34,7 @@
 |---|---|---|
 | Aggressive Engine Rev Burst.mp3 | 3.5 s | Tight engine rev burst with metallic gear slam and gritty growl |
 | Armored Convoy Rumble.mp3 | 6.0 s | Multiple diesel engines rumble over gravel as a convoy passes outdoors |
+| Armored Truck Passing Rumble.mp3 | 6.0 s | Diesel armored truck engine rumbling past while tyres hiss on wet asphalt |
 | Boxer Engine Drive Away.mp3 | 5.0 s | Gravelly boxer engine rumble pulling away with natural acceleration into distance |
 | Bulldozer Engine Ignition.mp3 | 5.0 s | Diesel engine cranks with a starter click, then settles into steady idling rumble |
 | Bumper Guardrail Scrape Clatter.mp3 | 2.0 s | Light bumper scraping along guardrail with thin steel ring and gritty clatter |
@@ -46,6 +47,7 @@
 | Car Slowing Gravel Decel.mp3 | 4.0 s | A car decelerates with engine burble, soft gear-down blip and gravel crunch under tires |
 | Close Road Roller Engine.mp3 | 3.0 s | Thick diesel chugging with metallic cooling ticks in a machine-room ambience |
 | Deep V8 Bridge Roar.mp3 | 4.0 s | A deep V8 engine rumbles with dense body and a short concrete reverb tail |
+| Diesel Box Truck Departure.mp3 | 6.0 s | Large diesel box truck pulling away with engine rumble and faint tire roll outdoors |
 | Diesel Tractor Steady Rumble.mp3 | 4.0 s | Tractor engine running at steady working speed with rhythmic diesel chug |
 | Engine Revving Blips.mp3 | 5.0 s | An engine revs with sharp throttle blips and gritty exhaust attack |
 | Engine Revving Mid Growl.mp3 | 3.5 s | An engine revs upward with aggressive mid-range growl in a garage |
@@ -101,6 +103,7 @@
 | Police Car Door Thunk Siren.mp3 | 5.0 s | A heavy car door slams shut, followed by a short siren wail starting up |
 | Premium Sealed Car Door Close.mp3 | 4.0 s | A sealed soft-metal car door thunks shut with controlled weight and padded tail |
 | Soft Car Door Chime.mp3 | 2.5 s | Warm two-note tone with a rounded attack, heard in a dry car interior |
+| Steel Van Door Slide.mp3 | 2.5 s | Heavy steel van door rolled shut on a metal track |
 | SUV Door Metal Clunk.mp3 | 2.5 s | A heavy off-road SUV door swings open with a solid metal latch release and clunk |
 | Tailgate Gas Strut Lift.mp3 | 3.0 s | Vehicle tailgate rising slowly on gas struts with a pneumatic hiss and latch click |
 | Taxi Door Slam.mp3 | 2.5 s | Solid car door open and close with metal latch click and padded slam |
