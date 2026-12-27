@@ -1,6 +1,6 @@
 # Impacts & Booms
 
-494 sounds.
+504 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -116,6 +116,7 @@
 | Leather Tom Thud Impact.mp3 | 2.5 s | A tight deep tom-like thud with a leather attack and punchy low body |
 | Muffled Deep Drum Boom.mp3 | 4.0 s | Heavy muffled boom from a felt-wrapped steel drum with a dark short tail |
 | Muted Membrane Thump.mp3 | 3.2 s | A muted organic membrane thump with a subtle glassy tonal edge and rounded body |
+| Oak Barrel Drum Stinger.mp3 | 3.0 s | A thick oak barrel is struck once and rings with a short metallic tail |
 | Padded Bass Drum Boom.mp3 | 4.0 s | A padded bass drum struck over a taut leather head, soft rumble |
 | Padded Drum Taiko Impact 02.mp3 | 3.5 s | A padded leather drum strikes over a low taiko body with gentle metallic shimmer |
 | Padded Drum Taiko Impact 03.mp3 | 3.5 s | A padded leather drum strikes over a low taiko body with gentle metallic shimmer |
@@ -124,6 +125,7 @@
 | Padded Mallet Metal Drum Hit.mp3 | 4.5 s | A large metal drum is struck with a padded mallet, ringing into a hall |
 | Padded Warm Drum Impact.mp3 | 3.0 s | Padded drum-like hit with soft attack, full warm body and wooden-room tail |
 | Powerful Drum Kick Snare.mp3 | 4.5 s | A heavy kick and snare crack hit with a long natural tail |
+| Reversed Cymbal Snare Crack.mp3 | 3.5 s | A reversed cymbal swell rises into a dry, tight leather and steel snare crack |
 | Rounded Membrane Thump.mp3 | 3.0 s | A muted organic membrane thump with a subtle glassy tonal edge and rounded body |
 | Sharp Snare Stick Hit.mp3 | 2.5 s | A bright stick strike on a snare drum with a dense low-mid body |
 | Short Percussive Tap.mp3 | 2.5 s | Short percussive tap with a tight, focused body and quick ending |
@@ -131,6 +133,8 @@
 | Soft Felt Mallet Boom.mp3 | 4.0 s | A rounded felt mallet strikes a warm low boom with a long padded hall tail |
 | Soft Felt Piano Impact.mp3 | 3.0 s | Felt-tipped hammer striking a small room with a warm, slow fade |
 | Soft Mallet Barrel Drum.mp3 | 4.0 s | Deep wooden barrel drum struck by a soft mallet, resonant hollow natural tail |
+| Soft Mallet Glass Hit.mp3 | 3.0 s | A soft wooden mallet strikes a thick glass panel with a warm, short, resonant thud |
+| Soft Mallet Glass Stinger.mp3 | 3.0 s | A soft wooden mallet strikes a thick glass panel with a warm, short, resonant thud |
 | Soft Mallet Timpani Hit.mp3 | 4.0 s | Deep tuned timpani struck with a soft mallet, clean and resonant |
 | Soft Snare Drum Hit.mp3 | 1.0 s | A slightly softer snare drum strike with a crisp attack and short tail |
 | Soft Wooden Mallet Bonk.mp3 | 2.0 s | A rounded wooden mallet lands with a warm, hollow bonk and brief resonance |
@@ -328,6 +332,7 @@
 | Cabbage Crate Thump.mp3 | 3.0 s | Dense wet cabbage dropped onto a padded wooden crate with a muffled thump |
 | Cardboard Thump Impact.mp3 | 2.5 s | A tight cardboard thump with a bright snap and quick lively tail |
 | Case Drop Truck Bed.mp3 | 3.0 s | Hard plastic case drops onto a ribbed metal truck bed with open air ring |
+| Cello Swell Wood Thud.mp3 | 3.5 s | A soft cello string swell blends under a single heavy wooden drum thud in a small room |
 | Cinematic Felt Impact Hit.mp3 | 3.0 s | A single warm cinematic impact with a soft felt attack and dense low-mid body |
 | Cinematic Oak Beam Knock.mp3 | 3.5 s | Dense oak beam struck once with a sharp, heavy, echoing impact |
 | Clapperboard Snap Shut.mp3 | 2.0 s | A film clapperboard snaps shut with a dense hardwood and metal hinge attack |
@@ -342,6 +347,7 @@
 | Cracking Concrete Impact.mp3 | 3.0 s | Dry concrete cracks with a sharp splinter and short rubble spill |
 | Cracking Concrete Slab Rumble.mp3 | 5.0 s | Cracked concrete slabs slide and grind under pressure in a heavy downward rumble |
 | Deadpan Felt Mallet Thud.mp3 | 2.5 s | Dense low thud from a soft felted mallet with a short dry tail |
+| Deep Barrel Boom Hit.mp3 | 4.0 s | A large oak barrel is struck by a padded mallet, producing a deep, resonant boom |
 | Deep Bone Impact Thud.mp3 | 3.5 s | Dull bone and tissue thud with dense body and muffled clinical tail |
 | Deep Bone Thud Growl.mp3 | 4.0 s | A deep dry bone thud is layered with a low animal growl in a short dark cellar |
 | Deep Cinematic Stage Impact.mp3 | 2.5 s | A deep cinematic impact with soft cloth flutter and warm wooden body rings out |
@@ -392,8 +398,10 @@
 | Heavy Clay Block Slap.mp3 | 3.0 s | Heavy clay block slapped into open palms with a muted gritty thud |
 | Heavy Closing Impact Slam.mp3 | 2.5 s | A dense low impact with a sharp attack and short controlled tail |
 | Heavy Concrete Wall Impact.mp3 | 4.0 s | A dense concrete wall crashes with gritty debris and a short dusty tail |
+| Heavy Crate Drop Boom.mp3 | 3.5 s | A heavy timber crate drops onto packed earth with a deep, short thud |
 | Heavy Earthworks Ground Impact.mp3 | 3.0 s | A dry dirt and stone impact settles with a punchy low outdoor thud |
 | Heavy Frozen Block Drop.mp3 | 3.0 s | A dense frozen block drops onto a thick wooden board with a heavy thud |
+| Heavy Hardwood Block Thud.mp3 | 3.0 s | A thick hardwood block drops onto a padded leather pad with a dense, decisive thud |
 | Heavy Mechanical Thud.mp3 | 3.5 s | Decisive heavy mechanical hit with dense low-end weight and a short room tail |
 | Heavy Oak Beam Impact.mp3 | 3.5 s | Dense oak beam struck once with a sharp, heavy, echoing impact |
 | Heavy Palm Desk Thud.mp3 | 3.0 s | Palm slapping a heavy wooden desk, a dampened single muffled thud |
@@ -494,6 +502,7 @@
 | Stone Metal Deep Impact.mp3 | 3.5 s | Crisp muted stone and metal attack with dense low mid body and deep sub |
 | Stone Metal Thump.mp3 | 3.5 s | A muted stone and metal thump with a warm, dense, compact resonance |
 | Stone Room Wood Strike.mp3 | 3.5 s | Dense oak beam struck once with a sharp, heavy, echoing impact |
+| Stone Slab Dull Thud.mp3 | 3.0 s | A heavy stone slab drops onto hard ground with one dull, decisive thud |
 | Stone Slab Final Boom.mp3 | 5.0 s | Massive stone slab boom with deep sub weight and long reverberant hall tail |
 | Stone Slab Gravel Thud.mp3 | 3.5 s | A heavy stone slab is set down on gravel with a deep low thud |
 | Stone Slab Marble Drop.mp3 | 5.0 s | Heavy stone slab dropped onto marble floor with a long echoing reverberant tail |
@@ -501,6 +510,7 @@
 | Stone Slab Wooden Beam Hit.mp3 | 3.0 s | Large stone slab struck once by a wooden beam, sharp and dense |
 | Stone Statue Set Down.mp3 | 2.0 s | Heavy carved stone idol set down with a dull granite thud |
 | Straw Bundle Clap.mp3 | 3.0 s | Dense dry straw bundle clapped together with a crisp woody knock |
+| Taut Canvas Snap Impact.mp3 | 3.0 s | A large canvas sheet snaps tight against a wooden board with a sharp, dry crack |
 | Timber Bale Ignition Whump.mp3 | 4.5 s | A large dry timber bale ignites with a deep rolling whump spreading across an open field |
 | Timber Barrier Cracking.mp3 | 3.0 s | A heavy timber barrier cracking and splitting with a thick snapping hit |
 | Timber Beam Knock.mp3 | 2.0 s | Wooden beam knocking against a timber structure with a hollow sharp knock |

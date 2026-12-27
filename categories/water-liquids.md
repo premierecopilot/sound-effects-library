@@ -1,6 +1,6 @@
 # Water & Liquids
 
-209 sounds.
+210 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -10,6 +10,7 @@
 |---|---|---|
 | Bubbly Underwater Whoosh Away.mp3 | 4.0 s | A bright bubbly water whoosh accelerates away, peaks, and dissolves into distance |
 | Crystalline Fizz Liquid.mp3 | 3.0 s | Delicate high crystalline fizz with soft liquid movement in a small space |
+| Deep Underwater Current Rush.mp3 | 5.0 s | Heavy water sliding down a sloped gravel bed underwater, steady and deep |
 | Deep Watery Suction Riser.mp3 | 6.0 s | A deep watery suction rises upward in pressure and accelerates into one peak |
 | Delicate Bubble Pop Blip.mp3 | 1.5 s | A single thin glassy bubble pops softly and leaves a tiny watery trail |
 | Dense Water Pressure Rumble.mp3 | 6.0 s | Steady dense low rumble of pressurized water without sudden transients |

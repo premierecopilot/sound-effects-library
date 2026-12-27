@@ -1,6 +1,6 @@
 # Clicks & UI
 
-536 sounds.
+541 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -160,6 +160,7 @@
 | Keyboard Search Typing Blip.mp3 | 3.0 s | Five light membrane key strokes ending with a soft confirmation blip |
 | Keycap Desk Press.mp3 | 3.0 s | A metal keycap is pressed on a wooden desk with a crisp dry click |
 | Keycap Glass Tap.mp3 | 2.5 s | A plastic keycap is struck on a hard glass panel with a sharp hollow tap |
+| Keycap Inventory Slot Tick.mp3 | 1.5 s | A small plastic keycap presses into a metal frame with a sharp tick |
 | Keystroke Burst Confirmation Blip.mp3 | 2.5 s | Rapid burst of tactile plastic keystrokes ending in one bright confirmation blip |
 | Laptop Fingertip Typing.mp3 | 3.0 s | Rapid fingertip typing on a laptop keyboard with crisp plastic key clicks |
 | Laptop Keyboard Key Click.mp3 | 1.5 s | A single laptop keyboard key clicks with a sharp plastic switch attack and dry short tail |
@@ -175,6 +176,7 @@
 | Office Keyboard Short Run.mp3 | 2.5 s | Short run of crisp plastic keyboard clicks at a wooden office desk |
 | Plastic Key Pop.mp3 | 3.5 s | A bright plastic key taps once with a soft glassy pop |
 | Plastic Keyboard Thump.mp3 | 3.0 s | A plastic keyboard key bottoms out with a firm, short low thump |
+| Plastic Keycap Glass Click.mp3 | 2.0 s | A light plastic keycap clicks once against a glass screen edge with a crisp, bright attack |
 | Quick Typewriter Keystrokes.mp3 | 2.5 s | Three rhythmic metal typebar clacks with small springy wooden tails |
 | Rapid Typewriter Key Clatter.mp3 | 4.0 s | Busy snappy plastic typewriter key clicks over a light wooden body, quick and quirky |
 | Single Keyboard Key Click.mp3 | 1.0 s | A single crisp plastic keyboard key clicks with a gentle springy attack |
@@ -257,6 +259,7 @@
 | Kitchen Timer Click.mp3 | 1.5 s | A mechanical kitchen timer dial is turned and released with a sharp click |
 | Kitchen Timer Dial Ratchet.mp3 | 2.0 s | Mechanical plastic timer dial ratcheting through clicks as it is turned |
 | Laptop Lid Opening Hinge.mp3 | 2.0 s | Smooth plastic laptop hinge creaks open with a soft latch click |
+| Laptop Lid Soft Close.mp3 | 2.0 s | A laptop lid closes gently onto a rubber bumper with a muted plastic thud and soft latch click |
 | Laptop Trackpad Click.mp3 | 1.5 s | A single firm mechanical press on a plastic and aluminium trackpad |
 | Latch Click Panel Tap.mp3 | 1.5 s | Light metal latch click and tap on a lacquered car door panel |
 | Leather Seat Buckle Snap.mp3 | 2.0 s | A leather seat buckle clicks and snaps shut with a small woody body |
@@ -270,6 +273,7 @@
 | Mechanical Spring Action Click.mp3 | 2.5 s | Snappy spring-loaded click with a compact wooden body and dry close sound |
 | Mechanism Release Click.mp3 | 1.0 s | A crisp high click as a mechanism releases tension in a small space |
 | Metal Alarm Button Press.mp3 | 1.5 s | Plastic dome button clicking with a tight mechanical snap and faint electronic tick |
+| Metal Badge Snap Click.mp3 | 2.0 s | A small brushed aluminium badge snaps onto a hard wooden table with a short ring |
 | Metal Buckle Leather Click.mp3 | 2.0 s | A small metal buckle clicks shut on a leather strap with a crisp mechanical click |
 | Metal Button Desk Click.mp3 | 1.0 s | Small metal button clicked once on a wooden desk, crisp and tiny |
 | Metal Button Tiny Click.mp3 | 1.5 s | Small dark metal button tapped against another hard button, making a tiny click |
@@ -343,6 +347,7 @@
 | Radio Tuning Dial.mp3 | 2.5 s | Old radio dial turned slowly along brass track, soft drag and one settling click |
 | Ratcheted Mouse Wheel Ticks.mp3 | 2.0 s | A short run of ratcheted plastic ticks sounds from a scrolling mouse wheel |
 | Relay Switch Reset Click.mp3 | 1.5 s | Heavy relay switch clicks back inside a steel cabinet with a sharp metallic snap |
+| Rotary Dial Ratchet Click.mp3 | 1.5 s | A small brushed metal dial turns one notch with a quick ratchet click |
 | Seat Adjustment Button Click.mp3 | 2.0 s | A short plastic switch press clicks with a subtle spring release |
 | Seat Belt Buckle Snap.mp3 | 1.5 s | Plastic seat belt buckle clicks firmly into its latch with a tiny metallic tail |
 | Seatbelt Buckle Click.mp3 | 1.5 s | Plastic seatbelt buckle unlatching with a sharp click and strap retracting |

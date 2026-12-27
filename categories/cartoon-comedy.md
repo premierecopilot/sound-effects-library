@@ -1,6 +1,6 @@
 # Cartoon & Comedy
 
-110 sounds.
+111 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -143,3 +143,4 @@
 | Thin Whistle Slide Landing.mp3 | 3.0 s | A thin whistle tone descending with a soft airy body and smooth landing |
 | Whistle Into Apple Crunch.mp3 | 3.0 s | A short two-note whistle followed by a crisp juicy apple bite |
 | Wooden Slide Falling Transition.mp3 | 3.0 s | A smooth wooden slide falling in pitch with accelerating motion and soft hollow body |
+| Wooden Whistle Cord Slide.mp3 | 2.0 s | A small wooden whistle lifts off a leather cord with a light knock |

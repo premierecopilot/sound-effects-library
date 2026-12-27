@@ -1,6 +1,6 @@
 # Food & Drinks
 
-380 sounds.
+392 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -36,6 +36,7 @@
 | Lettuce Leaf Snap.mp3 | 1.5 s | Brittle lettuce leaf snapping once between fingers with crisp crunch |
 | Mug Sip Tick.mp3 | 1.0 s | A ceramic mug touches lips during a sip with a tiny glaze tick |
 | Oyster Shell Pry Open.mp3 | 4.0 s | Wooden tool prying an oyster shell open with slow creak and soft pop |
+| Pizza Wheel Crust Crunch.mp3 | 3.0 s | A pizza wheel rolls slowly over crisp baked crust with a light dry crunch |
 | Plastic Cup Gulp Sip.mp3 | 3.0 s | Light plastic tap then short liquid gulps and soft swallow from a small cup |
 | Sausage Fries Paper Tray.mp3 | 2.0 s | Food settling onto wax paper with light crunch and crinkle |
 | Shortbread Biscuit Snap.mp3 | 1.5 s | Dry shortbread biscuit snaps in half on a ceramic plate with brittle crumbling |
@@ -56,6 +57,7 @@
 | Breaded Food Lift Shower.mp3 | 2.5 s | A battered food piece lifts from a metal pan, loose breading falling away in a granular shower |
 | Butter Sizzling Cast Iron.mp3 | 6.0 s | Butter sizzling in a hot iron skillet with wet micro-pops and steady crackle |
 | Buttered Popcorn Popping.mp3 | 4.0 s | Light kernels popping in a pan with dry, scattered ticks |
+| Cheese Sizzle Hot Ceramic.mp3 | 3.0 s | Melting cheese sizzles on a hot ceramic surface with soft crackling bubbles |
 | Comal Sizzle Ambience Bed.mp3 | 6.0 s | Steady oil crackle and faint steam hiss over a low stove hum |
 | Copper Kettle Cooling Tick.mp3 | 3.0 s | Copper kettle cooling with a tiny metal creak and soft metallic ping |
 | Crackling Flatbread Sear.mp3 | 4.0 s | Flatbread crackles in a hot pan with buttery oil pops and bubbling |
@@ -129,6 +131,7 @@
 | Meat Tray Peel.mp3 | 2.0 s | Fingers lifting raw meat from a metal tray with a brief wet peel |
 | Metal Cheese Grater Rasp.mp3 | 4.0 s | Coarse metal grater rasping firm cheese with dry strokes and falling crumbs |
 | Metal Cookie Cutter Press.mp3 | 2.0 s | A metal cutter is pressed firmly into soft dough on a wooden board |
+| Metal Cutter Wheel Crust.mp3 | 3.0 s | A metal pizza wheel slowly rolls through crisp crust with a brittle crackle |
 | Metal Knife Cabbage Crunch.mp3 | 2.0 s | A sharp metal knife chops into dense wet cabbage with a crisp fibrous crunch |
 | Oyster Shell Prying Tool.mp3 | 3.0 s | Small metal tool scraping and prying a brittle oyster shell with wet click |
 | Peppercorn Grinder Twists.mp3 | 2.5 s | Wooden pepper grinder turned firmly, gritty peppercorns crunching inside its hollow body |
@@ -145,6 +148,7 @@
 | Airy Spoon Cream Swish.mp3 | 3.5 s | A soft airy swish of a spoon sweeps smoothly through light cream |
 | Bakery Tray Rolls Sliding.mp3 | 2.0 s | Aluminum tray and bread rolls sliding over patterned cloth with light rattle |
 | Bamboo Chopstick Pick Up.mp3 | 2.0 s | Two bamboo sticks tapped and separated with crisp woody clicks and dry resonance |
+| Bread Loaf Tray Set.mp3 | 2.0 s | A crisp bread loaf is set on a wooden tray with light paper crinkle |
 | Brushed Cloth Pot Lid.mp3 | 2.0 s | Soft brushed cloth touches a pot lid with a quiet, fast-decaying low thump |
 | Butter Pat Pan Squelch.mp3 | 2.0 s | Soft butter pat pressed into an empty steel pan with faint squelch |
 | Carbon Steel Knife Pickup.mp3 | 2.0 s | A kitchen knife is lifted from a wooden counter with a blade scrape |
@@ -187,6 +191,7 @@
 | Glass Bowl Fruit Stirring.mp3 | 3.0 s | Fresh fruit lightly stirs in a glass bowl with a crisp resonant ring |
 | Gloved Hand Fry Clicks.mp3 | 3.0 s | Gloved fingers arrange fries with light scraping and delicate clicks on ceramic |
 | Heavy Lid Thud.mp3 | 3.0 s | A cast iron pan lid set down onto a thick wooden table, dense and dry |
+| Iron Pot Steel Strike.mp3 | 3.0 s | An iron pot is struck sharply and rings long in a stone room |
 | Knife Placed Steel Counter.mp3 | 2.0 s | Chef's knife set down on stainless steel with bright metallic contact and quick decay |
 | Ladle Drip Splash.mp3 | 2.0 s | Metal ladle lifted from liquid, dripping and splashing back into the broth |
 | Ladle Plop Broth Bowl.mp3 | 2.0 s | Wooden ladle lowered into a deep ceramic bowl with a soft liquid plop |
@@ -227,6 +232,7 @@
 | Porcelain Spoon Tick.mp3 | 1.5 s | A small porcelain spoon taps a glass jar rim with a bright ceramic tick |
 | Produce Items Settling Basket.mp3 | 2.0 s | Produce and eggs settle into a basket with muted papery thumps |
 | Quick Knife Blade Clicks.mp3 | 2.5 s | Four small steel blades lightly touch in quick succession with delicate clicks |
+| Raw Fish Tin Slap.mp3 | 1.5 s | Raw fish drops into a tin pail with a wet slap |
 | Raw Meat Tray Slap.mp3 | 2.0 s | Raw meat set onto a thin metal tray with a soft wet slap |
 | Sandwich Landing On Plate.mp3 | 2.0 s | Two stacked sandwiches landing on a plate, soft bread thump and crisp lettuce crunch |
 | Sauce Coated Food Shifts.mp3 | 3.0 s | Sticky sauce-coated pieces smack and slide gently across a plate |
@@ -378,9 +384,14 @@
 | Mortar Pepper Grinding.mp3 | 4.0 s | A stone mortar and pestle grind whole peppercorns slowly with a gritty texture |
 | Olives Pouring Hopper.mp3 | 3.0 s | Many green olives pour into a metal hopper with dense rolling fruit knocks |
 | Penne Pasta Pouring Stream.mp3 | 4.0 s | Dry penne pasta pours in a steady stream from a paper bag into metal |
+| Pepperoni Slice Light Taps.mp3 | 2.0 s | Thin pepperoni slices are placed one by one on dough with soft tactile taps |
+| Pepperoni Soft Dough Tick.mp3 | 2.0 s | A small pepperoni piece settles onto dough with a soft muffled tick |
+| Plastic Spatula Sauce Drag.mp3 | 2.5 s | A flexible plastic spatula drags steadily through thick sauce spread on dough |
 | Rattling Green Olives Metal.mp3 | 3.0 s | Green olives tumbling and clattering on a vibrating metal surface, lively and controlled |
 | Rice Grains Wooden Basin.mp3 | 4.0 s | Two hands scoop and toss loose rice grains into a wooden basin with granular patter |
 | Salt Shaker Rattle.mp3 | 2.0 s | Coarse salt crystals rattling briefly inside a glass shaker |
+| Sauce Spread Wet Smear.mp3 | 3.0 s | Thick tomato sauce is spread across smooth dough with a wet soft smear |
+| Soft Brush Dough Stroke.mp3 | 2.0 s | A soft silicone brush gently strokes across smooth dough with a quiet wet friction |
 | Soft Dough Drop Taps.mp3 | 3.0 s | Four soft doughy taps drop in quick succession onto a surface |
 | Spice Paste Kneading Squelch.mp3 | 4.0 s | Dense spice paste squelches and cloth wraps around in a close kitchen |
 | Spice Powder Sprinkle Sizzle.mp3 | 2.5 s | Fine powder sprinkled over a hot pan with tiny crackling sizzle bursts |
@@ -405,6 +416,7 @@
 | Egg Setting Thud Foley.mp3 | 2.0 s | A soft spongy thud as a fried egg settles onto fries and sausages |
 | Fruit Set On Counter.mp3 | 2.0 s | Fruit set down onto a counter with soft organic contact and small body |
 | Green Banana Board Thump.mp3 | 2.0 s | A ripe green banana is set down on a rough wooden board with a soft dense thump |
+| Gritty Metal Peel Scrape.mp3 | 3.0 s | A long metal peel slowly scrapes across a rough stone floor with gritty friction |
 | Hand Rustling Tomato Crate.mp3 | 3.0 s | A hand moves through ripe tomatoes with soft fruit rustle and rolling contact |
 | Knife Unsheathing Leather Draw.mp3 | 2.5 s | Steel sliding smoothly out of leather, ending with a bright metallic release ring |
 | Mushroom Pick Up Squeak.mp3 | 2.0 s | Hand lifting a whole mushroom with soft spongy squeak and light friction |

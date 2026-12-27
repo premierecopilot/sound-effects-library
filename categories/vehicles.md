@@ -1,6 +1,6 @@
 # Vehicles
 
-192 sounds.
+193 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -172,6 +172,7 @@
 | Car Spinning Tire Screech.mp3 | 6.0 s | A car spins on smooth tarmac with sustained tire screech and circling engine whine |
 | Car Tire Peel Out.mp3 | 4.0 s | Raw engine revving with tires screeching on asphalt as a car launches away |
 | Car Tire Screech Squeal.mp3 | 2.0 s | Rubber tires sliding with a sharp sustained squeal on a street |
+| Car Tyres Rolling Asphalt.mp3 | 4.0 s | A car passes on dry asphalt with tyres rolling at moderate speed outdoors |
 | Car Wheels Sand Grind.mp3 | 3.6 s | Tires spin and grind through gritty sand, then scrape while reversing |
 | Cart Dirt Field Crunch.mp3 | 5.0 s | Utility cart rolling over dirt with tyre crunch on packed soil and low engine hum |
 | Deep Rubber Tire Thump.mp3 | 4.0 s | A heavy rubber tire thumps onto tarmac with a brief strut squeal and runway tail |

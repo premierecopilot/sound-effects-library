@@ -1,6 +1,6 @@
 # Risers & Tension
 
-224 sounds.
+225 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -78,6 +78,7 @@
 | Hollow Box Wind Riser.mp3 | 6.0 s | Swept wind breath rises through a hollow wooden box, accelerating to one peak |
 | Industrial Machinery Riser.mp3 | 6.0 s | Building machinery hum and rising air pressure building steadily to one peak |
 | Laminar Air Riser.mp3 | 4.0 s | Smooth air rises to one soft peak with gentle sub bloom |
+| Leather Strap Riser Build.mp3 | 6.0 s | Taut leather strap and soft wind rise and accelerate into a peak |
 | Low Jungle Drum Riser.mp3 | 4.0 s | Dense jungle drum-skin texture accelerating slowly toward one sharp peak |
 | Massive Low Star Riser.mp3 | 5.0 s | Deep grinding stone and metal texture accelerating to one heavy sub peak |
 | Mechanical Clicks Rising Riser.mp3 | 5.0 s | Four small metallic clicks tick upward over a gentle low swell to a soft peak |

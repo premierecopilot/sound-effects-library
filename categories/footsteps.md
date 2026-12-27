@@ -1,6 +1,6 @@
 # Footsteps
 
-344 sounds.
+345 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -65,6 +65,7 @@
 | Gravel Leaf Footsteps.mp3 | 4.0 s | Two people walk over gravel and leaves with crisp, crunching steps |
 | Heavy Boot Stomp Impact.mp3 | 3.5 s | Massed boots strike packed dirt in one heavy impact with a dusty outdoor tail |
 | Heavy Hoof Thud Landing.mp3 | 3.5 s | A heavy hoof lands on sand, followed by a wooden pole rattling briefly |
+| Hurried Gravel Running Steps.mp3 | 2.5 s | Hurried running steps crunch across loose gravel with light sole pressure |
 | Leather Boot Dirt Shuffle.mp3 | 1.5 s | A soft leather boot shuffles on packed dirt, leaving a short muted scuff |
 | Light Footstep Gravel Ground.mp3 | 1.5 s | A single light footstep lands on soft ground with faint gravel grit |
 | Light Footsteps On Dirt.mp3 | 4.5 s | Light shoe scuffs and small gravel crunches while walking on dry dusty dirt |

@@ -1,6 +1,6 @@
 # Whooshes & Swishes
 
-586 sounds.
+595 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -8,6 +8,9 @@
 
 | File | Duration | Description |
 |---|---|---|
+| Airy Cardboard Sheet Whoosh 02.mp3 | 5.0 s | A light cardboard sheet swept through air across a large empty concrete floor |
+| Airy Cardboard Sheet Whoosh 03.mp3 | 5.0 s | A light cardboard sheet swept through air across a large empty concrete floor |
+| Airy Cardboard Sheet Whoosh.mp3 | 5.0 s | A light cardboard sheet swept through air across a large empty concrete floor |
 | Airy Cloth Banner Swish.mp3 | 3.0 s | Lightweight cloth banner whooshing across a wooden edge, accelerating to a firm peak |
 | Airy Cloth Hand Swish.mp3 | 3.0 s | Quick light air swish with cloth edge and soft low-mid body |
 | Airy Cloth Swell.mp3 | 4.0 s | Smooth airy whoosh of cloth and air rising toward a soft peak |
@@ -52,6 +55,7 @@
 | Cotton Fabric Fast Whoosh.mp3 | 4.0 s | Thin cotton fabric is pulled rapidly across a wooden tabletop, arriving with a bright peak |
 | Curtain Air Whoosh.mp3 | 3.0 s | Fabric curtain swept through still air, rising then peaking sharply with a clean fade |
 | Dark Cloth Whoosh Pass.mp3 | 3.0 s | Low cinematic air whoosh with dark cloth texture sweeping across wide stereo |
+| Deflating Airy Downward Whoosh.mp3 | 3.5 s | Air deflates through a hollow wooden tube in a falling, decelerating pitched whoosh |
 | Descending Canvas Sack Whoosh.mp3 | 3.5 s | A heavy canvas sack swings downward through dry air and slows |
 | Descending Cardboard Tube Air.mp3 | 4.0 s | Air drawn slowly through a long cardboard tube, falling in pitch and fading |
 | Descending Plank Air Whoosh.mp3 | 4.0 s | A long wooden plank drags slowly through air and lands softly |
@@ -141,6 +145,7 @@
 | Taut Nylon Cord Whoosh.mp3 | 4.0 s | Taut nylon cord pulled faster across a wooden floor, rising to one arrival |
 | Taut Silk Air Whoosh.mp3 | 4.5 s | Fast air rushes past a taut silk ribbon, peaking sharply at arrival |
 | Thick Cloth Court Whoosh.mp3 | 3.5 s | Thick cloth is swept sharply across a wooden court, accelerating to a clean peak |
+| Thick Fabric Fast Whoosh.mp3 | 5.0 s | Thick fabric is swept quickly through still air, rising to a soft peak and fading |
 | Thick Paper Sheet Swish.mp3 | 3.5 s | Thick paper sheet snapped through still air with a fast airy swish |
 | Thin Cloth Downward Swish.mp3 | 3.5 s | A thin cloth sheet is cut sharply through the air, pitch dropping to a clean stop |
 | Thin Wooden Board Swish.mp3 | 3.5 s | A thin wooden board pulled rising through the air, peaking sharply then fading |
@@ -198,6 +203,7 @@
 | Air Swoosh Finger Snap.mp3 | 2.5 s | Short breathy air pass-by ending in a tight percussive finger snap |
 | Air Through Metal Pipe Whoosh.mp3 | 4.0 s | Air is forced through a large metal pipe, accelerating and peaking sharply at arrival |
 | Airy Fast Left Whoosh.mp3 | 3.5 s | A soft synthetic air rush passing sideways with a quick fade |
+| Airy Fast Paddle Whoosh.mp3 | 4.0 s | A flat wooden paddle sweeps quickly across a steel surface with a soft airy whoosh |
 | Airy Fast Pass Whoosh.mp3 | 3.0 s | Breathy air sweeping past with a soft body that accelerates and peaks at arrival |
 | Airy Fast Whoosh 02.mp3 | 3.0 s | Soft airy whoosh of a body-sized mass pushing air past, single peak |
 | Airy Fast Whoosh.mp3 | 3.5 s | An airy whoosh passes sideways and ends abruptly without residual noise |
@@ -372,6 +378,7 @@
 | Metal Chassis Whoosh.mp3 | 3.5 s | Air passing over a metal chassis, accelerating then settling into a soft tail |
 | Metal Ladle Air Whoosh.mp3 | 3.8 s | A metal ladle swung through open air, peaking bright at arrival |
 | Metal Letter Tiles Slide.mp3 | 3.0 s | Flat metal letter tiles glide along a polished aluminium rail and stop crisply |
+| Metal Pan Drawn Away.mp3 | 4.0 s | A metal pan slides away across a counter, its airy sweep fading into silence |
 | Metal Ruler Reverse Whoosh.mp3 | 4.0 s | A metal ruler swings through open air in a reverse whoosh that fades into a hollow tail |
 | Metal Tube Upward Whoosh.mp3 | 3.0 s | Air is pushed through a metal tube in a clean upward whoosh peaking at arrival |
 | Metallic Air Sweep.mp3 | 6.0 s | Bright airy metallic sweep accelerating into a sharp peak with rising pitch |
@@ -440,6 +447,7 @@
 | Rising Hangar Wind Whoosh.mp3 | 4.0 s | Wind rises across a large empty hangar, accelerating smoothly to one exact peak |
 | Rising Metal Tube Whoosh.mp3 | 4.0 s | Air rushes through a narrow metal tube, gaining speed to a sharp peak |
 | Rising Tool Swap Whoosh.mp3 | 3.5 s | A tool swaps in a hand with a fast rising airy whoosh |
+| Rising Wind Deck Whoosh.mp3 | 4.0 s | Wind rises across an open wooden deck, swelling into a clean arrival |
 | Slow Reverse Air Whoosh.mp3 | 4.0 s | Slow airy whoosh draws inward and peaks at arrival with warm low-mid body |
 | Smooth Rising Air Whoosh.mp3 | 3.0 s | Smooth accelerating air rush with a soft tonal edge, wide and clean |
 | Soft Reverse Air Whoosh.mp3 | 4.0 s | Soft reverse whoosh of air rushing through an empty concrete corridor |
@@ -539,6 +547,7 @@
 | Festive Warm Airy Whoosh.mp3 | 3.0 s | A warm airy swish rising gently with subtle bell dust at its peak |
 | Filtered Air Descending Transition.mp3 | 3.0 s | Short filtered air descends softly with fabric texture and settles |
 | Filtered Air Whoosh Rise.mp3 | 3.5 s | Soft filtered air rising quickly across a steel bar, peaking then airy and gentle |
+| Fine Flour Dust Swish.mp3 | 4.0 s | Fine flour dust drifts through the air above a wooden board with a soft airy swish |
 | Floating Motion Air Swish.mp3 | 3.0 s | Soft air swishes past in a gentle curve with subtle high sparkle |
 | Forward Airy Whoosh.mp3 | 3.0 s | Gentle airy fabric and breath whoosh accelerating toward a soft warm peak |
 | Gentle Airy Festive Whoosh.mp3 | 3.0 s | A short airy whoosh with a faint sleigh bell trail fading softly |

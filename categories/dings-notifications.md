@@ -1,6 +1,6 @@
 # Dings & Notifications
 
-223 sounds.
+224 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -205,6 +205,7 @@
 | Copper Coins Glass Jar.mp3 | 2.5 s | Loose copper coins pour into a thick glass jar, cascading into metallic clinks on wood |
 | Crisp Cash Tick Snap.mp3 | 1.2 s | A subtle cash tick with crisp paper texture and a light snap |
 | Gold Band Metallic Roll.mp3 | 2.5 s | A thin metal ring drops onto hard marble and rolls to rest, ringing briefly |
+| Green Gemstones Counter Clicks.mp3 | 2.5 s | A handful of green gemstones drops onto a wooden counter with bright clicks |
 | Heavy Metallic Coin Drop.mp3 | 4.0 s | Single heavy metal coin impact with dense ringing tail and resonance |
 | Loose Coins Ceramic Dish.mp3 | 2.5 s | A handful of loose coins drops into a ceramic dish with bright metallic ringing |
 | Metal Coin Glass Set.mp3 | 2.0 s | A small metal coin is set down on a glass tabletop with a bright ringing tail |

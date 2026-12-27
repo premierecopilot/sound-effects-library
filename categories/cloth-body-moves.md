@@ -1,6 +1,6 @@
 # Cloth & Body Moves
 
-615 sounds.
+625 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -33,6 +33,7 @@
 | Canvas Fire Hose Unroll.mp3 | 3.5 s | A heavy canvas fire hose unrolls across packed soil, leaves and gravel |
 | Canvas Hose Dragged Gravel.mp3 | 4.0 s | A coiled canvas hose is dragged slowly across loose outdoor gravel |
 | Canvas Jacket Steel Crouch.mp3 | 2.5 s | A thick canvas jacket rustles as someone crouches onto cold steel |
+| Canvas Net Stone Thump.mp3 | 2.0 s | Coarse canvas net snaps over stone with rope rattle and dull thump |
 | Canvas Sleeve Whisper.mp3 | 2.0 s | Stiff canvas jacket sleeve rubbing slowly against itself, soft fabric whisper |
 | Canvas Table Swish.mp3 | 2.5 s | A heavy canvas sheet is dragged quickly across a wooden table surface |
 | Canvas Tent Fabric Scuffle.mp3 | 3.0 s | Nylon tent canvas scrapes against skin and ground in quick staggered scuffles |
@@ -144,6 +145,7 @@
 | Face Mask Unfold Pressed.mp3 | 6.0 s | A face mask unfolds and presses onto skin with moist fabric and light peel |
 | Falcon Glove Feather Rustle.mp3 | 3.0 s | Soft leather glove and feathers rustling as a bird shifts on a hand |
 | Falling Cloth Banner Swoosh.mp3 | 4.0 s | A wide cloth banner drops through air with a slowing pitch and soft hollow settle |
+| Fast Cotton Jacket Whoosh.mp3 | 4.0 s | A heavy cotton jacket is swept quickly past the air, creating a soft wide whoosh |
 | Fast Silk Whoosh 02.mp3 | 3.5 s | Heavy silk drawn quickly across a polished wooden table, building to a sharp peak |
 | Fast Silk Whoosh 03.mp3 | 4.0 s | Heavy silk drawn quickly across a polished wooden table, building to a sharp peak |
 | Fast Silk Whoosh.mp3 | 3.5 s | Heavy silk drawn quickly across a polished wooden table, building to a sharp peak |
@@ -174,6 +176,7 @@
 | Heavy Canvas Tarp Pull.mp3 | 3.0 s | A large canvas tarpaulin is pulled taut, with deep rustle and settling tail |
 | Heavy Cloth Settling Descent.mp3 | 3.0 s | Heavy cloth settles softly with a slow descent and short dry tail |
 | Heavy Cloth Skin Friction Pass.mp3 | 3.0 s | Dense cloth and skin friction slides over a heavy animal, peaking softly |
+| Heavy Cloth Whoosh Swing.mp3 | 4.5 s | Heavy cloth fabric swings through still air in a rising accelerating whoosh |
 | Heavy Curtain Pulled Closed.mp3 | 4.0 s | Thick cloth curtain slides slowly closed along a metal rail, softly fading |
 | Heavy Jacket Sleeve Rub.mp3 | 2.0 s | A heavy cotton jacket sleeve rubs quietly as someone shifts on dry earth with small gravel movement |
 | Heavy Robe Cloth Rustle.mp3 | 3.0 s | Layered heavy fabric rubbing softly as robes shift together in a close dry space |
@@ -194,6 +197,7 @@
 | Knotted Sprout Ribbon Tying.mp3 | 3.0 s | Dry fabric and stem friction with delicate small twists of a tied sprout |
 | Lace Over Leather Drag.mp3 | 2.5 s | Lace fabric dragged slowly over a smooth leather surface with soft friction |
 | Lapel Mic Click.mp3 | 2.0 s | Soft fabric rustle with a tiny plastic click and quick clothing brush |
+| Leather Glove Cloth Brush.mp3 | 2.0 s | A dark leather glove brushes quickly across rough cotton cloth with soft friction |
 | Leggings Fabric Brush Rustle.mp3 | 1.8 s | Soft athletic fabric brushing once against a padded mat, gentle and close |
 | Light Cloth Jacket Whoosh.mp3 | 4.0 s | A light cloth jacket is swept through still air, accelerating into a gentle arrival |
 | Light Cloth Settle Shift.mp3 | 2.0 s | A light cloth shifting and settling softly with a gentle attack and short tail |
@@ -242,6 +246,7 @@
 | Satin Ribbon Snap Tap.mp3 | 1.8 s | A satin ribbon snaps sharply, followed by a soft wooden tabletop tap in a dry space |
 | Scissor Cuts Grey Cotton.mp3 | 1.2 s | Steel scissor blade cutting grey cotton with soft fiber tearing |
 | Sequin Shimmer Close.mp3 | 3.0 s | Thousands of tiny metallic sequins whisper and shift against soft cloth |
+| Sheep Wool Fence Rip.mp3 | 2.0 s | A tuft of sheep wool is pulled cleanly from a rough wooden fence post |
 | Shirt Button Snaps Thump.mp3 | 3.0 s | Two crisp button snaps through cotton with a restrained low-mid thump underneath |
 | Shirt Cuff Watch Band.mp3 | 1.5 s | Stiff cotton shirt cuff sliding over a brushed steel watch band |
 | Shirt Sleeve Smoothing Rustle.mp3 | 2.0 s | Soft cotton sleeve rubbing gently as a shirt is smoothed in a dry close space |
@@ -264,6 +269,7 @@
 | Single Cloth Swish Rise.mp3 | 2.0 s | Soft cloth swish with fabric tension, light airy edge and clean tail |
 | Sleeve Cloth Barbell Rotation.mp3 | 1.5 s | Cloth sleeve friction with a brief barbell handle turn and light iron contact |
 | Sleeve Movement Fingertip Brush.mp3 | 1.8 s | A sleeve moving softly with a faint fingertip brush on fabric above a surface |
+| Slow Canvas Sheet Swish.mp3 | 4.5 s | A heavy canvas sheet is dragged slowly through open air with a soft airy swish |
 | Slow Canvas Stage Drop.mp3 | 5.0 s | A taut canvas sheet slowly lowers and settles across a wooden stage floor |
 | Slow Heavy Curtain Swish.mp3 | 3.5 s | A heavy fabric curtain slides along a wooden rail, accelerating then settling softly |
 | Soft Cloth Chest Press.mp3 | 2.0 s | Gentle fabric press against chest with muted low-mid warmth and dry tail |
@@ -562,6 +568,7 @@
 | Leather Bag Hand Pats.mp3 | 4.0 s | Hands rhythmically pat a suspended leather punching bag in a gym room |
 | Leather Bag Strap Lowering.mp3 | 2.0 s | A soft leather bag strap is adjusted and lowered onto a wooden table |
 | Leather Belt Swipe.mp3 | 3.5 s | A rolled leather belt sweeps past a wooden door frame, peaking then fading |
+| Leather Dragon Wing Unfold.mp3 | 2.5 s | Dry leather wing membrane slowly unfurls and snaps open over a thin frame |
 | Leather Glove Canvas Strap 02.mp3 | 2.0 s | A soft leather glove flexes and tightens on a dry canvas strap with a brief creak |
 | Leather Glove Canvas Strap.mp3 | 2.0 s | A soft leather glove flexes and tightens on a dry canvas strap with a brief creak |
 | Leather Glove Clap.mp3 | 1.5 s | Two leather gloves smack together in a single sharp dry clap |
@@ -594,6 +601,8 @@
 |---|---|---|
 | Air Pass Swish.mp3 | 1.5 s | Hand moves through air with light turbulence and brief natural envelope |
 | Clay Pot Scrape.mp3 | 1.5 s | A hand brushes away from clay with a brief dry ceramic scrape |
+| Crow Snatch Wing Flutter.mp3 | 2.5 s | A crow grabs a cloth sack with quick wing flutter on rough wooden planks |
+| Crushed Biscuit Pouch Crackle.mp3 | 2.0 s | A leather pouch of dry biscuits is crushed slowly between hands with a crackle |
 | Dance Wooden Sticks Tapping.mp3 | 4.0 s | Two wooden sticks tapping together in a rhythmic dance pattern with dry knock |
 | Foam Pad Frame Thud.mp3 | 2.0 s | Dense foam padding presses against metal with a muted soft fibrous thud |
 | Hemp Rope Cut Falling.mp3 | 2.5 s | Thick hemp rope cut and falling slack onto dusty ground |
@@ -635,6 +644,7 @@
 | Leather Belt Snap.mp3 | 1.5 s | A light leather belt snaps while soft cloth shifts against it |
 | Leather Muzzle Strap Buckle.mp3 | 3.0 s | A stiff leather strap creaks as a metal buckle clicks tightly shut |
 | Leather Strap Buckle.mp3 | 2.5 s | Leather strap buckle lands with a dull thud and light metallic jingle |
+| Metal Buckle Brass Clink.mp3 | 2.0 s | A metal buckle snaps shut on a stiff leather strap with a ringing clink |
 | Metal Rings Tapping Fabric.mp3 | 2.0 s | Metal rings tap lightly on stiff embroidered cotton with small bright clicks |
 | Metal Tag Collar Jingle.mp3 | 2.0 s | Metal dog tags jingling lightly on a nylon collar with small bright clinks |
 | Nylon Gear Strap Rustle.mp3 | 2.5 s | Short nylon fabric and strap shuffle with a quick attack and fast decay |

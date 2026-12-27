@@ -1,6 +1,6 @@
 # Nature & Weather
 
-160 sounds.
+166 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -59,6 +59,7 @@
 | Dry Leaf Rustle Accent.mp3 | 1.3 s | Dry crisp leaves rustling with a slight wind push, naturally detailed |
 | Dry Leaves Branch Rustle.mp3 | 3.0 s | A small branch rustling with dry leaves and faint outdoor air |
 | Dry Stem Snap Leaves.mp3 | 2.0 s | Dry fruit stem snapping lightly as a branch sways against thin leaves outdoors |
+| Dry Twig Snap 02.mp3 | 1.5 s | A single dry twig snaps sharply in a quiet forest with a woody crack |
 | Dry Twig Snap.mp3 | 2.0 s | Dry twig snapping under a small clawed foot on a rocky ledge |
 | Dry Twig Wreath Handling.mp3 | 2.5 s | Dry twigs snap and rub against each other while a wreath is handled |
 | Dry Twigs Rustling.mp3 | 2.5 s | Brittle dry twigs crackle and rustle as wind moves through them |
@@ -69,6 +70,8 @@
 | Fresh Herb Stems Gathering.mp3 | 2.2 s | Fresh herb stems gathered in one hand with soft leafy friction and delicate stem taps |
 | Garden Leaf Rustle Foley.mp3 | 3.0 s | Dry stems and soft soil rustle briefly as leaves brush close to the mic |
 | Garden Plants Harvesting Rustle.mp3 | 3.0 s | Delicate leaf rustles and soft stems plucked by hand from aromatic garden plants |
+| Gathered Grass Stalks Rustle.mp3 | 3.0 s | A bundle of dry grass stalks is pulled and gathered with a brief snap |
+| Grass Blades Rustle Snap.mp3 | 3.0 s | Tall dry grass blades are brushed and pulled with a soft papery rustle |
 | Green Stems Rustle Crate.mp3 | 2.0 s | Pile of cut green stems set on a wooden crate with soft leafy rustle |
 | Green Wood Earth Thud.mp3 | 3.0 s | Heavy green-wood log dropped onto packed earth with a deep blunt thud |
 | Greenhouse Leaf Rustle.mp3 | 3.0 s | Soft papery tomato leaves shifting gently with irregular transients and moist green character |
@@ -93,6 +96,7 @@
 | Plant Branch Dry Rustle.mp3 | 3.0 s | Light dry rustle of trailing branch brushing across textured concrete, soft leaf friction |
 | Plucked Berry Leaf Snap.mp3 | 2.0 s | A small berry plucked from waxy evergreen leaves with a woody snap |
 | Roots Pushing Glass Grind.mp3 | 6.0 s | Damp soil and wooden roots slowly grinding and creaking against thick glass |
+| Scurrying Leaves Forest Rustle.mp3 | 3.0 s | Dry autumn leaves rustle as a small animal scurries across the forest floor |
 | Scythe Through Dry Grass.mp3 | 4.0 s | A thin steel scythe rasps slowly through dry brittle grass stalks outdoors |
 | Serrated Stems Snap.mp3 | 2.0 s | Bunch of serrated green stems bent sharply and released in a springy snap |
 | Sharp Snake Hiss Burst.mp3 | 2.0 s | Bright sibilant air burst rushing through dry grass in a short hiss |
@@ -145,12 +149,14 @@
 | Granular Wall Grit Trickle.mp3 | 3.0 s | Tiny granular clicks of loose grit trickling down a wall with dust |
 | Gravel Debris Dump Cascade.mp3 | 4.0 s | Rocks and dirt cascading from a truck bed with gritty settling rumble |
 | Gravel Dust Trickle.mp3 | 3.0 s | Small gravel and dust trickling on concrete with a gentle attack |
+| Gravel Stone Slab Scrape.mp3 | 2.5 s | A stone slab is lowered slowly onto packed gravel with a grainy scrape |
 | Gritty Stone Block Crumble.mp3 | 2.0 s | Gritty mineral crumble with a small rocky snap as stone breaks |
 | Hand Sifting Dry Soil.mp3 | 2.0 s | Crisp granular rustle of earthy grains brushing together as soil is sifted |
 | Heavy Basalt Rock Slam.mp3 | 3.5 s | Dry heavy basalt rock slams down with firm granular attack and short dust tail |
 | Loose Pebbles Tumbling Clatter.mp3 | 2.5 s | Small loose pebbles tumble down a damp stone floor and clatter to rest |
 | Masonry Wall Crumbling Grind.mp3 | 5.0 s | Brick and mortar wall grinding and crumbling into debris with dust |
 | Packed Earth Block Thud.mp3 | 1.5 s | Soft packed earth thud with a crumbly edge when placed down |
+| Pebble Drop Stone Floor.mp3 | 2.0 s | A small pebble drops onto a flat stone floor with one crisp click |
 | Pebble Rolling Gravel.mp3 | 2.5 s | Smooth pebble slowly rolling across dry gravel with a gritty texture |
 | Pebble Strikes Tin Roof.mp3 | 3.0 s | A hard stone pebble strikes a corrugated tin roof, producing a sharp metallic rattle with short resonance |
 | Pebble Tap Sandstone.mp3 | 1.5 s | A small stone pebble is placed onto a sandstone slab with a dry click |

@@ -1,6 +1,6 @@
 # Paper & Writing
 
-495 sounds.
+498 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -18,6 +18,7 @@
 | Cardboard Box Crushing Crumple.mp3 | 3.5 s | Cardboard box slowly crushed under weight, descending crumple of collapsing wood fibre |
 | Cardboard Box Floor Set.mp3 | 2.2 s | Cardboard box lifted and set down on hard concrete, with papery texture |
 | Cardboard Box Knuckle Tap.mp3 | 2.0 s | A hollow cardboard box is knocked once with a knuckle, resonating dryly |
+| Cardboard Box Lid Lift 02.mp3 | 2.5 s | A cardboard box lid is lifted and set down on a wooden table with paper rustle |
 | Cardboard Box Lid Lift.mp3 | 2.0 s | A cardboard box lid lifted and set down on a wooden floor with a hollow slide |
 | Cardboard Box Lid Snap.mp3 | 1.5 s | Thick cardboard box lid snapping shut on a wooden floor |
 | Cardboard Box Lift Scrape.mp3 | 2.0 s | Cardboard takeout box is lifted off a plastic tray with a soft scrape |
@@ -264,6 +265,7 @@
 | Paper Page Turn 06.mp3 | 2.0 s | Soft paper page turns briskly over a wooden desk with a thin rustle |
 | Paper Page Turn Gentle.mp3 | 2.0 s | Soft paper page turning and settling on a wooden stand |
 | Paper Page Turn.mp3 | 1.2 s | A thin paper page flips over with a light rustling flutter |
+| Paper Pages Fanning Flip.mp3 | 3.0 s | A heavy book cover lifts and pages fan in one smooth papery flip |
 | Paper Pages Flipping Shuffle.mp3 | 3.0 s | Paper pages flip and shuffle with soft irregular attacks in a dry room |
 | Paper Stack Cloth Press.mp3 | 2.0 s | Heavy paper stack pressed flat onto a wooden desk, muffled papery thud |
 | Paper Stack Slide.mp3 | 2.5 s | Stack of printed pages squared and slid across a wooden desk, light flicking |
@@ -481,6 +483,7 @@
 | Paper Sheet Flick.mp3 | 1.5 s | A thin stiff paper sheet snaps open over a wooden table |
 | Paper Sheet Tabletop Placement.mp3 | 2.6 s | A single sheet of paper settles onto a wooden table with a dry rustle |
 | Paper Sheets Flutter.mp3 | 2.5 s | Paper sheets fanned and set down on a wooden table with a flutter |
+| Paper Sheets Squared Desk.mp3 | 2.0 s | Light paper sheets being stacked and squared on a wooden desk |
 | Paper Sheets Squared Tapping.mp3 | 2.0 s | Paper sheets are squared and tapped together on a desk with crisp rustle |
 | Paper Sleeve Slide.mp3 | 2.0 s | Paper sleeve sliding out of an empty box with dry rustling friction |
 | Paper Slide Brush.mp3 | 2.0 s | Light paper slides across a surface with a soft brushing decay |

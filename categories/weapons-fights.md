@@ -1,6 +1,6 @@
 # Weapons & Fights
 
-122 sounds.
+123 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -17,6 +17,7 @@
 | Bow Shot Impact.mp3 | 3.0 s | Bowstring releases with a sharp snap and dull target thud |
 | Bronze Blade Bow Clash.mp3 | 4.0 s | Wet bronze blade resonance and taut bowstring hum sound together with a soft metallic attack |
 | Dull Iron Plate Clang.mp3 | 3.0 s | Heavy iron plate struck and quickly dampened with a harsh short echo |
+| Flint Blade Bench Clack.mp3 | 2.0 s | Flint blade sets onto a wooden bench with a stony clack |
 | Harpoon Gun Launch Swish.mp3 | 4.0 s | Compressed air launches a harpoon with a metallic swish flying away |
 | Heavy Axe Swing Whoosh.mp3 | 2.2 s | A heavy axe swinging through air with a thick low whoosh and fast decay |
 | Heavy Blade Concrete Scrape.mp3 | 5.0 s | A heavy steel blade drags slowly across rough concrete with gritty scraping |

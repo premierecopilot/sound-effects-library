@@ -1,6 +1,6 @@
 # Tools & Machines
 
-478 sounds.
+484 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -148,6 +148,7 @@
 | Small Tool Scratches.mp3 | 3.0 s | Short crisp scratches of a small scraper on metal with light ticks |
 | Soft Mallet Drum Knock.mp3 | 2.5 s | A soft wooden mallet knocking once on a straw-wrapped drum |
 | Soft Pickaxe Stone Tap.mp3 | 1.5 s | A muted pickaxe tap on rock with a faint metallic residue and brief tail |
+| Soft Rubber Mallet Tap.mp3 | 1.5 s | A soft rubber mallet taps a thick wooden board with a dull, damped knock |
 | Springy Ratchet Wrench Clicks.mp3 | 2.5 s | Three steel detents click and release springily from a wrench |
 | Steel Fence Post Hammer.mp3 | 2.5 s | A metal hammer strikes a steel fence post with a sharp metallic ring |
 | Steel Hammer Strike Wood.mp3 | 3.0 s | Sharp steel hammer striking a wooden beam outdoors with a short slap-back echo |
@@ -164,6 +165,7 @@
 | Tool Handle Pull Whoosh.mp3 | 3.0 s | Metal and plastic tool handle yanked away with a frictional scrape and soft thump |
 | Trowel Scrape Soil.mp3 | 2.5 s | Metal trowel scraping lightly across packed soil with a gritty scrape |
 | Trowel Scraping Wet Plaster.mp3 | 3.0 s | Trowel dragged through wet plaster on brick with gritty mineral drag and soft body |
+| Trowel Tap Dry Soil.mp3 | 1.5 s | A metal trowel taps dry soil once, with a crisp woody click outdoors |
 | Wooden Loom Threads Tapped.mp3 | 4.0 s | Wooden loom threads tapped and combed with soft rhythmic knocks in warm wood |
 | Wooden Mallet Frozen Strike.mp3 | 3.0 s | A dull wooden mallet strikes a dense frozen block resting on a cutting board |
 | Wooden Mallet Impact.mp3 | 2.6 s | A wooden mallet striking thick oak with a firm, punchy attack and short dry tail |
@@ -216,6 +218,7 @@
 | Excavator Bucket Scoop Swing.mp3 | 5.0 s | Excavator bucket scooping earth with gravel tumbling and hydraulic whoosh |
 | Excavator Digging Soil Scrape.mp3 | 5.0 s | Steel excavator bucket biting soil with gravel scrape and hydraulic hiss |
 | Factory Press Stamping Thud.mp3 | 3.0 s | Metallic press stamping rhythmically with a dull thud and brief ringing decay |
+| Forged Steel Bat Clank.mp3 | 3.0 s | A forged steel press head clanks sharply against a willow bat on a wooden table |
 | Forged Steel Dumbbell Clink.mp3 | 1.5 s | Sharp metallic clinking of forged steel with a dense mid-range body |
 | Fuel Nozzle Clunk.mp3 | 3.0 s | A fuel pump nozzle squeezed and clunking into a metal filler neck |
 | Galvanized Steel Coil Scrape.mp3 | 3.0 s | A heavy galvanized steel coil shifts slowly across a concrete floor with metal scraping |
@@ -239,6 +242,7 @@
 | Heavy Reverse Gear Clunk.mp3 | 1.5 s | Heavy lever dropping into a slot with a dull metal body and fast decay |
 | Heavy Roller Table Rumble.mp3 | 4.0 s | Iron bearings and rollers turning under load, low grinding rumble with metallic rattle |
 | Heavy Safe Bolts Retracting.mp3 | 4.0 s | Thick steel bolts retracting with deep metallic clunks and a lingering tail |
+| Hospital Cart Tray Clatter.mp3 | 3.0 s | A heavy hollow cart wheel rolls over a metal threshold, then a steel tray clatters on tile |
 | Hot Press Steam Venting.mp3 | 3.0 s | Pressurized air venting from a hot press with soft hiss and faint crackle |
 | Hot Steel Rack Ticking.mp3 | 3.0 s | Hot steel settling onto a metal rack, with faint cooling ticks and light scrape |
 | Hydraulic Dump Bed Clunk.mp3 | 3.0 s | Heavy metal bed release clunk with fluid hiss and short industrial tail |
@@ -267,6 +271,7 @@
 | Metal Tray Clank.mp3 | 2.0 s | A metal loading tray slides into place with a sharp clank and rattle |
 | Metal Valve Knob Clunk.mp3 | 2.0 s | A stiff metal valve knob turned with creaking resistance and a firm clunk |
 | Microphone Stand Clink.mp3 | 1.5 s | A metal microphone stand is clinked once by a finger on a brass clamp |
+| Microphone Stand Slow Lower.mp3 | 2.0 s | A microphone stand arm is lowered slowly on a metal hinge with a soft mechanical slide |
 | Mill Scale Flakes Cracking.mp3 | 2.0 s | Brittle flakes crack and tick on a cooling steel surface with tiny dry crackles |
 | Padded Iron Stack Thud.mp3 | 2.8 s | Muffled padded thud of a dumbbell stack with a short iron ring |
 | Pallet Jack Ratchet Swish.mp3 | 4.0 s | Metal pivot handle swung and released, short ratchet tail in a warehouse |
@@ -293,6 +298,7 @@
 | Steel Cable Settle.mp3 | 3.0 s | Thick steel cables gently vibrating and settling with a warm, soft decaying ring |
 | Steel Chain Lock Drop.mp3 | 2.0 s | Steel chain and lock released and dropped with metallic rattle and click |
 | Steel Chain Table Pour.mp3 | 3.0 s | Heavy steel chain links pour onto a solid wooden table with metallic clattering and ringing |
+| Steel Clamp Click Lowering.mp3 | 2.5 s | A heavy steel press clamp slowly lowers onto a bat, ending in a precise metallic click |
 | Steel Coil Roller Rumble.mp3 | 3.5 s | Steel coil rolling slowly on rollers with rhythmic rumble and light ticks |
 | Steel Guide Rod Clank.mp3 | 2.5 s | Close steel weight plate sliding on a guide rod with a crisp metallic click |
 | Steel Indenter Press Clamp.mp3 | 3.0 s | Indenter pressing firmly onto a steel sample with a hard metallic clamp |

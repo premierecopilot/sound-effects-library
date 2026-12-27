@@ -1,6 +1,6 @@
 # Animals
 
-79 sounds.
+80 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -12,6 +12,7 @@
 | Bright Cartoon Duck Quack.mp3 | 1.5 s | A short bright duck quack with a soft feathery puff in a dry room |
 | Chicken Soft Clucks.mp3 | 2.2 s | A large chicken giving a few quiet throaty clucks with light feather rustling outdoors |
 | Chickens Pecking Feed.mp3 | 3.0 s | Several chickens peck beside a feed trough with dry beak taps and feather rustle |
+| Crows Swooping Airy Pass.mp3 | 4.0 s | A flock of crows swoops overhead with a feathery descending swish and wing rush |
 | Distant Seagull Cry.mp3 | 3.0 s | A lone seagull cries over open water with soft wind drifting around |
 | Falcon Hood Chirp.mp3 | 3.0 s | Soft leather hood rustling with one short sharp bird chirp outdoors |
 | Feathered Wing Flutter Flaps.mp3 | 2.0 s | Two quick soft airy flaps of feathered wings with cloth-like texture |
