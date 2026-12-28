@@ -1,6 +1,6 @@
 # Risers & Tension
 
-225 sounds.
+227 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -103,6 +103,7 @@
 | Rising Breath Air Swell.mp3 | 4.0 s | A soft filtered breath swells upward and peaks sharply before fading gently |
 | Rising Cello Tonal Riser.mp3 | 6.0 s | Accelerating rising riser of bowed cello string with soft brushed metal shimmer |
 | Rising Ceramic Transition Swell.mp3 | 3.5 s | Smoothly gathering rising tone with refined ceramic resonance building to one bright arrival peak |
+| Rising Cinematic Brass Riser.mp3 | 6.0 s | A bowed brass cymbal and taut leather drum swell upward through a wide hall |
 | Rising Cistern Pipe Tone.mp3 | 6.0 s | A metal pipe resonates in a concrete cistern, rising steadily to one sharp peak |
 | Rising Crystal Hum Swell.mp3 | 6.0 s | A dense crystal shard hums and gathers energy, climbing steadily to a single peak |
 | Rising Digital Data Sweep.mp3 | 5.0 s | Filtered electronic chirps rise and tighten over a cold metal server chassis |
@@ -176,6 +177,7 @@
 | Taut Steel Cable Swell.mp3 | 5.0 s | A bowed steel cable under tension slowly rises to one peak and fades cleanly |
 | Tense Cane Air Riser.mp3 | 4.0 s | Thin wooden cane held in hand with faint creak and rising air swell |
 | Tense Creaking Wood Riser.mp3 | 4.0 s | Bowed wooden tone rises steadily in a dark, close room, creaking tension |
+| Tight Rope Riser.mp3 | 6.0 s | A hemp rope tightening over a wooden pulley, rising steadily to one peak |
 | Tightening Rope Riser.mp3 | 4.0 s | Rope tightening and wood creaking, rising steadily to a single peak |
 | Wooden Shutter Closing Riser.mp3 | 6.0 s | A wooden shutter is pulled rapidly closed, with hollow rising tension ending abruptly |
 | Wooden Top Spinning Hum.mp3 | 5.0 s | Wooden spinning top gains speed with a slow rising warm hum |

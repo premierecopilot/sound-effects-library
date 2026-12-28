@@ -1,6 +1,6 @@
 # Cartoon & Comedy
 
-111 sounds.
+112 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -133,6 +133,7 @@
 | Comedic Slide Whistle Down.mp3 | 2.5 s | Wooden toy whistle descending with a breathy attack and hollow falling tail |
 | Comedic Slide Whistle Downer.mp3 | 3.0 s | Smoothly descending hollow wooden whistle glide ending in a soft landing |
 | Descending Slide Whistle Down.mp3 | 3.0 s | A smooth wooden whistle tone sliding downward and settling softly at the end |
+| Hollow Brass Wah Slide.mp3 | 3.0 s | A tuned brass slide whistle falls in pitch with a hollow comedic cartoon wobble |
 | Muted Tuba Boing Blat.mp3 | 2.5 s | A soft boing-like muted tuba blat with wooden body and quick decay |
 | Party Whistle Short Blow.mp3 | 2.0 s | Plastic party whistle blows one short wavering tone with a breathy attack |
 | Plastic Party Whistle Blow.mp3 | 2.0 s | Plastic party whistle blows one short wavering tone with a breathy attack |

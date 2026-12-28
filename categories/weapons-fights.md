@@ -1,6 +1,6 @@
 # Weapons & Fights
 
-123 sounds.
+124 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -92,6 +92,7 @@
 | Debris Pass-By Sweep.mp3 | 4.0 s | Tumbling wood and metal fragments rush past, sweeping side to side with gritty texture |
 | Dense Wooden Door Slam.mp3 | 4.0 s | A firm fist striking a heavy oak door, with a reverberant hallway tail |
 | Heavy Iron Chain Snap.mp3 | 3.0 s | Iron chains whip out, clinking links snapping taut with a sharp metal crack |
+| Heavy Iron Rod Set Down.mp3 | 2.5 s | A heavy iron rod is set down on stone flooring, producing a forged metallic clank with a clean tail |
 | Iron Cannonball Clunk.mp3 | 3.0 s | A dull heavy iron ball clunks onto stone with a rusty, resonant ring |
 | Nylon Cord Snap Crack.mp3 | 2.5 s | Taut braided nylon cord snaps under tension with a sharp crack and rattle |
 | Rifle Receiver Mat Drop.mp3 | 4.0 s | A solid steel rifle receiver drops onto a rubber mat with a metallic attack |

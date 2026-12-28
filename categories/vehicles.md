@@ -1,6 +1,6 @@
 # Vehicles
 
-193 sounds.
+194 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -116,6 +116,7 @@
 | Distant Heavy Metal Creak.mp3 | 5.0 s | Distant heavy metal creaks and hydraulic settles with a low structural body and long tail |
 | Dump Bed Gravel Pour.mp3 | 5.0 s | Hydraulic bed creak with gravel and dirt pouring onto tracks, granular settle |
 | Hands Press Car Hood.mp3 | 3.0 s | Two hands press a car hood producing a dull padded metal thud |
+| Heavy Car Crash Impact.mp3 | 4.5 s | A heavy car collision crushes sheet metal, followed by brief debris scattering outdoors |
 | Heavy Gravel Dump Thud.mp3 | 5.0 s | Massive gravel and asphalt cascade hitting a paver with a deep sub thud |
 | Heavy Spring Leaf Thunk.mp3 | 2.1 s | Heavy metal spring leaf thunk with damp attack and quick decay |
 | Patting Car Hood Thump.mp3 | 2.2 s | Hand patting a sheet metal hood with dry fabric brush and hollow thump |

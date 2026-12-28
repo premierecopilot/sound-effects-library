@@ -1,6 +1,6 @@
 # Cloth & Body Moves
 
-625 sounds.
+628 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -572,6 +572,7 @@
 | Leather Glove Canvas Strap 02.mp3 | 2.0 s | A soft leather glove flexes and tightens on a dry canvas strap with a brief creak |
 | Leather Glove Canvas Strap.mp3 | 2.0 s | A soft leather glove flexes and tightens on a dry canvas strap with a brief creak |
 | Leather Glove Clap.mp3 | 1.5 s | Two leather gloves smack together in a single sharp dry clap |
+| Leather Gloves Brush Snap.mp3 | 1.5 s | Two dry leather gloves brush together with soft cloth friction and a tiny papery snap |
 | Leather Gloves Over Table.mp3 | 2.0 s | Two dry leather gloves rub slowly together across a wooden table surface |
 | Leather Grip Tightening.mp3 | 2.0 s | Fingers tightening around a worn leather grip with creaking hide |
 | Leather Handbag Strap Swing.mp3 | 1.5 s | Leather handbag strap swung over a shoulder with creaking and a buckle tap |
@@ -592,7 +593,9 @@
 | Seated Man Shift.mp3 | 1.5 s | A seated man shifts slightly, clothing brushing and a chair creaking softly |
 | Soft Cloth Leather Rustle.mp3 | 2.0 s | Cloth rubs against leather with a dry natural friction and light rustle |
 | Soft Leather Desk Brush.mp3 | 2.0 s | A soft leather glove slowly brushes across a smooth wooden desk surface |
+| Soft Leather Jacket Shift.mp3 | 2.0 s | A soft leather jacket shifts against a wooden chair back with quiet cloth rustle |
 | Suede Jacket Reverse Whoosh.mp3 | 3.0 s | Suede jacket is lifted through air in a reverse whoosh that slows to rest |
+| Thick Leather Glove Squeeze.mp3 | 2.0 s | Two thick leather gloves are pressed together in a firm, muffled squeeze |
 | Wet Hide Tearing.mp3 | 3.0 s | Heavy wet animal pelt is pulled taut and torn once, dense fibrous body with a short dry tail |
 
 ## Other

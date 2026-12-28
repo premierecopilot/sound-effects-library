@@ -1,6 +1,6 @@
 # Animals
 
-80 sounds.
+81 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -24,6 +24,7 @@
 | Leathery Wings Flyover.mp3 | 5.0 s | Heavy leathery wing beats and wet slithering pass overhead from left to right |
 | Parrot Screech Forest Echo.mp3 | 2.5 s | A bright raspy parrot call crosses a forest clearing with soft echoing foliage reverb |
 | Single Wing Flap.mp3 | 1.5 s | A heavy wing flap with air displacement and a soft feather rustle |
+| Small Birds Wing Flutter.mp3 | 3.0 s | Several small songbirds flutter wings and land on dry twigs outdoors |
 
 ## Dogs & Cats
 

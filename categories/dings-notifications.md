@@ -1,6 +1,6 @@
 # Dings & Notifications
 
-224 sounds.
+227 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -85,6 +85,7 @@
 | Delicate Glass Chime.mp3 | 3.0 s | A delicate glass chime rings with bright overtones and a slow fade |
 | Delicate Metallic Chime Tone.mp3 | 2.5 s | A pure sine-like metallic chime rings softly with a long graceful decay |
 | Descending Metal Bell Stinger.mp3 | 5.0 s | A low metallic bell is struck once, descending into a long fading tail |
+| Descending Square Error Chime.mp3 | 2.0 s | Two falling synthesized square tones sound from a small plastic speaker with a dry tail |
 | Distant Cathedral Bell Toll.mp3 | 6.0 s | Single deep bronze bell toll with a long reverberant stone tail |
 | Distant Chime Cluster.mp3 | 4.0 s | Several bright chimes ring out like distant bells with a soft metallic fade |
 | Distant Mission Bell Toll.mp3 | 5.0 s | A single distant metal bell toll ringing with a long soft outdoor tail |
@@ -131,6 +132,7 @@
 | Muted Bell Tap.mp3 | 3.0 s | Soft muted bell tapped once with a thin metallic ring and small body |
 | Muted Church Bell Toll.mp3 | 4.0 s | A single muted bronze bell toll cut short with dark resonant decay |
 | Muted Synthetic Glass Chime.mp3 | 3.0 s | A muted synthetic glass chime sounds with a short, bright, tonal attack |
+| Old Mechanical Kitchen Bell.mp3 | 3.0 s | An old mechanical timer bell rings twice on a brass dome in a small room |
 | Outdoor Referee Whistle Blast.mp3 | 3.0 s | A sharp referee whistle tone with breathy air rings briefly across open outdoor space |
 | Piercing Aluminum Chime Stinger.mp3 | 3.0 s | A thin aluminum chime strikes with bright attack and a short shimmering tail |
 | Plate Tap Synthetic Ting.mp3 | 2.0 s | Metal plate tap with a glossy synthetic ting and short bell-like ring |
@@ -198,6 +200,7 @@
 | Coin Tick on Table.mp3 | 1.5 s | A light coin set down on a hardwood table with a bright metallic tick |
 | Coins And Banknote Counter.mp3 | 2.0 s | Coins and a folded banknote handled on a counter, crisp paper and metal detail |
 | Coins And Petals Clatter.mp3 | 3.0 s | Coins and flower petals dropped onto a metal offering plate with soft taps |
+| Coins Drop Metal Tin.mp3 | 2.0 s | A handful of coins drops into a shallow metal tin with bright clinking and a small rattle |
 | Coins Dropping On Table.mp3 | 2.2 s | Two or three metallic coins clink onto a wooden table with bright ringing decay |
 | Coins Jingle In Pocket.mp3 | 2.0 s | Small metal coins clink and jingle softly inside a fabric pocket |
 | Coins Ring Plastic Cup.mp3 | 2.0 s | Metal coins drop into a hollow plastic cup with a bright ringing jingle |

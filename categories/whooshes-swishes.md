@@ -1,6 +1,6 @@
 # Whooshes & Swishes
 
-595 sounds.
+598 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -70,6 +70,7 @@
 | Fabric Curtain Stage Whoosh.mp3 | 4.0 s | Thick fabric swept fast across a polished wooden floor, ending softly |
 | Fabric Panel Quick Swish.mp3 | 3.0 s | Fabric panel drawn quickly away through still air, fading into a quiet tail |
 | Fabric Swoosh Wood Knock.mp3 | 3.5 s | Soft fabric pass over a wooden tabletop with airy sweep and crisp wooden knock |
+| Falling Canvas Drag Swoosh.mp3 | 5.0 s | A long canvas sheet is dragged slowly across a wooden floor, dropping in pitch |
 | Fast Airy Strap Whoosh.mp3 | 3.5 s | Lightweight camera strap whipped through air, accelerating into a fast airy whoosh |
 | Fast Forward Leaves Whoosh.mp3 | 4.0 s | Air rushing through dry leaves and thin metal, accelerating to a sharp peak |
 | Fast Silk Ribbon Swoosh.mp3 | 4.5 s | Fast air rushes past a taut silk ribbon, peaking sharply at arrival |
@@ -115,6 +116,7 @@
 | Reverse Fabric Swish Whoosh.mp3 | 3.0 s | Reversed air swells rise into a sharp fabric swish with a short dry tail |
 | Reverse Paper Swoosh.mp3 | 5.0 s | Airy paper texture pulling backwards and decelerating into a dry space |
 | Reversed Fabric Banner Swish.mp3 | 3.0 s | A fabric banner snaps downward with a reversed airy swish fading to silence |
+| Reversed Paper Air Whoosh.mp3 | 4.0 s | A thin paper sheet dragged backward through air, swelling then cutting off abruptly |
 | Rising Cardboard Air Whoosh.mp3 | 4.0 s | Air rushing through a wide cardboard tube, rising and peaking sharply at the end |
 | Rising Wooden Spoon Whoosh.mp3 | 4.0 s | A wooden spoon sweeps upward through air above a glass bowl |
 | Rope Staircase Slide Down.mp3 | 4.0 s | A heavy rope drags slowly down a wooden staircase, fading into silence |
@@ -587,6 +589,7 @@
 | Slow Glassy Air Whoosh.mp3 | 5.0 s | Soft slow whoosh drifting forward with cool glassy air shimmer |
 | Small Vehicle Filtered Whoosh.mp3 | 3.5 s | Soft filtered whoosh of a small vehicle accelerating across with airy movement |
 | Smooth Air Brush Cut.mp3 | 3.0 s | A smooth transition of soft air brushing with a minimal transient |
+| Smooth Air Table Swish.mp3 | 5.0 s | Air sweeps smoothly across a polished wooden table, rising then softly settling away |
 | Smooth Air Whoosh Transition.mp3 | 3.5 s | A soft airy broadband sweep accelerates and fades away gently |
 | Smooth Airy Arrival Whoosh.mp3 | 3.0 s | A soft airy whoosh builds smoothly and peaks at its clean arrival |
 | Smooth Airy Whoosh Fade.mp3 | 3.0 s | Soft airy swoosh sweeping downward and fading gently into silence |

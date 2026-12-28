@@ -1,6 +1,6 @@
 # Paper & Writing
 
-498 sounds.
+501 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -31,6 +31,7 @@
 | Cardboard Box Tap.mp3 | 2.5 s | Rubber mallet tapping a cardboard box with a papery hollow thump |
 | Cardboard Box Tray Scrape.mp3 | 2.0 s | Cardboard takeout box slides across a plastic tray with a soft gritty scrape |
 | Cardboard Box Wooden Settle.mp3 | 2.0 s | A cardboard box settling onto a wooden tabletop with a soft thump |
+| Cardboard Boxes Papery Crinkle.mp3 | 3.0 s | Several stiff cardboard boxes are nudged and shifted across concrete, producing papery crinkles up close |
 | Cardboard Boxes Shifting Softly.mp3 | 3.0 s | Dry cardboard boxes sliding on metal shelving with light plastic wrap rustle nearby |
 | Cardboard Boxes Thump.mp3 | 3.0 s | Cardboard boxes set down on a wooden floor with a soft thump |
 | Cardboard Card Snap.mp3 | 2.0 s | A thin cardboard card flips quickly and snaps sharply onto a corkboard |
@@ -132,6 +133,7 @@
 | Paper Card Tap.mp3 | 1.5 s | Light paper card set onto glass with a crisp soft tap |
 | Paper Name Cards Flicking.mp3 | 2.5 s | Stiff cardstock name cards flicked and shuffled on a wooden table |
 | Paper Photo Clip Flutter.mp3 | 3.0 s | Soft papery flutter and a small metal clip tick from a hanging photo |
+| Paper Title Card Slide.mp3 | 1.5 s | A stiff paper card slides over a wooden tabletop, producing a brief soft papery scrape |
 | Plastic Lid Peel Pop.mp3 | 3.0 s | Sticky plastic lid peels back slowly, ending in a soft pop and gentle release |
 | Plastic Strip Tiny Tick.mp3 | 1.5 s | A thin plastic strip settles against a hard plate with a tiny flexing tick |
 | Price Sticker Peel.mp3 | 2.5 s | Adhesive sticker tearing slowly with a soft paper flick at the end |
@@ -277,6 +279,7 @@
 | Pen Taps Page Flip.mp3 | 3.0 s | Quick pen taps and a paper page flip on a wooden desk |
 | Photo Page Turn.mp3 | 2.0 s | Delicate paper and cloth rustle of a photo being picked up and turned |
 | Pop And Page Flip.mp3 | 1.5 s | A small rounded pop is followed by a light papery page flip |
+| Quick Notebook Page Flip.mp3 | 2.5 s | Soft leather notebook pages flip quickly, followed by a single tap on a wooden desk |
 | Quick Paper Flip Crinkle.mp3 | 2.5 s | Paper flips over quickly with a bright attack and light crinkling tail |
 | Quick Paper Notebook Flip.mp3 | 2.0 s | Paper notebook pages flip quickly and snap shut on a desk |
 | Quick Paper Page Flip.mp3 | 3.0 s | Crisp paper pages riffling quickly under a thumb on a desk |

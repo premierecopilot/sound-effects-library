@@ -1,6 +1,6 @@
 # Impacts & Booms
 
-504 sounds.
+507 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -207,6 +207,7 @@
 | Layered Metal Sub Stinger.mp3 | 3.5 s | Layered metallic hits with a deep sub drop and aggressive short attack |
 | Lighter Spark Click Sting.mp3 | 2.5 s | A sharp lighter spark ticks with a tight metallic ring in a small room |
 | Massive Anvil Title Slam.mp3 | 7.0 s | Huge metal anvil boom with tight attack, deep sub weight and long tail |
+| Metal Bottle Cap Tap.mp3 | 3.0 s | A metal bottle cap knocks sharply against a wet ceramic tile edge |
 | Metal Car Ramp Hit.mp3 | 3.0 s | A large metal car ramp lowered onto asphalt with a sharp steel hit |
 | Metal Glass Impact Hit.mp3 | 3.0 s | A polished metal and glass impact with a resonant, warm, compact sustain |
 | Metal Gong Stinger Strike.mp3 | 5.0 s | A deep metal gong is struck once, ringing with a long decay |
@@ -378,6 +379,7 @@
 | Felt Beater Desk Thud 02.mp3 | 3.0 s | A felt beater taps thick wood with a very soft, warm, damped low thud |
 | Felt Beater Desk Thud.mp3 | 3.0 s | Soft felt beater striking a thick wooden desk, one close isolated hit |
 | Felt Heart Thud Impact.mp3 | 3.0 s | Soft felt-like low thump with a dense rounded body and gentle tail |
+| Felt Wood Block Hit.mp3 | 3.0 s | A single dense wooden block strikes a thick felt-lined board with a firm, warm knock |
 | Felt Wood Low Thud.mp3 | 3.5 s | A single muted low thud with a felt and wood attack and rounded body |
 | Firewood Bundle Drop.mp3 | 4.0 s | A heavy bundle of firewood dropped onto packed earth with a dry woody impact |
 | Foam Pad Slam.mp3 | 2.5 s | A rigid foam pad slams against a stiff leather target with a crisp impact |
@@ -480,6 +482,7 @@
 | Soft Cell Thump.mp3 | 3.0 s | A muted organic membrane thump with a subtle glassy tonal edge and rounded body |
 | Soft Dense Wood Thud.mp3 | 3.0 s | A soft beater strikes dense wood with a warm low thud and gentle sub weight |
 | Soft Felt Mallet Impact.mp3 | 3.0 s | Round wooden mallet striking felt with a gentle warm thud and short dry tail |
+| Soft Leather Thud.mp3 | 3.0 s | A compact camera rig tilts and stops against a padded leather pad with a dull thud |
 | Soft Low Mid Thump.mp3 | 3.0 s | A soft-edged low-mid thump with a compact resonant body and gentle fade |
 | Soft Mattress Heavy Landing.mp3 | 4.0 s | Heavy soft landing sinks into a mattress with compressing springs and fabric thump |
 | Soft Muted Damage Tick.mp3 | 2.5 s | A subtle muted thud with a rounded attack and instant clean cutoff |

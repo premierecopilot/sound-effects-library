@@ -1,6 +1,6 @@
 # Clicks & UI
 
-541 sounds.
+549 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -20,6 +20,7 @@
 | Camera Quick Release Click.mp3 | 2.0 s | A camera seated onto a tripod head with a firm metal locking click |
 | Camera Quick Release Clunk.mp3 | 2.0 s | A camera lifted off a tripod head with a firm metal and plastic clunk |
 | Camera Shutter Button Click.mp3 | 2.0 s | A crisp plastic shutter button click with tight attack and small body |
+| Camera Shutter Click 02.mp3 | 4.0 s | A single crisp mechanical camera shutter clicking shut in a quiet room |
 | Camera Shutter Click Snap.mp3 | 1.5 s | Crisp mechanical shutter snap with a tight body and instant dry ending |
 | Camera Shutter Click Whir.mp3 | 2.5 s | Crisp mechanical camera shutter click followed by a faint lens zoom whir |
 | Camera Shutter Click.mp3 | 2.5 s | A plastic camera shutter snaps shut with a crisp click and tiny spring |
@@ -34,6 +35,7 @@
 | Drawer Slide Phone Tap.mp3 | 2.0 s | Wooden drawer slides shut, then a gentle phone taps a smooth plastic tabletop |
 | Electronics Set Down Table.mp3 | 2.5 s | Several hard-cased gadgets are placed onto a hollow wooden tabletop with soft clicks |
 | Finger Taps Metal Mic.mp3 | 2.0 s | Two firm finger taps on a metal microphone grille with a thumpy body |
+| Game Cartridge Console Insert.mp3 | 2.0 s | A plastic game cartridge is pushed firmly into a console slot, with a brief spring rattle |
 | Gentle Plastic Device Handling.mp3 | 2.0 s | Delicate grip creaks and a light touch on a small hollow plastic device |
 | Mechanical Camera Shutter Click.mp3 | 1.5 s | Precise metallic shutter click with crisp transient and instant dry decay |
 | Mechanical Shutter Clicks Swish.mp3 | 3.0 s | Two quick mechanical camera shutter clicks leading into a soft airy swish |
@@ -94,6 +96,7 @@
 | Card Swipe Beep Reader.mp3 | 1.5 s | Plastic payment card swiped through a reader with a short electronic beep |
 | Clean Digital UI Click.mp3 | 1.2 s | Clean digital click with slight tonal body and a crisp attack |
 | Console Power Down Blip.mp3 | 2.0 s | A descending hollow plastic electronic blip with a disapproving tone |
+| Crisp Phone Notification Pop.mp3 | 1.5 s | A bright plastic tap gives a short, clean notification pop in a dry space |
 | Data Import Confirmation Pop.mp3 | 3.0 s | Rapid soft plastic clicks resolving into one gentle digital confirmation pop |
 | Digital Confirmation Beep.mp3 | 1.2 s | Two short clean electronic beeps with a friendly tone and instant decay |
 | Digital Interface Pop.mp3 | 1.2 s | A crisp digital pop with a soft rounded click and subtle glassy character |
@@ -127,6 +130,7 @@
 | Phone Keypad Three Tones.mp3 | 2.0 s | Three distinct telephone keypad beeps with slight electronic resonance |
 | Plastic Keypad Electronic Blip.mp3 | 1.0 s | A small plastic keypad pressed on a hollow tray makes a short electronic blip |
 | Radio Controller Beep Sequence.mp3 | 2.0 s | Two short electronic beeps followed by a soft plastic click |
+| Rubber Stylus Glass Tap.mp3 | 1.5 s | A soft rubber stylus taps a glass screen, producing a clean, bright, tight digital click |
 | Screen Activation Hum Click.mp3 | 2.0 s | Digital hum rises in pitch and ends with a soft electronic click |
 | Smartphone Tap Swipe.mp3 | 1.0 s | A glassy plastic click and light swipe from a smartphone touchscreen |
 | Smartphone Typing Swipe.mp3 | 3.0 s | Finger taps and swipes on glass produce quick clean transients and warmth |
@@ -227,6 +231,7 @@
 | Crisp Digital Lock Click.mp3 | 1.2 s | A sharp mechanical snap that ends quickly, like a setting being confirmed |
 | Crisp Metal Click.mp3 | 1.5 s | Crisp bright click on a small metal and glass interface |
 | Crisp Mouse Double Click.mp3 | 1.4 s | Dry tactile mouse-button double snap with a tiny digital blip body |
+| Crisp Plastic Case Click.mp3 | 1.2 s | A small plastic phone case snaps shut onto a hard glass tabletop |
 | Crisp Switch Snap Click.mp3 | 1.0 s | Crisp mechanical switch snaps on with a short body and clean release |
 | Crisp Toggle Switch Click.mp3 | 1.5 s | Two quick mechanical switch snaps with a tight dry attack |
 | Desk Lighter Flick Click.mp3 | 1.2 s | A small desk lighter flicks with a tight bright metallic click on a tabletop |
@@ -305,6 +310,7 @@
 | Muted Plastic Toggle Snap.mp3 | 1.8 s | A soft plastic switch snapping off with a dull low thud |
 | Phone Handset Button Click.mp3 | 3.0 s | Small plastic phone button pressed with instant attack and short clean tail |
 | Phone Pickup Button Press.mp3 | 1.5 s | Mobile phone lifted from a wooden surface and a soft plastic button pressed |
+| Plastic Badge Clip Click.mp3 | 1.2 s | A dry plastic badge clips once onto a wooden lectern with a crisp click |
 | Plastic Battery Pack Click.mp3 | 1.5 s | A small plastic battery pack snaps firmly into a hollow vacuum housing, then rattles briefly |
 | Plastic Blender Latch Click.mp3 | 1.8 s | A heavy plastic clasp engages with a firm click and solid polymer resonance |
 | Plastic Button Click.mp3 | 1.8 s | Tactile button pressed with a distinct plastic click and slight spring echo |
@@ -313,6 +319,7 @@
 | Plastic Button Press.mp3 | 1.0 s | Small plastic button pressed once on a hard metal panel with a crisp tick |
 | Plastic Button Release Pop.mp3 | 1.0 s | A small bubbly plastic button releases with a quick rounded pop and tiny body |
 | Plastic Cable Clicks Port.mp3 | 2.0 s | A small plastic charging cable clicks firmly into a rigid power bank port on wood |
+| Plastic Card Metal Click.mp3 | 2.5 s | A compact plastic card snaps firmly into a metal slot with a crisp double click |
 | Plastic Cartridge Click.mp3 | 2.0 s | A small plastic cartridge seats into a rigid plastic housing with a crisp double click |
 | Plastic Controller Button Click.mp3 | 2.0 s | A small plastic game controller button clicks with a light stick nudge |
 | Plastic Controller Button Clicks.mp3 | 2.0 s | Game controller face buttons pressed twice, crisp hollow plastic clicks in a bedroom |
@@ -464,6 +471,7 @@
 | Layered Plastic Click Pops.mp3 | 4.0 s | A cluster of crisp plastic clicks and snappy pops in quick succession |
 | Light Finger Tap.mp3 | 1.0 s | Light finger taps a hard surface with a sharp, dry attack |
 | Light Glass Bead Tick.mp3 | 1.2 s | A small plastic bead taps sharply against a clear glass panel |
+| Light Plastic Cable Tap.mp3 | 2.0 s | A loose black cable taps softly against a painted wall, leaving a short plastic clack |
 | Light Sharp Click.mp3 | 2.5 s | A light click with a sharp transient and brief sustain |
 | Matte Plastic Blip Pop.mp3 | 3.0 s | Matte plastic click with a soft electronic blip and a small dry tail |
 | Matte Polymer Tick.mp3 | 1.0 s | Dry matte polymer tick with a crisp softened edge and tiny rounded body |
