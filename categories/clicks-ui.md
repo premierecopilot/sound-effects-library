@@ -1,6 +1,6 @@
 # Clicks & UI
 
-549 sounds.
+563 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -178,10 +178,12 @@
 | Multiple Keyboards Typing.mp3 | 3.5 s | Several keyboards clack together with varied key clicks on a long wooden desk |
 | Office Keyboard Clicks.mp3 | 2.5 s | Short run of crisp plastic keyboard clicks on a warm office desk |
 | Office Keyboard Short Run.mp3 | 2.5 s | Short run of crisp plastic keyboard clicks at a wooden office desk |
+| Piano Key Tap.mp3 | 1.5 s | A fingertip taps a lacquered piano key, producing a bright short wooden tone |
 | Plastic Key Pop.mp3 | 3.5 s | A bright plastic key taps once with a soft glassy pop |
 | Plastic Keyboard Thump.mp3 | 3.0 s | A plastic keyboard key bottoms out with a firm, short low thump |
 | Plastic Keycap Glass Click.mp3 | 2.0 s | A light plastic keycap clicks once against a glass screen edge with a crisp, bright attack |
 | Quick Typewriter Keystrokes.mp3 | 2.5 s | Three rhythmic metal typebar clacks with small springy wooden tails |
+| Rapid Keypad Clicks.mp3 | 1.5 s | Three quick mechanical keypad clicks on a plastic counter, crisp and evenly spaced |
 | Rapid Typewriter Key Clatter.mp3 | 4.0 s | Busy snappy plastic typewriter key clicks over a light wooden body, quick and quirky |
 | Single Keyboard Key Click.mp3 | 1.0 s | A single crisp plastic keyboard key clicks with a gentle springy attack |
 | Soft Keyboard Typing Clicks.mp3 | 2.5 s | Subtle mechanical keyboard clicks mix with faint electronic data beeps |
@@ -189,6 +191,7 @@
 | Soft Padded Key Press.mp3 | 1.0 s | Quiet padded membrane key press with muted plastic tick and fast short decay |
 | Solid Keycap Press.mp3 | 3.0 s | A crisp keycap press with a compact low body on a wooden desk |
 | Tactile Keycap Click.mp3 | 3.0 s | A metal keycap presses onto a wooden desk, resonating with a crisp dry attack |
+| Three Brushed Metal Clicks.mp3 | 2.0 s | Three soft mechanical clicks of a brushed metal keypad being pressed |
 | Three Typewriter Key Ticks.mp3 | 2.5 s | Three rapid metallic typewriter key strikes with a dry spring snap |
 | Three Typewriter Keystrokes Ding.mp3 | 2.5 s | Three metallic typewriter clacks with a quick dampened carriage ding |
 | Touchscreen Tap Keypad Click.mp3 | 2.0 s | Fingertip taps a glass touchscreen, then a plastic keypad key clicks on metal |
@@ -196,6 +199,8 @@
 | Typewriter Key Clacks.mp3 | 3.0 s | Several quick typewriter keys clacking on a dry, close, small desk surface |
 | Typewriter Key Click.mp3 | 1.5 s | Light typewriter key tap with wooden resonance and a crisp short decay |
 | Typewriter Keystroke Carriage Ding.mp3 | 2.0 s | Mechanical typewriter key strike with ribbon snap and a short bell ding |
+| Upright Piano Key.mp3 | 2.0 s | A single upright piano key pressed gently and released, felt hammer tick |
+| Vintage Typewriter Carriage Ding.mp3 | 2.0 s | A metallic bell rings once as an old typewriter carriage returns |
 | Warm Typewriter Bell Ping.mp3 | 2.0 s | Metal typebar strikes paper once, ending in a muted resonant ring |
 | Wooden Desk Keypress.mp3 | 3.0 s | Tactile keycap press lands on a solid desk with a short, controlled tail |
 
@@ -203,6 +208,7 @@
 
 | File | Duration | Description |
 |---|---|---|
+| Accelerator Pedal Press.mp3 | 1.5 s | Rubber accelerator pedal pressed firmly onto a metal bracket, with a sharp metallic return |
 | Alarm Clock Button Click.mp3 | 1.5 s | Soft plastic button click with faint electronic tick on a wooden surface |
 | Aluminium Switch Snap Click.mp3 | 1.2 s | Small brushed aluminium switch snapping into a thin plastic housing, crisp short click |
 | Aluminium Tabs Click.mp3 | 1.2 s | Two thin aluminium tabs meeting on a smooth acrylic base with a crisp click |
@@ -211,9 +217,12 @@
 | Brass Button Aluminium Click.mp3 | 1.2 s | Clean brass push button clicked on a polished aluminium control panel |
 | Brass Buttons Fastening Clicks.mp3 | 2.0 s | Three heavy brass buttons fastened in turn on a thick jacket, metallic clicks |
 | Brass Clasp Snap Tick.mp3 | 1.2 s | Small brass clasp snapping shut with crisp muted metallic tick |
+| Brass Handle Ratchet Click.mp3 | 1.2 s | A brass emergency handle snaps sharply into a steel notch with a tight click |
+| Brass Ring Click.mp3 | 1.5 s | A small brass ring clicking into a wooden holder with a tight metallic snap |
 | Brass Scope Mount Click.mp3 | 1.0 s | A small brass rifle scope clicks precisely into a metal mount |
 | Brass Stud Pin Click.mp3 | 2.5 s | A small brass stud pin is placed onto a velvet pad with a crisp metallic click |
 | Brass Tap Handle Click.mp3 | 2.0 s | Brass tap handle turned and released on a concrete station |
+| Brass Toggle Click.mp3 | 2.5 s | A small brass toggle snaps into place with a faint metallic ring |
 | Bright Plastic Dial Pop.mp3 | 2.5 s | A bright plastic click and pop with crisp attack and tiny dry tail |
 | Brushed Glass Button Tap.mp3 | 1.5 s | A tactile tap on a brushed glass button with a soft ceramic click |
 | Brushed Metal Tick Click.mp3 | 1.5 s | A tiny precise mechanical switch engaging with a clean brushed-metal tick |
@@ -308,6 +317,7 @@
 | Mouse Scroll Wheel Tick.mp3 | 1.0 s | A scroll wheel ratchets with a crisp plastic tick and tiny spring release |
 | Muted Plastic Button Click.mp3 | 1.4 s | Small matte plastic button makes a muted double mechanical click |
 | Muted Plastic Toggle Snap.mp3 | 1.8 s | A soft plastic switch snapping off with a dull low thud |
+| Pedal Footswitch Double Click.mp3 | 1.5 s | A metal pedal footswitch clicks twice quickly on a wooden floorboard |
 | Phone Handset Button Click.mp3 | 3.0 s | Small plastic phone button pressed with instant attack and short clean tail |
 | Phone Pickup Button Press.mp3 | 1.5 s | Mobile phone lifted from a wooden surface and a soft plastic button pressed |
 | Plastic Badge Clip Click.mp3 | 1.2 s | A dry plastic badge clips once onto a wooden lectern with a crisp click |
@@ -446,6 +456,8 @@
 | Finger Tap Fretboard Knock.mp3 | 1.2 s | A short hollow knock of a finger tapping a wooden fretboard |
 | Fingertip Glass Swipe Tick.mp3 | 1.5 s | A soft fingertip slides across glass with a tiny haptic tick |
 | Fingertip Laptop Tap.mp3 | 1.5 s | Fingertip tapping a closed aluminium laptop lid with a crisp dry knock |
+| Fingertip Microphone Grille Tap 02.mp3 | 1.5 s | A fingertip taps a handheld microphone grille with a soft plastic mesh tick |
+| Fingertip Microphone Grille Tap.mp3 | 1.5 s | A fingertip taps a handheld microphone grille with a soft plastic mesh tick |
 | Fingertip Tap Metal Grille.mp3 | 1.2 s | A light fingertip taps a metal microphone grille with a crisp, small transient |
 | Fingertip Tap On Screen.mp3 | 2.0 s | A single restrained fingertip tap on a smooth glass screen with faint contact |
 | Fingertip Taps Tabletop.mp3 | 2.0 s | Two soft fingertip taps knock lightly on a smooth wooden table |
@@ -480,6 +492,7 @@
 | Metal Mesh Soft Click.mp3 | 2.0 s | Fingertips close on metal mesh with a soft mechanical click and low resonance |
 | Metal Mic Clip Snap.mp3 | 1.5 s | A tiny metal microphone clip snaps onto a steel stand with a bright click |
 | Metal Pendant Glass Ring.mp3 | 2.0 s | Metal pendant cap taps a thin glass shade, small bright ring with soft decay |
+| Metal Pin Cork Tick.mp3 | 1.5 s | A small metal pin is pressed into a cork board, producing a short bright tick |
 | Metal Plate Slide Tick.mp3 | 2.0 s | Small thin metal plate sliding across an aluminium tray and seating crisply |
 | Metal Rod Plastic Click.mp3 | 1.5 s | A thin metal rod clicks against the rim of a black plastic box |
 | Metal Stylus Tick 02.mp3 | 1.5 s | A metal stylus point taps lightly against a glass tablet surface |
@@ -548,6 +561,7 @@
 | Soft Reverse Suck Pop.mp3 | 2.0 s | Quick downward bubbly blip with a faint sparkle trail and tidy decay |
 | Soft Rounded Pop Click.mp3 | 1.5 s | Light rounded click with airy top and small body, quick clean tail |
 | Soft Rounded UI Pop.mp3 | 1.5 s | A clean rounded click with a soft tonal tail and tiny sparkle, dry and centered |
+| Soft Rubber Bulb Pop.mp3 | 2.0 s | A small rubber bulb pressed against glass produces a bright, quick, clean pop |
 | Soft Vinyl Bump Pop.mp3 | 3.0 s | A rounded vinyl record bump landing softly on a felt mat |
 | Soft Warm Pop Sequence.mp3 | 4.0 s | Four rounded soft digital pops with wooden ticks, evenly spaced |
 | Soft Wooden Click Pop.mp3 | 2.0 s | Rounded wooden click with a small pleasant tonal bloom in a dry room |

@@ -1,6 +1,6 @@
 # Whooshes & Swishes
 
-598 sounds.
+614 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -23,6 +23,7 @@
 | Airy Grain Swish Pass.mp3 | 3.0 s | Grains shifting in a soft airy papery swish, accelerating into a pass |
 | Airy Reverse Fabric Swish.mp3 | 3.0 s | Reverse swish building backward into a gentle arrival with airy fabric texture |
 | Airy Rising Cardboard Swish.mp3 | 4.0 s | Air pulled through a thin cardboard tube, accelerating to a gentle airy peak |
+| Airy Rising Rope Swish.mp3 | 6.0 s | A thin rope pulled taut through a wooden pulley, accelerating into a clean fade |
 | Airy Rising Swish Knock.mp3 | 3.0 s | Quick airy rising swish ending in a light wooden knock, soft body |
 | Airy Silk Pass Whoosh.mp3 | 4.5 s | Fast air rushes past a taut silk ribbon, peaking sharply at arrival |
 | Broad Airy Sleeve Whoosh.mp3 | 3.0 s | Broad airy fabric whoosh rises smoothly to a soft peak |
@@ -34,6 +35,7 @@
 | Campaign Leather Banner Whoosh.mp3 | 4.5 s | Smooth rushing air with leather-banner texture accelerating gently to a stop |
 | Canvas Banner Downward Swish.mp3 | 5.0 s | A canvas banner swishes downward through air and ends in a soft thud |
 | Canvas Curtain Whoosh.mp3 | 3.5 s | Heavy canvas curtain pulled rapidly along a steel rail, descending into a sharp arrival |
+| Canvas Downer Swoosh.mp3 | 4.0 s | A heavy canvas sheet dropped through air, pitch falling in a descending swoosh |
 | Canvas Grate Downward Whoosh.mp3 | 4.0 s | A heavy canvas sheet drags fast across a metal grate, decelerating into silence |
 | Canvas Sack Swing Whoosh.mp3 | 3.0 s | Heavy canvas sack swings through still air in a fast airy whoosh |
 | Canvas Sheet Rising Whoosh.mp3 | 4.0 s | Thick canvas dragged fast across a wooden stage floor then lifted into air |
@@ -55,6 +57,7 @@
 | Cotton Fabric Fast Whoosh.mp3 | 4.0 s | Thin cotton fabric is pulled rapidly across a wooden tabletop, arriving with a bright peak |
 | Curtain Air Whoosh.mp3 | 3.0 s | Fabric curtain swept through still air, rising then peaking sharply with a clean fade |
 | Dark Cloth Whoosh Pass.mp3 | 3.0 s | Low cinematic air whoosh with dark cloth texture sweeping across wide stereo |
+| Dark Hollow Box Whoosh.mp3 | 3.0 s | Air rushing quickly through a hollow wooden box with a short dry tail |
 | Deflating Airy Downward Whoosh.mp3 | 3.5 s | Air deflates through a hollow wooden tube in a falling, decelerating pitched whoosh |
 | Descending Canvas Sack Whoosh.mp3 | 3.5 s | A heavy canvas sack swings downward through dry air and slows |
 | Descending Cardboard Tube Air.mp3 | 4.0 s | Air drawn slowly through a long cardboard tube, falling in pitch and fading |
@@ -92,6 +95,7 @@
 | Heavy Cloth Reverse Whoosh.mp3 | 3.0 s | A heavy cloth sweeps past the microphone, rising in speed then releasing softly |
 | Heavy Plank Whoosh.mp3 | 5.0 s | Heavy wooden plank swung through the air, rushing past with a clean airy tail |
 | Heavy Rope Swish Pass.mp3 | 3.0 s | A heavy rope swings through open air past a wooden post |
+| Leather Drum Head Drag.mp3 | 3.0 s | A wooden drumstick drags downward across a taut leather drum head, slowing to silence |
 | Leather Jacket Reverse Swoosh.mp3 | 4.0 s | Heavy leather jacket swept downward through still air with a soft low tail |
 | Leather Pad Reverse Whoosh.mp3 | 3.0 s | Soft leather pad sweeping fast across glass, abruptly stopping with airy whoosh |
 | Leathery Fabric Pass-By Whoosh 02.mp3 | 3.0 s | Thick fabric air passes from left to right with a soft leathery body and clean arrival peak |
@@ -100,6 +104,7 @@
 | Light Boat Hull Whoosh.mp3 | 5.0 s | Light wooden boat hull cutting through still river air, rising then fading |
 | Light Card Glass Whoosh.mp3 | 3.0 s | Light card pulled quickly over a smooth glass tabletop, accelerating then fading softly |
 | Muted Felt Swish.mp3 | 3.5 s | Muted felt swish with dense fibre texture and a short damp tail |
+| Narrow Canvas Tube Whoosh.mp3 | 4.0 s | Air rushes slowly down a narrow canvas tube, decelerating to a soft stop |
 | Nylon Curtain Swish Pass.mp3 | 4.0 s | Long nylon curtain swished along a metal rail with a smooth airy tail |
 | Paper Brush Swish Reveal.mp3 | 3.5 s | A paper brush swish glides and settles softly with warm tonal body |
 | Paper Brush Text Slide.mp3 | 1.6 s | Smooth paper brush slide with light air movement and subtle high sparkle |
@@ -140,6 +145,7 @@
 | Soft Fabric Whoosh Click.mp3 | 3.0 s | Tiny fabric whoosh decelerating into a resolved click at its end |
 | Soft Felt Pad Whoosh.mp3 | 4.0 s | A dense felt pad drawn quickly through still air, producing a gentle airy whoosh |
 | Soft Paper Reverse.mp3 | 3.0 s | Low airy paper and cloth reverse whoosh accelerating smoothly into a peak |
+| Soft Velvet Dark Whoosh.mp3 | 5.0 s | A soft breath of air sliding over heavy velvet fabric, accelerating then fading |
 | Spatula Airy Swoosh.mp3 | 4.0 s | A light wooden spatula swishes quickly through still air and fades away |
 | Stone Rasp Forward Whoosh.mp3 | 4.0 s | Dry stone like rasp moving forward with rounded low mid tonal weight |
 | Straw Swish Pass-By.mp3 | 3.0 s | Woven straw brushes through the air, accelerating forward with a breathy peak |
@@ -178,6 +184,7 @@
 | Deep Swoosh Boom Transition.mp3 | 3.0 s | Accelerating air pass-by resolving into one soft low boom with warm tail |
 | Deep Zoom Whoosh.mp3 | 4.0 s | Rich air rush swelling into one peak with reverse cymbal-like breath |
 | Descending Stone Staircase Whoosh.mp3 | 4.0 s | Air rushes down a narrow stone staircase into a damp underground shaft |
+| Dizzy Tunnel Air Whoosh.mp3 | 3.5 s | Air swirls through a wide tunnel, wobbling slightly and peaking sharply |
 | Fast Deep Downward Sweep.mp3 | 4.0 s | Fast deep sweep falls low and fades away across an open outdoor space |
 | Giant Water Displacement Approach.mp3 | 5.0 s | A deep slow water whoosh grows steadily toward the listener, peaking at one point |
 | Gritty Sand Rush Sweep.mp3 | 4.0 s | Gritty granular sweep rushing downward with smooth tonal low mid body |
@@ -255,6 +262,7 @@
 | Futuristic Micro Whoosh.mp3 | 3.0 s | Clean airy synthetic micro-whoosh rising in pitch and ending abruptly |
 | Garage Downer Swish.mp3 | 4.0 s | Air swooshing down through an empty concrete garage, fading into a dull echo |
 | Glass Bottle Airy Whoosh.mp3 | 3.0 s | A glass bottle flies through open night air, passing with a light airy swish and fading tail |
+| Glass Tube Air Whoosh.mp3 | 3.0 s | Air accelerating quickly through a glass tube, sharp peak and airy fade |
 | Glossy Shoe Arc Whoosh.mp3 | 3.0 s | Glossy shoe swings quickly through the air, accelerating to a soft airy tail |
 | Hanger Metal Rail Swish.mp3 | 3.0 s | Hanger sliding along a metal rail in a quick accelerating swish |
 | Hatchet Swing Air Whoosh.mp3 | 3.0 s | A short hatchet swing cuts air with a light wooden handle and warm body |
@@ -309,6 +317,7 @@
 | Spring Tick Air Whoosh.mp3 | 3.0 s | A metal spring snaps against a hard wooden board, followed by a fast rushing air whoosh |
 | Swift Air Swish Right.mp3 | 3.0 s | A quick swish of air moves from right to left with a thin edge |
 | Thin Paddle Air Whoosh.mp3 | 3.5 s | A thin wooden paddle swinging downward fast through the air, arriving sharply |
+| Thin Wire Rising Whoosh.mp3 | 3.0 s | A thin wire slides through air, accelerating upward to a sharp arrival |
 | Tight Futuristic Micro Whoosh.mp3 | 3.0 s | Clean synthetic micro-whoosh with tight spectral shape and minimal tail |
 | Tight Metallic Swish.mp3 | 3.0 s | A tight metallic swish passes quickly with a bright soft edge and airy tail |
 | Turn Around Whoosh.mp3 | 3.0 s | A wide stereo whoosh accelerates quickly and stops sharply |
@@ -354,6 +363,7 @@
 | Chromatic Shimmer Whoosh Right.mp3 | 3.0 s | A bright glassy whoosh sweeping left to right, fading cleanly |
 | Cold Ceramic Whoosh.mp3 | 5.0 s | Faint airy whoosh with cold ceramic resonance peaking softly at arrival |
 | Delicate Digital Whoosh.mp3 | 3.0 s | A delicate digital swish accelerating with airy high texture and faint weight |
+| Descending Brushed Metal Whoosh.mp3 | 4.5 s | A long brushed metal sheet is dragged downward, slowing into a low wooden knock |
 | Digital Glitch Whoosh.mp3 | 4.0 s | Stuttering filtered digital sweeps circle around, settling into a soft stop |
 | Digital Interface Swoosh Beep.mp3 | 3.0 s | Synthetic digital swoosh pans quickly left to right, ending with a beep |
 | Digital Text Reveal Swoosh.mp3 | 1.5 s | A clean synthetic tonal rise sweeping upward with a quick swoosh envelope |
@@ -381,6 +391,7 @@
 | Metal Ladle Air Whoosh.mp3 | 3.8 s | A metal ladle swung through open air, peaking bright at arrival |
 | Metal Letter Tiles Slide.mp3 | 3.0 s | Flat metal letter tiles glide along a polished aluminium rail and stop crisply |
 | Metal Pan Drawn Away.mp3 | 4.0 s | A metal pan slides away across a counter, its airy sweep fading into silence |
+| Metal Ruler Desk Swish.mp3 | 3.5 s | A metal ruler drawn slowly across a wooden desk edge creates a descending swish |
 | Metal Ruler Reverse Whoosh.mp3 | 4.0 s | A metal ruler swings through open air in a reverse whoosh that fades into a hollow tail |
 | Metal Tube Upward Whoosh.mp3 | 3.0 s | Air is pushed through a metal tube in a clean upward whoosh peaking at arrival |
 | Metallic Air Sweep.mp3 | 6.0 s | Bright airy metallic sweep accelerating into a sharp peak with rising pitch |
@@ -391,6 +402,8 @@
 | Plastic Card Glass Drag.mp3 | 3.0 s | A thin plastic card is dragged across a glass tabletop in a rising motion |
 | Reverse Brass Swish Arrival.mp3 | 3.0 s | Brass sheet swishes in reverse, speeding up to a crisp arrival |
 | Rising Metallic Sweep.mp3 | 6.0 s | Bright airy metallic sweep accelerating into a sharp peak with rising pitch |
+| Rushing Steel Spoke Wheel 02.mp3 | 3.5 s | A steel spoke wheel spins past with a rising airy rush and a crisp peak |
+| Rushing Steel Spoke Wheel.mp3 | 3.5 s | A steel spoke wheel spins past with a rising airy rush and a crisp peak |
 | Sharp Digital Scan Whoosh.mp3 | 3.0 s | Fast air movement with crisp high sizzle and a digital scanning texture |
 | Sharp Peak Whoosh.mp3 | 6.0 s | Bright airy metallic sweep accelerating into a sharp peak with rising pitch |
 | Slow Bottle Movement Whoosh.mp3 | 3.5 s | A slow bottle sliding through air with a smooth glass sweep |
@@ -440,9 +453,11 @@
 | Reverse Compressed Air Whoosh.mp3 | 4.0 s | Compressed air rushing through a narrow wooden hallway, rising sharply to a peak |
 | Reverse Hall Downswoosh.mp3 | 5.0 s | Air swoosh falls in pitch and slows through a large empty wooden hall |
 | Reverse Suction Vanish Whoosh.mp3 | 3.0 s | A rising pitch suddenly drops into a hollow disappearing suction sweep |
+| Reverse Tyre Rush Whoosh.mp3 | 5.0 s | Gritty tyre rush folds inward and drops in pitch into near-silence |
 | Reverse Whoosh Metal Tube.mp3 | 3.0 s | Filtered air swell decelerating through a hollow metal tube into a firm arrival |
 | Reversed Metal Whoosh.mp3 | 4.0 s | A reversed brushed metal whoosh pulls inward, decelerating into a hollow industrial stop |
 | Reversed Suction Vanish Whoosh.mp3 | 3.0 s | A hollow reversed suction whoosh that fades into a quiet tail |
+| Rising Airy Whoosh.mp3 | 3.5 s | A bright upward whoosh with rising pitch and a lifting airy sheen |
 | Rising Camera Zoom Whoosh.mp3 | 3.0 s | A rising air whoosh builds with accelerating movement to a soft peak |
 | Rising Candy Cane Swish.mp3 | 3.0 s | A short whoosh rising quickly into a soft airy swish with shimmer |
 | Rising Hall Air Whoosh.mp3 | 6.0 s | Air rushes through a wide hall, rising steadily into one sharp peak |
@@ -622,6 +637,7 @@
 | Soft Label Reveal Whoosh.mp3 | 3.0 s | A soft airy swish with a gentle shimmer as a label is revealed |
 | Soft Lateral Whoosh.mp3 | 3.0 s | Smooth air moves sideways with a restrained soft metal tone and compact body |
 | Soft Pass Air Whoosh.mp3 | 3.0 s | Soft blurred air movement with smooth acceleration and rounded decay |
+| Soft Velvet Breath Whoosh.mp3 | 4.0 s | A soft breath of air drifting over heavy velvet, accelerating then dissolving away |
 | Spacious Airy Breeze Sweep.mp3 | 4.5 s | Soft breeze sweep opening outward with warm body and a fine airy edge |
 | Steady Wing Air Hum.mp3 | 6.0 s | Smooth steady airflow hum sustaining evenly across a wide open space |
 | Steam Hiss Release.mp3 | 2.5 s | Pressurized steam venting from a pipe, short airy hiss with soft fading tail |

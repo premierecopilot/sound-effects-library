@@ -1,6 +1,6 @@
 # Risers & Tension
 
-227 sounds.
+241 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -26,6 +26,7 @@
 | Bowed Metal Riser.mp3 | 6.0 s | Deep bowed metal swells upward from low rumble into a thin strained high tone |
 | Bowed Wire Board Riser.mp3 | 6.0 s | Bowed metal wire drawn over a taut wooden board, rising steadily to one peak |
 | Brass Bowl Rising Riser.mp3 | 8.0 s | A struck brass bowl glides steadily upward in pitch, ending in a wide hall tail |
+| Brass Cymbal Riser.mp3 | 4.0 s | A bowed brass cymbal swells gently upward, followed by a muted low tom thump |
 | Brass Swell Breath Riser.mp3 | 4.0 s | A rising breathy whistle and brushed brass swell over a glass bowl |
 | Brass Wire Felt Riser.mp3 | 5.0 s | A fine brass wire drawn across a felt pad rises to a single clean peak |
 | Breathy Whisper Riser.mp3 | 8.0 s | Layered breathy whispers and low airy tones gradually swelling toward a soft peak |
@@ -33,6 +34,7 @@
 | Bright Glass Bowl Riser.mp3 | 6.0 s | A tuned glass bowl rubbed with cloth, shimmering upward in pitch with an airy tail |
 | Bright Uplifting Riser.mp3 | 6.0 s | A bright rising swell with soft layered textures reaching one clean peak |
 | Brushed Bowls Rising Swell.mp3 | 5.0 s | Brushed metal bowls and soft wind rise smoothly through a wide stone hall |
+| Brushed Cymbal Swell Knock.mp3 | 4.0 s | Soft brushed cymbal swells upward and ends with a wooden knock |
 | Brushed Cymbal Synth Riser.mp3 | 5.0 s | Soft brushed cymbal noise blending with a rising filtered synth pad |
 | Brushed Metal Riser Impact.mp3 | 5.0 s | A rising airy swell resolves into one restrained metallic impact |
 | Brushed Metal Rising Riser.mp3 | 5.0 s | A slowly accelerating brushed metal air swell rising to one peak |
@@ -92,12 +94,14 @@
 | Paper Shuffle Riser.mp3 | 4.0 s | Rapid paper swishes accelerating into a low tonal swell and one sharp peak |
 | Pneumatic Air Hiss Riser.mp3 | 5.0 s | Slow pneumatic air hiss rising in pitch over steel, brightening to one peak |
 | Quiet Airy Exhale Swell.mp3 | 3.0 s | Quiet airy swell rising gently and dissolving into a soft breathy exhale |
+| Ratcheting Freewheel Tension Riser.mp3 | 4.0 s | Ratcheting bicycle freewheel clicks rise steadily with tyre hum, ending abruptly |
 | Reverse Digital Static Riser.mp3 | 4.0 s | Filtered air and digital static accelerate and peak at a sharp cut |
 | Reverse Riser Pull Up.mp3 | 3.0 s | Filtered air swelling upward with tonal body, tightening to a sharp peak |
 | Reverse Riser Scene Change.mp3 | 4.0 s | A rising pitch sweep with filtered noise bed, accelerating into a broad, wide transition peak |
 | Reverse Wind Metal Swell.mp3 | 5.0 s | Distant wind and a muffled metal drone swelling gradually toward a warning peak |
 | Reversed Air Metallic Riser.mp3 | 3.0 s | A reversed air swish accelerating into a tight thin metallic tension peak |
 | Reversed Felt Piano Riser.mp3 | 5.0 s | A reversed piano-like riser climbs with warm felt body and granular air to a peak |
+| Rising Airy Synth Riser.mp3 | 4.0 s | A synthetic airy noise swell rises steadily and peaks sharply at the end |
 | Rising Bowed Wood Sweep.mp3 | 4.0 s | A bowed wooden block and soft air tone rise steadily to one sharp peak |
 | Rising Brass Tonal Riser.mp3 | 5.0 s | Bowed brass harmonics and filtered air climb steadily to one sharp peak |
 | Rising Breath Air Swell.mp3 | 4.0 s | A soft filtered breath swells upward and peaks sharply before fading gently |
@@ -110,6 +114,7 @@
 | Rising Fabric Swish Riser.mp3 | 4.0 s | Accelerating airy fabric swishes climbing into one soft wooden tap |
 | Rising Grass Air Sweep.mp3 | 3.2 s | Layered grass-like air sweeps upward in open space to one clean peak with warm support |
 | Rising Low Rumble.mp3 | 5.0 s | A low rumble slowly rises into a tight peak with subtle texture |
+| Rising Metal Gong Swell.mp3 | 6.0 s | A bowed metal gong swells upward into a pale tonal riser filling a wide hall |
 | Rising Military Snare Roll.mp3 | 5.0 s | A tight snare roll swells toward a single peak with a metallic rattle and rope tension |
 | Rising Paste Stir Riser.mp3 | 4.0 s | Thick paste gets stirred in a rising gritty swell that builds to a peak |
 | Rising Riser Machine Impact.mp3 | 4.0 s | Upward swelling sweep reaching a single muted machine panel impact at its peak |
@@ -132,6 +137,7 @@
 | Soft Brushed Cymbal Swell.mp3 | 3.5 s | A gentle brushed brass cymbal swell rising slowly in a small close room |
 | Street Ambience Rising Swell.mp3 | 3.0 s | Ambient street noise rising in a gentle swell with smooth balanced spectrum |
 | Synth Riser Build Up.mp3 | 3.0 s | Ascending synthesizer sweep rising in tension and cutting off abruptly |
+| Synthetic Airy Swell Build.mp3 | 4.0 s | Filtered airy noise builds upward in a smooth synthetic swell ending abruptly |
 | Tape Riser Filtered Air.mp3 | 5.0 s | Filtered air and faint tonal shimmer rising over several seconds to a peak |
 | Tense Low String Riser.mp3 | 3.0 s | Filtered string tension rising upward over several seconds to a single peak |
 | Tense Rising Air Riser.mp3 | 5.0 s | Building air friction and a low tonal swell rising to a single sharp peak |
@@ -171,6 +177,7 @@
 | Rising Nylon Cord Riser.mp3 | 4.0 s | Taut nylon cord slowly pulled over a steel drum, rising in pitch and density |
 | Silk Cord Riser.mp3 | 5.0 s | A taut silk cord drawn slowly over wood rises to one clean peak |
 | Slow Wooden Creak Swell.mp3 | 5.5 s | A slow underwater swell rises with faint creaking wood that peaks and fades |
+| Steel Cable Tension Riser.mp3 | 5.0 s | A steel cable is pulled slowly taut across a wooden frame, building tension to a peak |
 | Steel Cable Tension.mp3 | 5.0 s | Taut steel cable pulled tighter, rising steadily in pitch to a sharp peak |
 | Taut Nylon Line Strain.mp3 | 4.0 s | Nylon fishing line creaks under strain while a reel clicks and fibrous groans rise |
 | Taut Rope Creak Canyon.mp3 | 4.0 s | Rope creaking under tension with a distant hollow echo in a canyon |
@@ -186,6 +193,8 @@
 
 | File | Duration | Description |
 |---|---|---|
+| Dark Canvas Sheet Swell.mp3 | 5.0 s | A heavy taut canvas sheet is pulled slowly through air, falling in pitch |
+| Descending Analog Synth Swell.mp3 | 4.5 s | A warm analog synth drone falls in pitch and fades into a hollow tail |
 | Descending Brass Tension Slide.mp3 | 3.0 s | Muted brass-like tonal slide falls and settles into a soft resolved landing |
 | Descending Cello Downer.mp3 | 4.0 s | Bowed cello drone slides downward in pitch with a dark fading tail |
 | Descending Downer Sweep.mp3 | 8.0 s | A soft filtered tone sinking slowly in pitch and fading into silence |
@@ -207,6 +216,8 @@
 | File | Duration | Description |
 |---|---|---|
 | Airy Reverse Cymbal Riser.mp3 | 3.0 s | Filtered airy texture accelerating upward to one soft peak with warm body |
+| Bowed Bass Reverse Swell.mp3 | 6.0 s | A bowed upright double bass string swells upward into a wide stone room |
+| Brass Cymbal Reverse Swell.mp3 | 5.0 s | A tightly wound brass cymbal is drawn across a wooden floor in a rising swell |
 | Cold Reverse Air Drone.mp3 | 6.0 s | Slow reverse swell of hollow room air rising toward one quiet dark peak |
 | Eerie Reverse Tone Rise.mp3 | 3.0 s | Eerie reverse tone with detuned warmth rises into a dead stop |
 | Faint Reverse Air Swell.mp3 | 4.0 s | A soft airy swell rising and fading out smoothly with light weight |
@@ -234,6 +245,8 @@
 | Reverse Swell Transition.mp3 | 4.0 s | A reverse swell with warm filtered texture that resolves quietly and softly |
 | Reverse Tape Riser.mp3 | 6.0 s | A soft filtered tape swell rises with warm grain and dissolves into air |
 | Reversed Glass Bowl Swell.mp3 | 5.0 s | A mallet-struck glass bowl swells backward and collapses inward into silence |
+| Reversed Soft Gong Swell.mp3 | 3.0 s | A brass gong struck softly with felt rises quickly then hushes |
+| Reversed Wind Swell.mp3 | 3.5 s | Reversed wind swelling through a metal screen, then cutting off abruptly |
 | Soft Airy Reverse Swell.mp3 | 3.0 s | Delicate reverse swell of breath and felt rising softly then fading into warm air |
 | Soft Reverse Air Swell.mp3 | 3.0 s | Warm breathy air swells gently to one soft peak and cuts cleanly |
 | Soft Reverse Tape Swell.mp3 | 3.0 s | A soft tape-like swell recedes backward with decelerating airy movement and warmth |
@@ -244,6 +257,7 @@
 | File | Duration | Description |
 |---|---|---|
 | Cello Drone Swell.mp3 | 5.0 s | Slow warm swell of bowed cello harmonics rising and fading in a wide room |
+| Dark Cello Descending Drone.mp3 | 10.0 s | A bowed low cello string slides downward and dissolves into warped, unstable overtones |
 | Dark Drone Swell Thud.mp3 | 3.0 s | A low ominous drone swells and slowly fades after a subtle thud |
 | Dark Ominous Drone Bed.mp3 | 10.0 s | Low dark drone with faint metallic tension texture and slow steady energy |
 | Dark Swelling Drone.mp3 | 4.5 s | A slow swelling low string-like tone with grainy air rising to a single peak |

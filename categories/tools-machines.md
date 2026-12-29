@@ -1,6 +1,6 @@
 # Tools & Machines
 
-487 sounds.
+517 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -11,15 +11,21 @@
 | Acrylic Tongue Crib.mp3 | 3.0 s | A small acrylic device placed on a steel tray with a delicate tick |
 | Automatic Shifter Glide.mp3 | 2.0 s | Smooth plastic and metal lever sliding through detents with gentle mechanical clicks |
 | Bicycle Chain Click.mp3 | 2.5 s | A crisp metallic drivetrain click engages cleanly with a short mechanical body |
+| Bicycle Crank Mechanical Click 02.mp3 | 1.5 s | A pedal crank turns on a steel frame with a small click and light chain ratchet |
+| Bicycle Crank Mechanical Click.mp3 | 1.5 s | A pedal crank turns on a steel frame with a small click and light chain ratchet |
+| Brass Clock Escapement Ticking.mp3 | 3.0 s | A brass wall clock mechanism ticks steadily on a wooden shelf in a quiet room |
 | Brass Clock Single Tick.mp3 | 1.5 s | Old brass clock ticks once with a crisp metallic click |
 | Brass Clock Tick.mp3 | 1.5 s | Soft brass pendulum clock ticking with a precise metallic click and small wood resonance |
 | Brass Compass Lever Ticks.mp3 | 2.0 s | Two small precise metallic ticks from a brass compass and warm ratchet mechanism |
 | Brass Odometer Counter Stop.mp3 | 3.0 s | A brass odometer drum clicks to a halt with a crisp metallic latch |
+| Brass Odometer Digit Click.mp3 | 1.5 s | A brass counter wheel clicks over and snaps into place on metal |
 | Brass Pendulum Clock Tick.mp3 | 3.0 s | A brass pendulum wall clock ticks slowly against a wooden wall |
 | Brass Pendulum Tick.mp3 | 1.0 s | Single slow brass pendulum clock tick with a crisp small metallic attack |
 | Brass Pocket Watch Ticking.mp3 | 2.0 s | Antique brass pocket watch ticking slowly on a wooden surface in a quiet room |
 | Brass Watch Tick.mp3 | 2.0 s | Single precise tick from a brass pocket watch on a hard wooden desk |
 | Bright Shock Adjustment Click.mp3 | 1.0 s | A precise metal detent clicks sharply as a suspension dial is adjusted |
+| Cable Drawn Taut Ratchet 02.mp3 | 2.0 s | A metal cable is tightened against a steel frame with ratcheting friction and a final tick |
+| Cable Drawn Taut Ratchet.mp3 | 2.0 s | A metal cable is tightened against a steel frame with ratcheting friction and a final tick |
 | Camera Rig Adjustment Clicks.mp3 | 5.0 s | Soft mechanical clicks and a light metal touch as equipment is adjusted |
 | Carnival Prize Wheel Spin.mp3 | 4.0 s | Plastic ticks clicking over a smooth humming wheel slowing as it spins |
 | Carnival Wheel Ticking Spin.mp3 | 4.0 s | Rhythmic plastic clicks over a smooth rotating hum from a prize wheel |
@@ -27,15 +33,22 @@
 | Circular Metal Lock Turn.mp3 | 3.0 s | Heavy circular metal lock turning with oiled steel pins and a soft clunk |
 | Clockwork Ticking Rhythm.mp3 | 4.0 s | Steady metered clockwork clicks and small wooden levers ticking in a dry close room |
 | Clockwork Toy Motor Whirr.mp3 | 3.0 s | Small clockwork toy motor whirring briefly with plastic gear ticks |
+| Creaking Exercise Bike Pedal 02.mp3 | 3.0 s | A metal crank bearing squeaks rhythmically as a stationary exercise bike pedal turns slowly |
+| Creaking Exercise Bike Pedal.mp3 | 3.0 s | A metal crank bearing squeaks rhythmically as a stationary exercise bike pedal turns slowly |
 | Delicate Metal Tick.mp3 | 2.0 s | A single delicate metal strike with thin resonance and a quick decay |
 | Derailleur Ratchet Pawl Ticks.mp3 | 2.0 s | Three tight steel pawl ticks ring out in quick succession from a derailleur |
 | Distant Grandfather Clock Ticking.mp3 | 6.0 s | Muffled grandfather clock ticks steadily with soft wooden pendulum ticks |
 | Film Projector Clatter.mp3 | 3.0 s | Mechanical sprocket ticks and dusty metallic clatter of an old projector |
 | Flywheel Spin Down.mp3 | 4.0 s | Metal flywheel of a stationary bike slowing with a whirr and light chain tick |
 | Freehub Ratchet Clicks.mp3 | 4.0 s | Bicycle freehub spins with rapid metallic ratcheting ticks and light mechanical body |
+| Freewheel Ratchet Ticking 02.mp3 | 3.0 s | A bicycle wheel on a repair stand clicks rapidly with a steady mechanical rattle |
+| Freewheel Ratchet Ticking.mp3 | 3.0 s | A bicycle wheel on a repair stand clicks rapidly with a steady mechanical rattle |
 | Garage Ratchet Wrench Clicks.mp3 | 3.0 s | Steady metallic pawl ticks click from a ratchet wrench with light room reflection |
 | Gold Pendant Unscrewing Foley.mp3 | 2.5 s | A small metal pendant unscrews with a fine thread creak and soft click |
+| Guitar Tuning Peg Turn.mp3 | 3.0 s | A guitar tuning peg slowly turned on a wooden headstock, creaking and squeaking |
 | Lens Focus Ring Turn.mp3 | 3.0 s | Damped metal and rubber friction with soft detent clicks as a ring turns |
+| Loose Bicycle Parts Scatter 02.mp3 | 3.0 s | Loose metal bicycle parts rattle and scatter across concrete as a gloved hand sorts them |
+| Loose Bicycle Parts Scatter.mp3 | 3.0 s | Loose metal bicycle parts rattle and scatter across concrete as a gloved hand sorts them |
 | Mechanical Clock Stopping.mp3 | 3.0 s | Brass clock gears slowing and stopping with a final dull tick |
 | Mechanical Clock Ticking Clicks.mp3 | 4.0 s | Rapid steady mechanical clock ticks with sharp clicks in a dry room |
 | Mechanical Stopwatch Click Wind.mp3 | 2.0 s | Crisp metal stopwatch ticks with spring winding and a small snap up close |
@@ -45,16 +58,19 @@
 | Metal Hook Ratchet Click.mp3 | 1.5 s | Metal hook screwed into a lure eye with tiny ratchet clicks |
 | Metal Ratchet Tick.mp3 | 1.5 s | Metal ratchet slider engages a brushed aluminium rail with a soft tactile tick |
 | Metal Screw Brass Fitting.mp3 | 2.5 s | Fine metal screw threaded into a small brass fitting with light ratchet ticks |
+| Music Box Spring Unwinding.mp3 | 4.0 s | An old mechanical music box spring slowly unwinds and stops, metal tines fading away |
 | Old Well Winch Creak.mp3 | 4.5 s | An old iron winch crank turns slowly as a rope pulls a rusted metal bucket with wooden drum resonance |
 | Old Wooden Clock Tick.mp3 | 2.0 s | A single old wooden clock ticks with a brief woody click and short decay |
 | Pec Deck Tick Shimmer.mp3 | 2.0 s | Delicate metallic tick with a bright attack and soft steel shimmer |
 | Plastic Figurine Turntable Creak.mp3 | 3.0 s | A small plastic figurine turns slowly on a wooden turntable with soft creaks and ticks |
 | Plastic Gear Rattle Box.mp3 | 3.0 s | Plastic gear parts rattle inside a cardboard box with small clicks |
+| Plastic Peg Wheel Ticks.mp3 | 3.0 s | A wooden prize wheel slows as plastic pegs tick over a ratchet |
 | Projector Frame Click.mp3 | 1.5 s | Old film projector clicks a single frame into place, crisp plastic and metal tick |
 | Ratchet Part Pull Click.mp3 | 2.0 s | A quick steel ratchet clicks crisply as a bicycle part is pulled free |
 | Rhythmic Ratchet Pawl Clicks.mp3 | 2.0 s | Three steady steel pawl ticks click in rhythm from a ratchet wrench |
 | Slot Reel Ratchet Start.mp3 | 1.6 s | A mechanical lever click into a fast metallic ratchet with rhythmic ticking |
 | Slot Reel Slowdown Stop.mp3 | 1.4 s | Ticking ratchet slowing through irregular clicks into a clunky metal stop |
+| Slowing Tape Reel Drag.mp3 | 3.0 s | A reel-to-reel spool dragged by hand slowing to a drooping stop |
 | Smooth Cable Pulley Whirr.mp3 | 3.0 s | Smooth cable and pulley whirr of a handle sliding inward on steel rollers |
 | Steel Ratchet Click.mp3 | 2.0 s | A metal ratchet clicks once on a heavy steel winch in a small workshop |
 | Steering Wheel Grip Click.mp3 | 2.0 s | Tight mechanical latch snap with light leather creak as hands grip a wheel |
@@ -106,6 +122,8 @@
 | Heavy Spade Digging Soil.mp3 | 2.5 s | Firm spade digging into crumbly soil with a flexing wooden handle |
 | Heavy Stone Mallet Thud.mp3 | 3.5 s | A heavy wooden-handled mallet strikes a rock block with a cracking stone thud |
 | Heavy Trowel Adhesive Hit.mp3 | 3.5 s | A heavy trowel strikes a bed of adhesive with a dense low thump |
+| Heavy Wrench Concrete Drop 02.mp3 | 3.5 s | A heavy steel wrench lands on a concrete floor with a sharp forged metal clang |
+| Heavy Wrench Concrete Drop.mp3 | 3.5 s | A heavy steel wrench lands on a concrete floor with a sharp forged metal clang |
 | Hoe Scrape Gravel.mp3 | 3.0 s | Steel hoe blade dragged slowly across loose dry soil and small gravel |
 | Hoe Strikes Dry Soil.mp3 | 3.0 s | Steel garden hoe blade striking packed dry soil with a short metallic clank |
 | Metal Panel Hammer Taps.mp3 | 3.0 s | Crisp hammer taps striking car metal with bright ringing tails |
@@ -117,6 +135,7 @@
 | Metallic Stone Tool Clang.mp3 | 3.0 s | A forged metal tool strikes stone with a sharp, dense clang and hall echo |
 | Molasses Shovel Scrape.mp3 | 5.0 s | Metal shovel scooping thick sticky molasses with rhythmic scrapes and wet releases |
 | Padded Mallet Metal Pipe.mp3 | 5.0 s | A metal pipe is struck once with a padded mallet, ringing hollowly |
+| Padded Mallet Oak Thud.mp3 | 3.0 s | A padded leather mallet strikes a thick oak board with a dull heavy thud |
 | Pickaxe Ore Metallic Clang.mp3 | 2.0 s | A hard metallic clang of a pickaxe striking dense ore with rock crumble |
 | Pickaxe Stone Bright Clink.mp3 | 2.0 s | A sharp pickaxe strike on stone with bright metallic clink and gritty debris |
 | Pickaxe Strikes Stone.mp3 | 3.0 s | Wooden pickaxe hitting gritty stone with a sharp crack and short dry ring |
@@ -144,9 +163,11 @@
 | Shovel Wet Concrete Thud.mp3 | 3.5 s | Shovel biting wet concrete and spilling onto metal grid with gravel |
 | Single Handsaw Stroke Rasp.mp3 | 2.0 s | A single handsaw stroke on seasoned wood with a short gritty rasp |
 | Single Handsaw Wood Rasp.mp3 | 2.0 s | A single handsaw stroke on seasoned wood with a gritty steel rasp |
+| Single Wooden Gavel Strike.mp3 | 3.0 s | A heavy wooden gavel strikes a dense oak table once in a small dry room |
 | Small Screw Seating Tick.mp3 | 3.0 s | Tiny screwdriver seating a steel screw into a metal frame with ratcheting turns |
 | Small Tool Scratches.mp3 | 3.0 s | Short crisp scratches of a small scraper on metal with light ticks |
 | Soft Mallet Drum Knock.mp3 | 2.5 s | A soft wooden mallet knocking once on a straw-wrapped drum |
+| Soft Padded Mallet Taps.mp3 | 2.0 s | A padded wooden mallet taps twice on thick leather with a muffled attack |
 | Soft Pickaxe Stone Tap.mp3 | 1.5 s | A muted pickaxe tap on rock with a faint metallic residue and brief tail |
 | Soft Rubber Mallet Tap.mp3 | 1.5 s | A soft rubber mallet taps a thick wooden board with a dull, damped knock |
 | Springy Ratchet Wrench Clicks.mp3 | 2.5 s | Three steel detents click and release springily from a wrench |
@@ -166,6 +187,7 @@
 | Trowel Scrape Soil.mp3 | 2.5 s | Metal trowel scraping lightly across packed soil with a gritty scrape |
 | Trowel Scraping Wet Plaster.mp3 | 3.0 s | Trowel dragged through wet plaster on brick with gritty mineral drag and soft body |
 | Trowel Tap Dry Soil.mp3 | 1.5 s | A metal trowel taps dry soil once, with a crisp woody click outdoors |
+| Wooden Gavel Crack.mp3 | 2.5 s | A single gavel taps solid oak, producing a sharp, dry, wooden crack |
 | Wooden Loom Threads Tapped.mp3 | 4.0 s | Wooden loom threads tapped and combed with soft rhythmic knocks in warm wood |
 | Wooden Mallet Frozen Strike.mp3 | 3.0 s | A dull wooden mallet strikes a dense frozen block resting on a cutting board |
 | Wooden Mallet Impact.mp3 | 2.6 s | A wooden mallet striking thick oak with a firm, punchy attack and short dry tail |
@@ -180,6 +202,8 @@
 | Aluminum Seatpost Slide.mp3 | 3.0 s | Aluminum seatpost tube slides out of cardboard with smooth metallic friction |
 | Barbed Wire Twang.mp3 | 2.5 s | Rusty barbed wire snapping and rattling against a weathered wooden post |
 | Barbell Plate Impact.mp3 | 4.0 s | Heavy steel plate slams onto rubber gym floor with a long reverberant tail |
+| Bicycle Parts Metallic Clatter 02.mp3 | 2.5 s | Steel spokes and a chrome tool knock together in a sharp metallic clatter on wood |
+| Bicycle Parts Metallic Clatter.mp3 | 2.5 s | Steel spokes and a chrome tool knock together in a sharp metallic clatter on wood |
 | Bike Rack Rattle.mp3 | 1.5 s | Metal rattle of thin steel tubes vibrating briefly with a hollow ring |
 | Blunt Machinery Metal Thud.mp3 | 3.0 s | A single blunt mechanical thud with subtle steel resonance and a short tail |
 | Brake Piston Clicks.mp3 | 3.0 s | Metal brake piston clicks and spring tension with crisp machined steel sound |
@@ -403,6 +427,7 @@
 | Throttle Grip Twist Click.mp3 | 2.0 s | Rubber throttle grip twisted briefly with a soft plastic click and cable tension |
 | Vacuum Pump Whine Cutout.mp3 | 3.5 s | Small electric vacuum pump whines briefly, then cuts out with a plastic seal click |
 | Vent Steam Hiss Fade.mp3 | 3.0 s | Pressurized steam venting from steel rollers, sharp hiss opening quickly then fading |
+| Vinyl Platter Slowdown.mp3 | 3.0 s | Vinyl record slowing to a halt with soft rubber drag and faint motor hum |
 | Wheeled Robot Rolling Peak.mp3 | 4.0 s | Rubber wheels roll a robot frame across wood, rising to a clean peak |
 | Wide Diesel Paver Hum.mp3 | 3.0 s | Steady diesel chug with distant metallic clanks in an open roadside space |
 
@@ -415,7 +440,10 @@
 | Atomizer Pump Fine Mist.mp3 | 2.0 s | Precise mechanical pump click followed by a fine airy mist puff |
 | Back Bench Vinyl Settle.mp3 | 2.5 s | Body settling onto a padded bench with vinyl creak and steel frame adjustment |
 | Beaver Teeth Wood Gnawing.mp3 | 4.0 s | Rhythmic wet gnawing bites into fresh pale timber with small splinters falling |
+| Bicycle Pump Air Hiss 02.mp3 | 3.0 s | A floor pump hisses as compressed air fills a rubber tyre, ending in a click |
+| Bicycle Pump Air Hiss.mp3 | 3.0 s | A floor pump hisses as compressed air fills a rubber tyre, ending in a click |
 | Boxing Ring Rope Creak.mp3 | 2.5 s | A taut woven boxing ring rope creaks under sudden load with a soft wooden tick |
+| Brass Slide Stage Clip Click.mp3 | 2.0 s | A brass microscope slide slides into a metal clip, giving a precise clean click |
 | Brass Telescope Extend Slide.mp3 | 3.0 s | Wooden tube sliding out with small metal ring clicks and a hand settling it |
 | Brick Spray Paint Pass.mp3 | 2.0 s | Quick aerosol hiss with wet paint sizzle sprayed across brick wall |
 | Brush Bristles Tap Wood.mp3 | 1.5 s | Stiff brush bristles tap twice against the rim of a wooden palette |
@@ -499,10 +527,12 @@
 | Jackhammer Concrete Slab Strikes.mp3 | 6.0 s | Rapid jackhammer strikes breaking concrete with gritty stone cracks |
 | Loud Industrial Sander Burst.mp3 | 2.5 s | Loud sander motor burst with a piercing high scream over deep drone |
 | Orbital Sander Whine.mp3 | 3.0 s | Orbital sander grinding abrasive bodywork with steady motor whine and resonance |
+| Orbital Stone Polisher Buzz.mp3 | 3.0 s | An electric orbital polisher rotates with soft abrasive grit against a pale stone surface |
 | Oxy Torch Cutting.mp3 | 5.0 s | Pressurized torch hissing with crackling sparks and dripping molten metal |
 | Petrol Chainsaw Cutting.mp3 | 5.0 s | Petrol chainsaw biting into a log with grainy wood chip texture |
 | Pneumatic Air Release.mp3 | 2.0 s | Compressed air hissing from a pneumatic tool trigger with a brief metallic valve release |
 | Pneumatic Nail Gun Burst.mp3 | 2.5 s | Two compressed air hits from a nail gun with a woody knock outdoors |
+| Pneumatic Nail Gun Pop.mp3 | 1.5 s | A pneumatic nail gun fires into a flat gray panel edge with a sharp pop and metallic click |
 | Polishing Buffer Hum.mp3 | 3.0 s | Soft rotary buffer humming while smoothly buffing car paint |
 | Power Drill Concrete Bite.mp3 | 2.5 s | A metallic power drill chatters into dense concrete with a short dry tail |
 | Power Drill Drywall Grit.mp3 | 4.0 s | A gritty power drill motor bites into drywall with percussive impacts and debris |

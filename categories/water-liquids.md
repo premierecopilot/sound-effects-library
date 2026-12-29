@@ -1,6 +1,6 @@
 # Water & Liquids
 
-210 sounds.
+215 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -42,6 +42,7 @@
 | File | Duration | Description |
 |---|---|---|
 | Bath Stopper Drain Gurgle.mp3 | 3.0 s | A rubber bath stopper pops out of a drain as water gurgles down a ceramic pipe |
+| Bathtub Drain Gurgle.mp3 | 4.0 s | Water slowly swirling and gurgling down a metal bathtub drain in a tiled room |
 | Candle Wax Drip Ritual.mp3 | 5.0 s | Wax dripping onto stone, a match striking and a small flame fluttering |
 | Cenote Water Drip Echo.mp3 | 5.0 s | A single droplet falls into a still limestone pool with long cave reverb |
 | Ceramic Drip Into Basin.mp3 | 3.0 s | A water drop falling into a full porcelain basin, bright ping with rippling tail |
@@ -58,10 +59,12 @@
 | Kettle Pour Over Coffee.mp3 | 5.0 s | Water poured slowly from a kettle onto ground coffee, gentle liquid trickle |
 | Light Rain On Paper.mp3 | 3.0 s | Light raindrops tapping a thin paper sheet resting on a wooden table surface |
 | Liquid Trickle Metal Plates.mp3 | 3.0 s | Liquid trickles slowly through thin metal plates inside a closed metal housing |
+| Metal Sink Drain Gurgle.mp3 | 3.0 s | A metal kitchen sink drain gurgles wetly as water slowly empties away |
 | Sand Hourglass Trickle.mp3 | 3.0 s | Fine sand slowly running through a narrow glass hourglass with a gentle granular trickle |
 | Single Kitchen Sink Drip.mp3 | 4.0 s | Single water drip from a kitchen sink, hollow metallic ring |
 | Single Water Droplet Plip.mp3 | 1.5 s | One droplet falls from a faucet into a steel sink with a tiny ring |
 | Slow Oil Drops Bronze.mp3 | 4.0 s | Thick oil droplets fall slowly into a bronze vessel with resonant tones |
+| Steady Water Basin Drain.mp3 | 3.0 s | Clean water flows steadily through a ceramic basin drain with gentle splashing |
 | Thick Sauce Drip Splat.mp3 | 3.0 s | One thick viscous droplet lands with a small wet splat and second drip |
 | Valve Click Liquid Trickle.mp3 | 3.0 s | Metal tank tap clicks open and oil trickles steadily into a glass bottle |
 | Warm Candle Wax Drip.mp3 | 2.0 s | Viscous liquid drips onto soft wax with muted woody body and rounded tail |
@@ -162,6 +165,7 @@
 | File | Duration | Description |
 |---|---|---|
 | Beaver Tail Water Slap.mp3 | 3.0 s | Sharp wet wooden smack on water with bright splash and rippling tail |
+| Black Ink Water Plip.mp3 | 1.5 s | Black ink drop falling into still water in a glass bowl |
 | Body Plunge Into Pool.mp3 | 3.0 s | A body diving into warm water with a splashy attack and bubbly rippling tail |
 | Boot Stepping In Puddle.mp3 | 2.0 s | A boot stepping into a thin puddle on concrete with wet sloshing and droplets |
 | Bottle Water Motorcycle Wheel.mp3 | 4.0 s | Water poured from a plastic bottle splashing and dripping onto rubber and spokes |
@@ -193,6 +197,7 @@
 | Rippling Pool Water Splashes.mp3 | 4.0 s | Gentle water ripples with small splashes and soft bubbling across an open pool |
 | Seawater Droplets Splatter Porthole.mp3 | 3.0 s | Seawater droplets splatter against glass with a short bubbly tail up close |
 | Shallow River Water Splash.mp3 | 3.5 s | Shallow river water displaces and splashes softly against gravel with light spray |
+| Sloshing Bottle Splashes.mp3 | 2.5 s | Liquid sloshing inside a half-filled glass bottle with quick wobbling splashes |
 | Small Object Water Splash.mp3 | 4.0 s | Small hard object drops into water in a porcelain bowl with hollow resonance |
 | Soapy Water Microfiber Wash.mp3 | 4.0 s | Sudsy water sloshing over smooth car paint with a microfiber wipe |
 | Soft Water Ripple Splash.mp3 | 2.5 s | Delicate water surface disturbance with a light plop and wet decay |

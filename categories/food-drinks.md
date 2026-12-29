@@ -1,6 +1,6 @@
 # Food & Drinks
 
-392 sounds.
+393 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -36,6 +36,7 @@
 | Lettuce Leaf Snap.mp3 | 1.5 s | Brittle lettuce leaf snapping once between fingers with crisp crunch |
 | Mug Sip Tick.mp3 | 1.0 s | A ceramic mug touches lips during a sip with a tiny glaze tick |
 | Oyster Shell Pry Open.mp3 | 4.0 s | Wooden tool prying an oyster shell open with slow creak and soft pop |
+| Peanut Shells Clicking.mp3 | 3.0 s | Dry peanut shells crack and drop into a tin bowl, making crisp clicks and soft rattles |
 | Pizza Wheel Crust Crunch.mp3 | 3.0 s | A pizza wheel rolls slowly over crisp baked crust with a light dry crunch |
 | Plastic Cup Gulp Sip.mp3 | 3.0 s | Light plastic tap then short liquid gulps and soft swallow from a small cup |
 | Sausage Fries Paper Tray.mp3 | 2.0 s | Food settling onto wax paper with light crunch and crinkle |

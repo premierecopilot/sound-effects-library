@@ -1,6 +1,6 @@
 # Dings & Notifications
 
-227 sounds.
+239 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -58,6 +58,7 @@
 | Brass Ring Glass Tap.mp3 | 2.0 s | A small brass ring taps once against a glass tabletop with a bright ring |
 | Brass Shop Bell Tap.mp3 | 3.0 s | Brass hanging bell tapped once with a wooden mallet in a small shop |
 | Brass Temple Bell Ring.mp3 | 4.0 s | A small brass bell rings once, clear metallic ding fading into open air |
+| Brass Timer Ratchet Click.mp3 | 2.0 s | A small brass kitchen timer dial ratchets and releases with a bright metallic ping |
 | Brass Wind Chime Sway.mp3 | 5.0 s | Five brass tubes sway once in a light breeze, airy metallic shimmer fading slowly on a veranda |
 | Brassy Clown Horn Honk.mp3 | 2.5 s | Short flat brassy clown horn honk with a nasal attack and abrupt stop |
 | Bright Beach Bell Chime.mp3 | 2.0 s | Two quick bright bell tones followed by a soft sandy shaker tail |
@@ -65,6 +66,7 @@
 | Bright Bell Resolution Chime.mp3 | 2.5 s | A warm bright bell tone rings out with reassuring sustain |
 | Bright Bell Upgrade Ding.mp3 | 2.5 s | Single clear bell strike with a bright fundamental tone and short sustain |
 | Bright Brass Bowl Chime.mp3 | 3.0 s | A single bright glassy chime is struck on a thick brass bowl |
+| Bright Brass Chime Strike.mp3 | 3.5 s | A single polished brass bar rings out with a clean bright strike and short airy tail |
 | Bright Bronze Bell Hit.mp3 | 5.0 s | Single struck bronze hit with shimmering overtones and a long cathedral tail |
 | Bright Candy Snap Pop.mp3 | 2.5 s | A bright rounded snap with a sleigh bell glint and quick decay |
 | Bright Celebratory Chime Cluster.mp3 | 2.0 s | A bright cluster of glassy chimes with a soft wooden body |
@@ -104,6 +106,8 @@
 | Glass Bell Chime.mp3 | 3.0 s | Delicate glass bell struck by a soft mallet with a clean airy tail |
 | Glass Bell Stick Plink.mp3 | 1.2 s | A small glass bell plinks as a wooden stick taps it, sparkle rising |
 | Glass Bell Tap Chime.mp3 | 3.0 s | A small glass bell tapped once by a fingertip, ringing softly and thinly |
+| Glass Brass Chime Glide.mp3 | 4.0 s | A smooth brass rod is drawn across glass, producing a rising metallic shimmer |
+| Glass Chime Airy Whoosh.mp3 | 4.5 s | A bright glass chime struck with a felt mallet over a rising breathy whoosh |
 | Glass Chime Metal Tap.mp3 | 3.0 s | A glass chime is tapped gently against a polished metal ring with a soft bright attack |
 | Glass Chime Stinger.mp3 | 3.0 s | Bright glass chime with a soft bell-like attack and shimmering tail |
 | Glass Shop Refresh Ding.mp3 | 2.5 s | Sharp glassy ding with a lingering resonant tail and crisp attack |
@@ -117,6 +121,7 @@
 | Glowing Fish Sonar Ping.mp3 | 3.0 s | A clean tonal ping with a metallic ring echoes softly through watery space |
 | Golden Bell Chime Transition.mp3 | 4.0 s | Warm bell-like chime with smooth harmonic decay and lingering resonance |
 | Greeting Bell Chime.mp3 | 2.5 s | Single warm metallic bell strike with rounded body and gentle shimmer |
+| Heavy Brass Bell Strike 02.mp3 | 4.0 s | A single steel mallet hits a heavy brass bell, ringing into a stone room |
 | Heavy Brass Bell Strike.mp3 | 5.0 s | A heavy brass bell rings once in an open courtyard with a long tail |
 | Heavy Metal Bell Strike.mp3 | 4.0 s | Heavy metal shop bell struck on a thick hardwood counter, long warehouse tail |
 | Heraldic Metallic Swell.mp3 | 4.0 s | Warm rising tonal bloom with a soft metallic chime and smooth sustain |
@@ -125,6 +130,7 @@
 | Light Metal Bell Accent.mp3 | 1.2 s | A small metal bell is tapped and lightly filtered, with a bright, clean attack |
 | Light Wooden Chime Tick.mp3 | 1.5 s | Single small wooden chime tick with rounded attack and clean short decay |
 | Metal Disc Soft Ting.mp3 | 3.0 s | A small metal disc taps a wooden staff with a soft metallic ting |
+| Metal Sign Post Tap.mp3 | 2.0 s | A thin hollow metal post struck once with a wooden stick, ringing briefly |
 | Metal Spoon Tin Stinger.mp3 | 3.0 s | A metal spoon struck sharply on a hollow tin pot, ringing briefly then fading quickly |
 | Metallic Investigative Alert Ping.mp3 | 1.5 s | A metallic ping rings with a short resonant tail and authority |
 | Metallic Steel Ping Hit.mp3 | 2.5 s | A bright metallic ping rings from steel with a short decaying mid-range resonance |
@@ -158,6 +164,9 @@
 | Spoon Bottle Chime.mp3 | 3.0 s | Metal spoon struck against a thick glass bottle, producing one clear bright chime |
 | Steel Fork Stinger.mp3 | 3.0 s | A struck steel tuning fork rings out after being pressed onto a wooden block |
 | Steel Key Mug Chime.mp3 | 2.0 s | A steel key taps a ceramic mug, producing a soft metallic chime |
+| Steel String Pluck Three.mp3 | 2.0 s | A single steel guitar string plucked with a fingernail, clean ringing tone |
+| Steel String Pluck Two.mp3 | 2.0 s | A single steel guitar string plucked with a fingernail, clean ringing tone |
+| Steel String Pluck.mp3 | 2.0 s | A single steel guitar string plucked with a fingernail, clean ringing tone |
 | Store Entrance Door Chime.mp3 | 3.0 s | A bright two-note electronic door chime with a small plastic door slide |
 | Tapped Corrugated Metal Sheet.mp3 | 2.5 s | Corrugated metal sheet is tapped and flexed, ringing briefly in open air |
 | Temple Gong Strike.mp3 | 4.5 s | Wooden gong struck once with a dull mallet, ringing long in a stone hall |
@@ -172,6 +181,7 @@
 | Warm Wooden Chime Tones.mp3 | 3.0 s | Two soft wooden chime tones with a gentle shimmering tail in a cozy room |
 | Wooden Glassy Chime.mp3 | 2.5 s | Bright friendly chime of wooden and glassy tones with a tiny reverb tail |
 | Wooden Marimba Greeting Tone.mp3 | 2.0 s | A single wooden marimba-like tone sounds with a soft felt attack and gentle decay |
+| Wooden Tock Metal Bell.mp3 | 4.0 s | A crisp wooden tock striking a metal bell with a decisive attack and short tail |
 
 ## Coins & Cash
 
@@ -216,6 +226,7 @@
 | Metallic Coin Tick Cluster.mp3 | 3.0 s | Light steel and coin clicks cluster together with sharp attacks and a bright tail |
 | Muted Cash Register Thock.mp3 | 3.0 s | Muted register-style thock with rounded attack and a short warehouse-like decay |
 | Punchy Cash Register Hit.mp3 | 2.5 s | Sharp mechanical cash register tick with woody body and a brief airy tail |
+| Rattling Coins In Dish.mp3 | 2.0 s | Loose metal coins rattle lightly inside a ceramic dish in quick tremors |
 | Register Beep Receipt Print.mp3 | 3.0 s | Two electronic cash register tones followed by papery mechanical receipt printing |
 | Retro Coin Pickup Blip.mp3 | 2.5 s | A two-step square-wave coin blip with soft clipped edges and a snappy finish |
 | Silver Coins Clinking Stone.mp3 | 2.0 s | Several silver coins are tossed onto stone, bright metallic clinks settling into a short rattle |
@@ -254,4 +265,5 @@
 
 | File | Duration | Description |
 |---|---|---|
+| Single Nylon String Pluck.mp3 | 1.5 s | A single nylon guitar string is plucked high on the neck, ringing briefly |
 | Soft Shears Snap.mp3 | 1.3 s | A compact metal on wood snap with restrained tonal ping and short decay |

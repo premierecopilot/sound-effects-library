@@ -1,6 +1,6 @@
 # Cartoon & Comedy
 
-112 sounds.
+113 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -116,6 +116,7 @@
 | Squeaky Plastic Toy Squish.mp3 | 2.5 s | Flexible squeaky plastic toy squishes and clicks in a hand with a light rattle |
 | Squeaky Rubber Toy Chirp.mp3 | 1.5 s | Rubber toy squeezed to release a soft pressurised air chirp with a wobbly pitch |
 | Toy Blaster Charge Whine.mp3 | 2.0 s | Thin plastic toy blaster whine rising in pitch and stopping at a small peak |
+| Toy Horn Rubber Squeak.mp3 | 1.2 s | A single playful rubber squeak from a cartoon toy bicycle horn |
 | Toy Ratchet Counter.mp3 | 3.0 s | Plastic toy gears tick three times and settle on a wooden resonance |
 | Wet Squelchy Butter Smear.mp3 | 3.0 s | Thick wet palm friction gliding across glass with a gooey squelch |
 | Wooden Spring Squeak Accent.mp3 | 1.5 s | A small wooden squeak with a rubbery accent and crisp quick attack |

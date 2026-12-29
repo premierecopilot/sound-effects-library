@@ -1,6 +1,6 @@
 # Objects & Doors
 
-1,164 sounds.
+1,229 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -27,6 +27,7 @@
 | Canvas Sack Heavy Thud.mp3 | 3.0 s | Heavy canvas sack drops onto wet stone with a sharp click and damp tail |
 | Canvas Strap Buckle Clink.mp3 | 2.2 s | Canvas bag strap set down on a wooden shelf with a soft buckle clink |
 | Canvas Strap Rustle.mp3 | 2.0 s | Canvas camera strap slung over a shoulder with dense fabric rustle and zipper pull |
+| Canvas Tote Bag Set Down.mp3 | 1.8 s | A cotton canvas tote bag is set gently onto a wooden bench with soft rustling |
 | Canvas Tote Bag Tear.mp3 | 2.5 s | Rough canvas tote bag slit open and its zip pulled, fabric tearing softly |
 | Canvas Zipper Opens Smoothly.mp3 | 2.0 s | Canvas bag zipper pulled open smoothly, fine metal teeth clicking over soft fabric |
 | Canvas Zipper Pulled Open.mp3 | 1.8 s | Canvas bag zipper pulled open in one smooth run with fine metal teeth rattling |
@@ -140,6 +141,7 @@
 | Brass Latch Box Snap.mp3 | 2.5 s | A brass latch snaps closed on a small wooden box with a precise mechanical click |
 | Brass Latch Click Thump.mp3 | 4.0 s | Brass latch turns with a soft click, then an air conditioning switch thumps |
 | Brass Latch Clicking.mp3 | 2.0 s | Brass latch clicking open against a wooden frame, then a panel settling |
+| Brass Latch Snap.mp3 | 1.0 s | A brass latch snapping into a metal catch with a tight, clean click |
 | Brass Latch Steel Click.mp3 | 1.5 s | Brass latch snapping into steel with a crisp click and ring |
 | Brass Lever Rattle Twice.mp3 | 2.0 s | An old brass lever door handle is rattled twice sharply against its latch with spring tension |
 | Brass Stove Knob Click.mp3 | 1.0 s | A heavy cast iron stove knob with a crisp mechanical click and firm turning resistance |
@@ -173,7 +175,9 @@
 | Elevator Doors Closing Clunk.mp3 | 3.0 s | Elevator doors slide shut slowly on steel track, ending in firm metallic latch clunk |
 | Elevator Doors Slide Open.mp3 | 3.0 s | Metal elevator doors slide open on rollers with a soft rubber seal hiss |
 | Fabric Panel Slide.mp3 | 2.5 s | Fabric-covered panel gliding smoothly along a wooden track with a gentle rustle |
+| Filing Drawer Slam Shut.mp3 | 2.0 s | A metal filing cabinet drawer is pulled out and slammed shut with steel ring |
 | Fist Pounding Wooden Door.mp3 | 3.0 s | A fist pounds a wooden door in rapid dull thuds with loose rattling hardware |
+| Flute Case Latch.mp3 | 1.5 s | A wooden flute case latch snapping shut on a felt-lined box |
 | Fridge Door Rubber Seal.mp3 | 4.0 s | Refrigerator door opening slowly with rubber seal peeling and a soft plastic creak |
 | Frosted Glass Door Swing.mp3 | 3.0 s | Heavy frosted glass door swinging open on a metal hinge with crisp attack |
 | Gate Latch Flick Open.mp3 | 1.5 s | Light wooden gate latch flicked open with a soft spring and small metallic ring |
@@ -248,6 +252,7 @@
 | Mallet Knocks Timber Door.mp3 | 2.5 s | A heavy wooden mallet knocks a solid timber door three times |
 | Metal Door Latch Click.mp3 | 1.5 s | Metal door latch lifted and released with a crisp click and small brass ring |
 | Metal Door Latch.mp3 | 1.5 s | Metal latch clicking shut inside a solid wooden door frame |
+| Metal Drawer Slam.mp3 | 3.0 s | A heavy metal drawer slammed shut on a hollow cabinet, deep and punchy |
 | Metal Latch Glass Door Click.mp3 | 3.5 s | A metallic shop door latch releases and a glass door swings open with a crisp click |
 | Metal Locker Door Clang.mp3 | 3.0 s | A steel locker door swings open and shut with a clanging latch and echo |
 | Metal Park Gate Latch.mp3 | 2.0 s | Metal gate latch lifted and swung open on iron hinges with a soft creak |
@@ -277,6 +282,7 @@
 | Padded Mattress Hinge Fold.mp3 | 4.0 s | Padded mattress fabric folds with a soft hydraulic hinge click and low wooden settle |
 | Plastic Case Latch Click.mp3 | 2.0 s | A hard plastic equipment case latch clicks open on a steel workbench |
 | Plastic Case Latch Snaps.mp3 | 2.0 s | Plastic case latches springing open with two crisp snaps and a hinge swing |
+| Plastic Glasses Fold.mp3 | 2.0 s | Thin plastic eyeglass frames unfolded and set onto a hard surface with hinge clicks |
 | Plastic Latch Snap.mp3 | 2.0 s | A small plastic latch snaps shut inside a hollow wooden box |
 | Plastic Metal Door Latch.mp3 | 2.0 s | A thin latch click with a dry paper slip against hollow plastic |
 | Rattled Iron Handle Clatter.mp3 | 2.5 s | An iron door handle is rattled hard against a locked wooden door, with latch clatter and a dull thud |
@@ -287,6 +293,7 @@
 | Revolving Door Rotation.mp3 | 5.0 s | Heavy glass door panel pushed with rubber squeak and a velvety whoosh of rotation |
 | Rustic Wooden Door Slam.mp3 | 3.0 s | A heavy wooden door clicks its latch, creaks, then slams shut |
 | Rusty Gate Latch Rattle.mp3 | 2.5 s | A rusted iron latch rattles briefly, with a dry resonant metal body |
+| Rusty Gate Swing.mp3 | 3.0 s | A wooden gate latch lifts and the gate swings on squeaky rusted metal hinges |
 | Rusty Iron Key Turn.mp3 | 3.0 s | An old iron key turns in a rusty lock with gritty metal scraping |
 | Rusty Metal Door Creak.mp3 | 3.0 s | Old rusted hinge groans and squeals as a heavy metal door slowly opens |
 | Screen Door Slap Bang.mp3 | 2.5 s | A wooden screen door bangs open against a plaster wall with a sharp slap and fading wooden rattle |
@@ -341,6 +348,7 @@
 | Wooden Door Latch Open.mp3 | 3.0 s | A wooden door latch lifts with a quiet metallic click and the door swings open |
 | Wooden Door Latch.mp3 | 1.5 s | Wooden door latch slides shut and bolts with a firm metallic click |
 | Wooden Door Opening.mp3 | 3.5 s | A solid timber door swings open on quiet hinges with a faint warm creak |
+| Wooden Door Scrape.mp3 | 3.0 s | A heavy wooden door drags slowly across old pine floorboards, creaking and scraping roughly |
 | Wooden Door Slam.mp3 | 2.5 s | Solid oak latch strikes with a warm thump echoing down a hallway |
 | Wooden Door Slow Creak.mp3 | 3.0 s | A heavy wooden door slowly pushed shut on old hinges with a creaking mechanism |
 | Wooden Door Slow Whoosh.mp3 | 3.0 s | A heavy wooden door pushed slowly open, sweeping softly across an empty stone hall |
@@ -350,6 +358,7 @@
 | Wooden Drawer Latch Click 02.mp3 | 1.0 s | Small wooden desk drawer latch engaging with a quiet, sharp click |
 | Wooden Drawer Latch Click.mp3 | 1.5 s | Heavy wooden desk drawer slid shut, ending with a firm metal latch click |
 | Wooden Gate Iron Track.mp3 | 4.0 s | Large wooden gate slides open on an old iron track with a soft creak |
+| Wooden Gate Latch Click.mp3 | 1.5 s | A wooden gate latch is lifted and released with a soft metallic click |
 | Wooden Gate Slam.mp3 | 2.5 s | A heavy timber gate swings shut against its post with a latch click |
 | Wooden Keepsake Box Snap.mp3 | 1.5 s | A small wooden box snaps shut with a brass latch click |
 | Wooden Latch Chest Click.mp3 | 1.5 s | A wooden latch lifts and clicks open on a small wooden chest lid |
@@ -380,8 +389,10 @@
 | Cardboard Box Concrete Drop.mp3 | 3.5 s | Heavy cardboard box dropped onto concrete with a sharp initial impact |
 | Cardboard Box Concrete Impact.mp3 | 3.0 s | A cardboard box lands hard on a concrete floor with a dense, firm thud |
 | Cardboard Box Felt Thud.mp3 | 3.0 s | Heavy hollow cardboard box set onto thick felt, soft padded thud with dense attack |
+| Cardboard Box Floor Drop.mp3 | 1.5 s | A dry cardboard box lands softly on a cork floor tile with a muted thud |
 | Cardboard Box Hard Drop.mp3 | 3.0 s | A cardboard box dropped hard onto a wooden floor, dry and close |
 | Cardboard Box Shelf Settle.mp3 | 2.5 s | Cardboard box settling on a metal shelf with papery friction and rattle |
+| Cardboard Box Thud 02.mp3 | 2.5 s | A heavy cardboard box drops onto concrete, giving a dull, damped thud |
 | Cardboard Box Thud.mp3 | 3.0 s | Heavy cardboard box set down with a soft muffled thud |
 | Cardboard Crate Setdown.mp3 | 2.0 s | A heavy cardboard crate sets down on stone steps with a dull hollow knock |
 | Chair Crash Concrete Impact.mp3 | 3.0 s | Wooden chair knocked over onto a concrete floor with a sharp heavy impact |
@@ -389,6 +400,7 @@
 | Coal Lumps Crate Clatter.mp3 | 2.5 s | Handful of coal lumps tumble into a wooden crate with a brittle clatter |
 | Coin Purse Drop.mp3 | 2.0 s | A heavy leather coin purse dropping onto a wooden table with metallic jingle |
 | Crate Lid Concrete Drop.mp3 | 2.5 s | A dry wooden crate lid drops onto a concrete floor, giving a dull hollow impact in an empty room |
+| Crate Lid Drop.mp3 | 3.0 s | A heavy wooden crate lid drops onto bare concrete, giving a dense, dry impact |
 | Crate Slam Concrete Floor.mp3 | 4.0 s | Heavy wooden crate slams onto concrete floor with a hollow reverberating tail |
 | Crystal Shard Wood Impact.mp3 | 3.0 s | A crystal shard drops onto a thick wooden block with a glassy thud |
 | Dense Wooden Box Drop.mp3 | 3.0 s | A dense wooden box lands hard on a stone countertop |
@@ -399,6 +411,7 @@
 | Glass Bead Felt Drop.mp3 | 3.0 s | Single soft glass bead dropped slowly onto a thick felt cloth |
 | Glass Beads Wooden Bowl.mp3 | 2.0 s | Fine glass beads drop into a shallow wooden bowl, producing tiny clustered clicks and settling |
 | Grain Sack Floor Spill.mp3 | 2.5 s | Dry grain pours from a sack onto stone floor with a thud |
+| Gravel Poured On Wood.mp3 | 4.0 s | A shovelful of dry gravel pours slowly onto a hollow wooden box lid |
 | Gravel Sack Crate Drop.mp3 | 2.0 s | A heavy sack of loose gravel drops onto a wooden crate and settles with rattling |
 | Grocery Item Basket Drop.mp3 | 2.0 s | Soft thud followed by a brief plastic rattle in a shopping basket |
 | Heavy Cardboard Box Thud.mp3 | 2.5 s | A heavy cardboard game box is set down firmly on a wooden table |
@@ -412,6 +425,7 @@
 | Ledger Slam Steel Table.mp3 | 3.5 s | A heavy hardwood ledger slams onto a steel table with a sharp forged impact |
 | Metal Bead Glass Drop.mp3 | 2.5 s | Small metal bead dropped once onto a glass tabletop, sharp bright tick |
 | Metal Drive Desk Drop.mp3 | 2.0 s | Solid metal hard drive dropped onto a wooden desk with a brief rattle |
+| Muffled Crate Thud Drop.mp3 | 3.5 s | A wooden crate lands heavily on a padded floor with a dense, muffled thud |
 | Paper Bag Plastic Bounce.mp3 | 2.0 s | Paper bag and cup dropped on tile, sharp plastic bounce and soft flop |
 | Phone Face Down Thud.mp3 | 3.0 s | A phone is set face-down onto a padded desk mat with a muted dull thud |
 | Phone Face-Down Knock.mp3 | 3.0 s | Firm phone lands face-down on a wooden table with a short dense knock |
@@ -435,6 +449,7 @@
 | Toolbox Lid Cardboard Drop.mp3 | 3.0 s | Solid metal toolbox lid dropped onto a thick cardboard box, decisive hit |
 | Velvet Cushion Stone Thud.mp3 | 3.0 s | Heavy velvet cushion dropped onto stone floor, muffled thud with decisive weight |
 | Walnut Shell Drop.mp3 | 1.5 s | A single hard walnut shell drops onto a bare wooden picnic table |
+| Wet Canvas Sack Thud.mp3 | 3.0 s | A heavy wet canvas sack drops sharply onto a dense wooden crate |
 | Wicker Basket Hollow Drop.mp3 | 3.0 s | A woven wicker basket drops onto wooden floorboards with a brief light rattle |
 | Wooden Crate Impact Thud.mp3 | 3.5 s | A heavy wooden crate lid drops onto a steel table with a sharp, solid knock |
 | Wooden Crate Straw Drop.mp3 | 3.0 s | A heavy wooden crate drops onto a thick straw floor |
@@ -450,6 +465,9 @@
 | Bottle Cap Ceramic Click.mp3 | 1.5 s | A glass dropper bottle cap twisted and clicked onto a ceramic jar |
 | Bottle Lid Unscrew Click.mp3 | 2.0 s | Small glass bottle lid unscrewed, then set down on marble |
 | Bottle Slam Glass Thump.mp3 | 3.5 s | Glass bottle slamming with a shuddering attack and deep thump into a warehouse |
+| Brass Key Glass Rattle.mp3 | 3.0 s | A small brass key rattles lightly against a glass tabletop in uneven taps |
+| Brass Lamp Glass Ting.mp3 | 2.0 s | A small brass oil lamp chimney is tapped once, ringing with a clean glass tone |
+| Bright Ceramic Cup Tap.mp3 | 1.5 s | A ceramic cup is set down on a marble counter, producing a short bright ping |
 | Bright Small Glass Clink.mp3 | 2.5 s | A thin crystal glass clinks with a light shimmering ring in a dry room |
 | Brittle Glass Crack Snap.mp3 | 2.0 s | One brittle snap of thin stressed glass with a sharp metallic attack |
 | Brittle Porcelain Shard Tick.mp3 | 3.0 s | Delicate ceramic fragments creak and tick softly as they settle in a dry room |
@@ -477,6 +495,7 @@
 | Ceramic Dish Hard Hit.mp3 | 3.0 s | A small ceramic dish set down hard on a stone counter |
 | Ceramic Eggs Rolling.mp3 | 2.0 s | Smooth ceramic eggs tap and roll gently across a wooden table |
 | Ceramic Lid Stone Clack.mp3 | 2.5 s | Heavy ceramic cistern lid set onto tiles, a dull clack with short resonance |
+| Ceramic Mug Shatter.mp3 | 2.5 s | A thick ceramic mug shattering on a tile floor, bright glassy splinters scattering |
 | Ceramic Mug Thud.mp3 | 3.0 s | Single mug set down on a counter with a muted ceramic knock |
 | Ceramic Piece Set On Stone.mp3 | 1.0 s | Ceramic piece placed on stone with a crisp contact tap and brief resonance |
 | Ceramic Plate Clink Handoff.mp3 | 3.0 s | Porcelain plate lifted from a stack with a clean clink and soft shuffle |
@@ -539,11 +558,13 @@
 | Glass Bottle Knock Thud.mp3 | 3.0 s | A single glass bottle knocks sharply onto packed dirt, followed by a short hollow thud |
 | Glass Bottle Lift Clink.mp3 | 1.5 s | A dark glass bottle is lifted from wood and its neck clinks against ceramic |
 | Glass Bottle Placed Down.mp3 | 1.5 s | Clean resonant glass bottle set gently into a hand with quick decay |
+| Glass Bottle Set Down 02.mp3 | 2.0 s | A heavy glass bottle lands on a thick glass surface with a short ring |
 | Glass Bottle Set Down.mp3 | 2.0 s | Brown glass bottle set onto a wooden surface with soft contact |
 | Glass Bottle Shatter Outdoors.mp3 | 3.0 s | A thrown glass bottle smashes on hard ground, scattering bright shards |
 | Glass Bottle Shatters Splash.mp3 | 3.0 s | Glass bottle breaking on hard ground with liquid splatter and scattered shards |
 | Glass Bottle Shelf Grab.mp3 | 2.5 s | Soft glass slides across a wooden shelf with a brief muffled touch |
 | Glass Bottle Shelf Slide.mp3 | 3.0 s | Dark glass bottle dragged smoothly across a wooden shelf with soft scraping |
+| Glass Bottle Tabletop Click.mp3 | 2.0 s | A heavy glass bottle is set down on a thick glass tabletop |
 | Glass Bottle Tray Set.mp3 | 3.0 s | Glass bottle and tray set gently on a wooden table with a light clink |
 | Glass Bottles Bright Clink.mp3 | 2.0 s | Two thick glass bottles touch with a short bright clink |
 | Glass Bottles Ceramic Clink.mp3 | 2.0 s | Glass bottles and ceramic vases clink softly as they settle on wood |
@@ -584,19 +605,26 @@
 | Glass Shards Rising Whoosh.mp3 | 4.0 s | Thin glass shards slide across a smooth tabletop, speeding to a bright peak |
 | Glass Shatter Tinkling Fragment.mp3 | 1.8 s | A small glass fragment breaks with sharp tinkles and rapid decay |
 | Glass Sheet Floor Riser.mp3 | 5.0 s | Glass sheet slowly dragged across a wooden floor, building to a single airy peak |
+| Glass Slide Crisp Tick.mp3 | 2.0 s | A glass slide is set down on a polished glass surface with a delicate click |
+| Glass Slide Tap.mp3 | 1.5 s | A glass microscope slide tapped lightly on a steel bench, crisp and resonant |
 | Glass Spice Shaker Clink.mp3 | 2.0 s | Glass spice shaker set gently into a metal wire rack, bright clink |
 | Glass Stopper Marble Tap.mp3 | 1.8 s | Glass bottle stopper taps sharply onto polished marble in a small stone room |
 | Glass Strike Oak Thud.mp3 | 3.0 s | Thick glass base strikes an oak table with a dense thud and wooden tail |
 | Glass Tabletop Tick.mp3 | 2.5 s | Small metal bead dropped onto glass with a sharp bright tick and short tail |
 | Glass Teapot Mat Set.mp3 | 1.5 s | Glass teapot set on a woven mat with a slight creak |
 | Glass Toast Clinks.mp3 | 4.0 s | Multiple crystal glasses clinking quickly with bright ringing overtones |
+| Glass Trophy Bright Ring.mp3 | 2.0 s | A glass trophy is tapped against a glass lectern, producing a bright short ring |
+| Glass Trophy Ringing Tap.mp3 | 2.0 s | A glass award trophy is lightly tapped against a glass lectern, ringing briefly |
 | Glass Tumbler Granite Tap.mp3 | 1.5 s | A clean glass tumbler is set down on granite with a crisp tap |
 | Glass Tumbler Light Tap.mp3 | 1.5 s | Glass tumbler lightly tapped on wooden table, bright ting with quick decay |
 | Glass Tumbler Marble Click.mp3 | 1.5 s | Glass tumbler set firmly down on polished marble, giving a clean click |
 | Glass Tumbler Marble Set.mp3 | 2.5 s | A glass tumbler is set down sharply on a marble counter with a short bright ring |
+| Glass Tumbler Set Down 02.mp3 | 1.4 s | Empty glass tumbler set down on a wooden table, clean glassy attack |
 | Glass Tumbler Set Down.mp3 | 3.0 s | A glass tumbler set onto a wooden desk with a low knock |
+| Glass Tumbler Tick.mp3 | 1.5 s | A small glass tumbler set gently onto a marble tabletop with a tiny tick |
 | Glass Tumbler Wood Tap.mp3 | 2.0 s | A soft glass tumbler is set gently onto a thick wooden table with a clean tap |
 | Glass Vial Ceramic Tap.mp3 | 1.2 s | A small glass vial lid taps lightly against a ceramic dish with a bright clean ring |
+| Glass Vial Metal Tap.mp3 | 1.5 s | A small glass vial tapped once with a metal spoon, ringing clearly then decaying briefly |
 | Glass Vial Stopper Click.mp3 | 2.0 s | A glass bottle stopper is twisted and lifted, ending in a short bright ring |
 | Glass Vials Canvas Clink.mp3 | 2.0 s | Small glass vials clink softly inside a canvas bag as it is lifted |
 | Glass Votive Candle Set Down.mp3 | 2.0 s | A small glass candle set on a stone surface with a soft glass tap and faint flutter |
@@ -609,6 +637,7 @@
 | Hand Mirror Desk Knock.mp3 | 2.0 s | A heavy round hand mirror set on a wooden desk with a soft glass knock |
 | Heavy Clay Pot Thunk.mp3 | 3.0 s | A heavy clay pot is set down on stone with a dense ceramic thunk |
 | Heavy Crystal Bottle Placement.mp3 | 2.0 s | Heavy crystal bottle placed on marble with crisp glass contact and short tail |
+| Heavy Glass Bottle Click.mp3 | 2.0 s | A heavy glass bottle is placed onto a thick glass table with a brief resonance |
 | Honey Jars Clinking Wood.mp3 | 2.5 s | Glass honey jars clink softly against a wooden gift box as they settle |
 | Ice Clink Glass Tumbler.mp3 | 3.0 s | Ice cubes clinking in a heavy glass tumbler set down on a wooden table |
 | Keys Ceramic Bowl Drop.mp3 | 2.5 s | Metal house keys dropped into a ceramic bowl with two light metallic bounces |
@@ -624,6 +653,7 @@
 | Metal Cup Glass Set.mp3 | 1.8 s | A metal cup is set onto a glass tabletop with a bright short ceramic-like ring |
 | Metal Framed Glass Knock.mp3 | 3.5 s | A single forged metal frame knocks against glass with a short concrete echo |
 | Metal Piece Ceramic Clink.mp3 | 3.0 s | Small plastic and metal piece drops into ceramic cup with bright clink |
+| Muted Ceramic Glass Tap.mp3 | 2.5 s | A single glass taps a hollow ceramic bowl, leaving a short dry ring |
 | Padded Object Glass Contact.mp3 | 2.0 s | Soft padded object set against frosted glass with a faint resonant ring |
 | Paper Cup Set Down.mp3 | 2.0 s | A paper coffee cup lands softly on a wooden table with a small hollow thump |
 | Paperclip Tick Glass.mp3 | 1.5 s | Metal paperclip dropped onto a glass tabletop with a tiny bright tick |
@@ -647,6 +677,7 @@
 | Sharp Glass Crack Impact.mp3 | 3.0 s | A brittle glass crack hits with a dense low-mid body and shimmering tail |
 | Small Glass Bottle Tilt.mp3 | 2.0 s | A small glass bottle tilts while capsules shift softly inside with resonance |
 | Smartphones Sliding Across Glass.mp3 | 2.0 s | Several smartphones slide slowly over a glossy surface with soft rubber friction |
+| Snapping Ceramic Plate Stinger.mp3 | 2.5 s | A ceramic plate snaps in two on a stone counter |
 | Soft Cup Wooden Thud.mp3 | 2.0 s | Ceramic cup set on a wooden table with a gentle thud and slight rattle |
 | Soft Glass Tray Scrape.mp3 | 3.0 s | A slow glass surface scrapes across a dull metal tray with a hollow ring |
 | Soft Knuckle Glass Knock.mp3 | 1.5 s | A single knuckle taps a thick glass pane with a short, soft, resonant knock |
@@ -699,12 +730,14 @@
 | Cash Drawer Metal Slam.mp3 | 3.0 s | A heavy cash register drawer slammed shut with a metallic thud |
 | Cast Iron Grate Clang.mp3 | 3.0 s | Heavy cast-iron grill grate set down firmly on a stone slab |
 | Chain Clinks On Wood.mp3 | 2.0 s | Light metal chain lifted from wood and set down with soft fabric rustle |
+| Chain Rattle Drain Gurgle.mp3 | 2.0 s | Metal chain rattles and a steel drain stopper gurgles lifting from a ceramic sink |
 | Clipboard Steel Table Slam.mp3 | 3.5 s | A metal clipboard slams onto a steel table with a heavy, sharp, dense impact |
 | Coins Clatter On Paper.mp3 | 3.0 s | Loose coins clatter on top of crinkling paper bags as items go in |
 | Curtain Rings Hesitant Scrape.mp3 | 4.0 s | Shower curtain rings slowly scraping along a metal rod in an irregular rhythm |
 | Delicate Metal Clink Glass.mp3 | 2.0 s | A small metallic clink rings briefly on a glass plate up close |
 | Descending Chain Sweep.mp3 | 4.0 s | Heavy metal chain slowly lowered onto a wooden floor, fading softly away |
 | Earring Hook Velvet Tick.mp3 | 1.5 s | A small metal earring hook is placed onto velvet with a soft, tidy tick |
+| Eyeglasses Click Table.mp3 | 1.5 s | Thin metal eyeglasses placed gently on a lacquered wooden table, small clean click |
 | Filing Cabinet Drawer Slam.mp3 | 3.0 s | Metal filing drawer slid shut in a hollow steel frame with ringing tail |
 | Folding Chair Leg Scrape.mp3 | 1.8 s | A metal chair leg is set down slowly on concrete, scraping briefly |
 | Frozen Block Steel Knock.mp3 | 3.0 s | A dense frozen block is set on a steel counter with a hollow knock |
@@ -722,6 +755,7 @@
 | Heavy Oven Rack Rattle.mp3 | 3.0 s | Heavy metal oven rack sliding into a steel oven with a low rattle |
 | Hook Click Tackle Box.mp3 | 1.5 s | Small metal hook clicks into a foam-lined tackle box slot |
 | House Keys Table Clatter.mp3 | 1.5 s | Metal house keys set down onto a varnished wooden table with one soft clatter |
+| Iron Bucket Clank.mp3 | 2.0 s | A heavy iron bucket is set on packed earth, with a metallic clank and dull thud |
 | Jewelry Tray Slide Clink.mp3 | 2.0 s | Delicate metal chimes ticking over soft cloth drag on a table |
 | Laptop Base Adjustment.mp3 | 2.0 s | Fingertips tapping a metal laptop base and sliding it on a wooden desk |
 | Laptop Lid Nudge.mp3 | 2.5 s | Aluminium laptop lid gently set down on a wooden desk |
@@ -798,7 +832,9 @@
 | Thin Metal Spin Set Down.mp3 | 2.0 s | A thin metal object spins once and is set on wood, ringing briefly |
 | Tin and Bottle Set Down.mp3 | 3.0 s | Metal tin and small bottle set down on a shelf with a soft tick |
 | Tin Box Lid Click.mp3 | 1.2 s | A small metal lid clicks shut on a tin box with a crisp tonal snap |
+| Tin Bucket Knock.mp3 | 2.5 s | A metal tin bucket is set down with a short knock and light chain rattle |
 | Tin Container Shelf Settle.mp3 | 3.0 s | Metal tin container settling on a wooden shelf with a dull resonance |
+| Tin Lantern Tap.mp3 | 2.5 s | An old tin lantern is set down on a wooden plank, with a light metallic tap |
 | Tiny Metallic Can Clink.mp3 | 1.2 s | A faint metallic clink of an aluminum can touching fabric, with a tiny bright transient |
 | Toolbox Dragged Across Stone.mp3 | 4.0 s | A metal toolbox and crate scrape over gritty stone, ending in a low thump |
 | Tripod Head Metal Thud.mp3 | 3.0 s | Compact tripod head set on a hard floor with a solid metal thud |
@@ -820,6 +856,7 @@
 
 | File | Duration | Description |
 |---|---|---|
+| Acoustic Guitar Pluck.mp3 | 2.0 s | A single acoustic guitar string plucked near the bridge, clear and bright |
 | Beaded Tassel Swing Clicks.mp3 | 2.0 s | Small beaded gold tassel swinging and clicking against a wooden box edge |
 | Bone Shell Charms Clinking.mp3 | 3.0 s | Small bone and shell charms clink together on a wooden staff as it lifts |
 | Brass Ball Plastic Rattle.mp3 | 2.0 s | Small brass ball rolling and settling inside a hollow plastic shell |
@@ -828,9 +865,11 @@
 | Cardboard Crate Lift.mp3 | 2.0 s | A cardboard crate lifts onto a shoulder with soft fabric creak and muted flex |
 | Cloth Doll Tightened Twine.mp3 | 4.0 s | Coarse cloth doll pulled tight with dry twine and set on wood |
 | Cloth Rustle Box Set.mp3 | 2.5 s | Soft cloth rustles as a small cardboard box is set on a wooden counter |
+| Damped Classical Guitar Pluck.mp3 | 1.5 s | A nylon classical guitar string is plucked and quickly damped by a fingertip |
 | Doll Shoe Leather Tap.mp3 | 1.5 s | A tiny doll shoe set on wood with a soft leather tap |
 | Foldable Phone Lifted.mp3 | 2.0 s | Lightweight foldable phone lifts off a wooden table with a soft scrape and settle |
 | Gritty Oyster Shell Friction.mp3 | 3.0 s | Gritty shell rubbing against skin with sandy particles and small wet resonance |
+| Guitar Strings Strum.mp3 | 2.5 s | Open guitar strings strummed lightly with a flat pick, bright and ringing |
 | Handheld Mic Adjust Knock.mp3 | 2.5 s | A handheld microphone lifted and adjusted with plastic knock and light cable slide |
 | Heavy Cardboard Box Slide.mp3 | 4.0 s | A heavy cardboard box being dragged quickly across a concrete floor |
 | Lighters Clicking On Wood.mp3 | 4.0 s | Several lighters placed and flicked on wood, sequential dry clicks and plastic settles |
@@ -897,6 +936,7 @@
 | Papery Cardboard Fruit Tap.mp3 | 1.5 s | Gloved hand places one date into a cardboard box with soft papery contact |
 | Phone Case Table Tap.mp3 | 2.5 s | Plastic phone case set down on wooden table, light tap and distant clink |
 | Phone Case Tick.mp3 | 1.5 s | Plastic phone case set onto glass, making a light clean tick |
+| Pill Bottle Cap Rattle.mp3 | 2.0 s | A plastic cap twists on a bottle while tablets rattle dryly inside the container |
 | Pill Bottle Rattle Clack.mp3 | 2.0 s | Plastic pill bottle shaken so tablets rattle, then set on glass with a clack |
 | Pill Bottle Rattle.mp3 | 2.0 s | Plastic pill bottle shaken then set down on wood, tablets rattling |
 | Pill Bottle Shake.mp3 | 2.0 s | Plastic pill bottle shaken once with tablets softly settling inside |
@@ -907,7 +947,9 @@
 | Plastic Block Soft Knock.mp3 | 2.0 s | Plastic block is set onto a hard wooden floor with a soft controlled knock |
 | Plastic Bottle Cap Twist.mp3 | 2.0 s | Plastic bottle cap being twisted and unscrewed, with mechanical clicks and friction |
 | Plastic Bottle Dashboard Creak.mp3 | 1.5 s | Lightweight plastic bottle on a dashboard giving a tiny soft creak and settling |
+| Plastic Bottle Hollow Tap.mp3 | 1.5 s | A plastic water bottle is set down on a rubber railing with a soft hollow tap |
 | Plastic Bottle Rolling.mp3 | 3.0 s | Hollow plastic bottle wobbling and rolling with soft small ticks on a surface |
+| Plastic Bottle Soft Tap.mp3 | 1.5 s | A plastic water bottle is set down on rubber with a soft hollow tap |
 | Plastic Bowls Sliding Sweep.mp3 | 3.0 s | Plastic bowls slide across a tablecloth in a light sweep that arrives with a soft peak |
 | Plastic Box Hollow Knock.mp3 | 2.5 s | A small black plastic box is set down on a cutting mat with a dull knock |
 | Plastic Brick Clicks Together.mp3 | 3.0 s | Small plastic bricks click together on a table with a crisp contact |
@@ -952,6 +994,7 @@
 | Plastic Pill Bottle Rattle.mp3 | 2.0 s | A small plastic pill bottle is shaken, then its cap pops open with tablets rattling |
 | Plastic Soil Bag Rustle.mp3 | 2.5 s | Plastic soil bag rustles and crinkles while a probe taps granular soil |
 | Plastic Tank Dragging Rasp.mp3 | 3.0 s | A large hollow plastic tank scrapes across a rough floor with a dry gritty rasp |
+| Plastic Tile Flick.mp3 | 1.0 s | A quick plastic toy tile flicked against a hard ceramic surface |
 | Plastic Toy Car Roll.mp3 | 2.0 s | Light plastic toy car rolling with small wheel clicks on a surface |
 | Plastic Toy Figures Shifting.mp3 | 2.0 s | Small textured plastic figures lightly shift on a table with tiny clicks |
 | Plastic Tray Edge Tap.mp3 | 1.5 s | A plastic tray edge taps lightly against a steel frame with a quick dry knock |
@@ -1000,14 +1043,21 @@
 | Cane Chair Wicker Creak.mp3 | 2.0 s | A light weight settles into a cane chair, producing a brief soft wicker creak |
 | Ceiling Hatch Wood Settle.mp3 | 3.0 s | Dry timber shifts once in a ceiling hatch with a tiny knock |
 | Chair Lean Creak.mp3 | 2.5 s | An office chair reclining slowly with a dense metal spring creak and padded seat |
+| Chair Leg Slide.mp3 | 2.0 s | Wooden chair leg slides slowly across a floor and settles with a creak |
+| Chair Legs Drag Floor.mp3 | 2.0 s | Slow metal chair legs scrape across polished floor and end with a knock |
 | Chair Metal Click Settle.mp3 | 2.2 s | A small metal mechanism click with fabric settling into a seat |
 | Chair Scrape Across Stone.mp3 | 2.5 s | A heavy wooden chair is dragged across stone, ending in a dull knock |
+| Chair Set Down.mp3 | 2.0 s | A heavy wooden chair is lowered gently onto bare floorboards, with soft wood decay |
 | Clipboard Desk Placement.mp3 | 1.5 s | A small wooden clipboard is set gently on a desk with a soft knock |
+| Closed Fist Oak Thud.mp3 | 1.5 s | A closed fist taps a solid oak table with a soft dry woody thud |
+| Closed Fist Table Tap.mp3 | 1.5 s | A closed fist taps a solid oak table with a soft dry thud |
 | Cloth And Wood Lift.mp3 | 2.0 s | Light cloth movement and a faint wooden knock as a board is lifted |
 | Cloth Doll Wooden Floor.mp3 | 2.0 s | Soft cloth doll set on bare floorboards, followed by a gentle tap |
 | Concrete Chair Scrape.mp3 | 2.0 s | Wooden chair legs drag briefly across a gritty concrete floor |
 | Continuous Light Wood Slide.mp3 | 2.0 s | Smooth wood friction slides with a steady airy texture and subtle grain |
 | Crate Scrape Papery Thud.mp3 | 2.0 s | A small wooden crate scraping and thudding with papery debris and firm weight |
+| Cupped Hands Knock.mp3 | 1.5 s | Cupped hands knock lightly on solid oak, soft dry thud |
+| Cupped Hands Oak Knock.mp3 | 1.5 s | Two cupped hands knock lightly on a solid oak table surface |
 | Cutting Board Countertop Tap.mp3 | 2.0 s | A wooden board is set down on a stone countertop with a soft tap |
 | Dense Crate Mallet Hit.mp3 | 2.5 s | Heavy padded mallet lands a solid hit on a wooden crate frame |
 | Desk Rummage Foley.mp3 | 5.0 s | Wooden chair pushed back, hand rummaging under a desk with cloth |
@@ -1020,6 +1070,7 @@
 | Dry Wooden Fingertip Tick.mp3 | 1.5 s | Fingertip brushing and lightly tapping worn wood, producing a dry soft tick |
 | Felt Box Soft Thump.mp3 | 2.5 s | A small felt-covered wooden box is set down softly onto a padded surface |
 | Felt Lined Drawer Slide.mp3 | 2.5 s | Old wooden drawer sliding open over a felt-lined box with soft felt brush |
+| Felt Mallet Tap.mp3 | 1.2 s | A soft wooden tap from a felt-tipped mallet against a hollow oak tabletop |
 | Felt Pad Lectern Knock.mp3 | 2.5 s | Soft felt pad taps a closed hardwood lectern with a short warm knock |
 | Floorboard Creak Backpack Thud.mp3 | 2.5 s | Sharp wooden floorboard creak followed by a soft muffled backpack thud |
 | Foam Cushion Sofa Sink.mp3 | 3.0 s | Deep foam cushion compresses under a heavy sofa seat with a short leather creak |
@@ -1031,6 +1082,7 @@
 | Glass Bead Wood Tick.mp3 | 1.0 s | Tiny glass bead tapped once on a polished wooden tabletop with a bright tick |
 | Glass Tick Wood Knock.mp3 | 2.5 s | A soft glass tick followed by a tiny polished wood knock |
 | Gravel Crate Crunch.mp3 | 2.5 s | Heavy wooden crate pushed across loose gravel and dry soil with grainy crunching |
+| Guitar Pick Floor Tick.mp3 | 1.2 s | A guitar pick drops onto a polished wooden floor, ticking with a small bounce |
 | Hand Touches Wooden Shelf.mp3 | 2.0 s | Soft hand contact on a wooden shelf with a faint fabric settle |
 | Hands Shifting Wood Headboard.mp3 | 3.0 s | Hands re-grip a polished wooden headboard with a dry skin scrape and a small knock |
 | Hardwood Block Clack.mp3 | 1.8 s | Small wooden blocks set down with a soft hardwood clack on cork |
@@ -1053,9 +1105,11 @@
 | Hollow Wood Block Strike.mp3 | 3.0 s | Single hollow wooden block struck once with a sharp woody attack |
 | Hollow Wooden Box Lid Close.mp3 | 3.0 s | A hollow wooden box lid closes with a soft, controlled knock and short resonance |
 | Hollow Wooden Crate Boom.mp3 | 3.5 s | A wooden crate lid is lowered onto a steel frame, resonating hollowly |
+| Knuckle Oak Knock.mp3 | 1.5 s | Cupped hands knock lightly on solid oak, soft dry thud |
 | Knuckle Raps On Wood.mp3 | 2.0 s | Two knuckle raps strike hollow wood with woody body and short dry tail |
 | Leather Chair Creak.mp3 | 1.8 s | Quiet leather chair creaks with a short fibrous squeak and woody undertone |
 | Leather Chair Scrape Floor.mp3 | 2.5 s | Leather chair pushed back over wooden floor, gentle scrape ending in low creak |
+| Leather Chair Whoosh.mp3 | 3.0 s | A leather chair pushed quickly across a wooden floor, smooth whoosh |
 | Leather Office Chair Creak.mp3 | 2.0 s | A padded leather office chair compresses slowly, creaking from its wooden swivel base |
 | Leather Shoe Shelf Scuff.mp3 | 2.0 s | Soft leather shoe lifted from wooden shelf, brief sole scuff and cardboard rustle |
 | Lounge Chair Plastic Creak.mp3 | 2.6 s | Plastic slats creak and shift against papery friction in a lounge chair |
@@ -1063,6 +1117,7 @@
 | Matchstick Snap.mp3 | 2.5 s | Wooden matchstick snapping with a tiny crack and faint airy flick |
 | Metal Chair Cushion Settle.mp3 | 2.0 s | Metal chair scrapes on polished floor, then settles onto soft cushion |
 | Metal Chair Floor Scrape.mp3 | 2.5 s | Metal chair legs slide briefly across a hardwood floor with a rubber foot |
+| Metal Chair Scrape Knock.mp3 | 2.0 s | Metal folding chair legs drag across a hard floor, ending in a rubber-foot knock |
 | Metal Drawer Slide Close.mp3 | 2.5 s | A metal kitchen drawer slides open on steel runners and closes gently |
 | Metal Drawer Slide Shut.mp3 | 2.0 s | Kitchen drawer slid shut on metal runners, wooden front bumping its frame |
 | Metal Drawer Slide Stop.mp3 | 2.0 s | Smooth steel runners gliding along then stopping softly against wood |
@@ -1073,6 +1128,7 @@
 | Oak Table Decisive Knock.mp3 | 2.5 s | Single firm knock on a wooden table with a short warm room tail |
 | Oak Tabletop Mallet Knock.mp3 | 3.0 s | A dense oak tabletop is struck once by a padded mallet, producing a firm knock |
 | Objects Placed On Wooden Table.mp3 | 3.0 s | Small objects set down one by one on a wooden table with soft knocks |
+| Office Chair Casters Creak.mp3 | 2.5 s | A wooden office chair rolls slightly on a timber floor, then creaks and settles |
 | Office Chair Floor Scrape.mp3 | 3.5 s | A fabric and wood office chair shifts slightly across a smooth indoor floor |
 | Office Chair Swivel Creak.mp3 | 1.8 s | A wooden office chair swivelling quickly with a sharp pivot and plastic caster creaks |
 | Old Bed Frame Springs.mp3 | 2.5 s | Old wooden bed springs compress once with a short creak and spring twang |
@@ -1085,6 +1141,8 @@
 | Padded Mallet Crate Thud.mp3 | 4.5 s | Heavy padded mallet strikes a wooden crate with a short dry tail |
 | Padded Vinyl Bench Settle.mp3 | 1.4 s | Body lowering onto a padded vinyl bench with a soft thump and frame flex |
 | Photograph Drawer Slide Close.mp3 | 2.5 s | A photograph slides into a wooden drawer, which is gently closed with a knock |
+| Piano Bench Creak.mp3 | 2.0 s | A wooden piano bench lid lifted while the bench creaks under shifting weight |
+| Piano Lid Thud.mp3 | 3.0 s | A heavy wooden piano lid lowered and closed with a firm, resonant thud |
 | Plank Grass Slap.mp3 | 2.0 s | Long wooden plank lowered onto packed grass with a soft hollow slap |
 | Plastic Helmet Light Tap.mp3 | 2.0 s | Hard plastic helmet knocks lightly on a wooden bench with a hollow tap |
 | Plastic Lure Table Tap.mp3 | 2.5 s | Plastic lure tapped onto a wooden table with a sharp click |
@@ -1112,7 +1170,9 @@
 | Tiled Chair Drag Build.mp3 | 2.5 s | Chair legs drag over tiled floor, building gritty friction then stopping abruptly |
 | Timber Crate Mallet Strike.mp3 | 2.5 s | A heavy dry timber crate is struck once with a wooden mallet, giving a sharp woody thump in a barn |
 | Timber Table Floor Thunk.mp3 | 2.5 s | Solid timber table set down on a floor with a brief scrape of legs |
+| Toy Block Knock.mp3 | 1.5 s | A small wooden toy block taps twice onto carpet, giving a soft muffled knock |
 | Trophy Base Podium Thud.mp3 | 2.0 s | Heavy trophy base set down on a wooden podium with a solid warm thud |
+| Truck Floor Rattle.mp3 | 3.0 s | Metal truck floor rattles as a wooden crate shifts, with a short wooden knock |
 | Tumbling Wooden Table Drums.mp3 | 3.5 s | Five dry punchy tum hits tumbling across a wooden table with tight tail |
 | Umbrella Pole Sand Push.mp3 | 3.0 s | Wooden pole pushed into sand with a soft fabric flutter and granular grit |
 | Walnut Drawer Slide Open.mp3 | 2.5 s | Wooden drawer sliding open on brass runners with a smooth glide and soft stop |
@@ -1120,6 +1180,7 @@
 | Wicker Baskets Knock.mp3 | 4.0 s | Wicker baskets knocking softly against stone as people pass along a narrow lane |
 | Wire Brush Shimmer.mp3 | 3.0 s | Thin metal wire brushed across a wooden table, fading in a fragile shimmer |
 | Wooden Bead Felt Knock.mp3 | 2.0 s | Turned wooden bead dropped onto a felt covered table, soft rounded knock |
+| Wooden Bead Rattle.mp3 | 3.0 s | Wooden beads rolling across glass, producing soft clicking rattles in a small room |
 | Wooden Bead Rolling Click.mp3 | 2.0 s | Small wooden bead rolled slowly across polished oak with crisp dry click |
 | Wooden Bench Creak Settle.mp3 | 2.5 s | Wooden garden bench creaking as a person settles, with soft cushion compression |
 | Wooden Bench Slide Swish.mp3 | 2.0 s | Hollow wooden bench slid across a studio floor, clean short decay |
@@ -1140,6 +1201,7 @@
 | Wooden Bowl Flagstone Knock.mp3 | 1.5 s | A wooden food bowl is dragged and tapped across flagstone with a short scrape |
 | Wooden Bowl Table Scrape.mp3 | 2.0 s | A wooden bowl slides gently across a rough wooden table with a scrape |
 | Wooden Bowl Water Settle.mp3 | 2.0 s | A small wooden bowl of water set down gently on a wooden table |
+| Wooden Box Lid Closing.mp3 | 2.5 s | A solid wooden box lid closes firmly onto a hollow wooden table |
 | Wooden Box Lid Creak.mp3 | 2.5 s | A small wooden box lid lifted on brass hinges, creaking and settling with a thud |
 | Wooden Box Slam.mp3 | 3.0 s | Deep wooden box slammed shut onto a thick cardboard tray, sharp and dense |
 | Wooden Bread Platter Lift.mp3 | 3.0 s | Heavy wooden platter of bread lifted and set down with light ceramic rattle |
@@ -1148,7 +1210,9 @@
 | Wooden Chair Creak Tick.mp3 | 2.0 s | Wooden folding chair takes light weight with a short timber creak and hinge tick |
 | Wooden Chair Creak.mp3 | 2.0 s | Quiet varnished wood creaks as a seated body shifts weight slightly |
 | Wooden Chair Drag Slide.mp3 | 4.0 s | Heavy wooden chair drags slowly across a polished floor, slowing to a soft stop |
+| Wooden Chair Drop Thud.mp3 | 3.0 s | A wooden chair scrapes back and a heavy body thuds onto hardwood floor |
 | Wooden Chair Felt Knock.mp3 | 1.5 s | Wooden chair set onto hardwood floor, with a short knock and soft slide |
+| Wooden Chair Floor Drag.mp3 | 2.0 s | A heavy wooden desk chair slides back across hardwood with soft rubber-foot scraping |
 | Wooden Chair Floor Shift.mp3 | 2.5 s | A solid wooden chair shifts across a hardwood floor with a scrape and timber creak |
 | Wooden Chair Legs Sliding.mp3 | 3.0 s | Chair legs slide slowly across a hard floor, followed by a light paper shuffle |
 | Wooden Chair Scrape Knock.mp3 | 2.0 s | Chair quickly pushed back on hard floor with a short resonant knock |
@@ -1173,6 +1237,7 @@
 | Wooden Drawer Slide Shut.mp3 | 3.0 s | A wooden drawer glides out and closes with a firm felt-damped thud |
 | Wooden Drawer Slide Stop.mp3 | 2.0 s | Solid wooden kitchen drawer sliding on metal runners then stopping firmly |
 | Wooden Drawer Slide.mp3 | 3.0 s | A wooden drawer slides open with a soft scrape and light contents rattle |
+| Wooden Drawer Slides Open.mp3 | 3.0 s | A wooden drawer slides on steel runners while paper folders are placed and brushed |
 | Wooden Drawer Slides Shut.mp3 | 1.4 s | Small wooden drawer slides shut on dry runners with a light rattle |
 | Wooden Drawer Slow Close.mp3 | 3.0 s | A wooden bedroom drawer slides slowly shut and settles softly onto its runner |
 | Wooden Drawer Soft Pop.mp3 | 2.0 s | A wooden cabinet drawer closes softly on brass runners with a controlled warm pop |

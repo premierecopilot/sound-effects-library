@@ -1,6 +1,6 @@
 # Vehicles
 
-194 sounds.
+213 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -8,10 +8,16 @@
 
 | File | Duration | Description |
 |---|---|---|
+| Airy Spinning Bicycle Wheel 02.mp3 | 4.0 s | A bicycle wheel spins in open air, spokes humming and ticking as it fades away |
+| Airy Spinning Bicycle Wheel.mp3 | 4.0 s | A bicycle wheel spins in open air, spokes humming and ticking as it fades away |
+| Bicycle Brake Rotor Hum.mp3 | 2.0 s | A faint, steady metallic hum from a bicycle disc brake rotor spinning |
+| Bicycle Frame Wood Thud 02.mp3 | 3.0 s | A bicycle frame and tyre set down on a hard wooden floor with a solid thud |
+| Bicycle Frame Wood Thud.mp3 | 3.0 s | A bicycle frame and tyre set down on a hard wooden floor with a solid thud |
 | Bicycle Frames Clatter.mp3 | 3.0 s | Several metal bicycle frames knocking softly together with spokes ticking and chain rattling |
 | Bicycle Spokes Pluck.mp3 | 4.0 s | Bicycle spokes plucked and strummed, producing bright metallic pings and shimmering decay |
 | Bicycle Tires Asphalt Pass.mp3 | 6.0 s | Bicycle tires roll rhythmically over gritty asphalt as the bike passes by |
 | Bicycle Wheel Bearings Ticking.mp3 | 5.0 s | Small bike wheel bearings tick and tires hum over pavement with chain clicks |
+| Cyclist Tyres Receding Whoosh.mp3 | 5.0 s | Cyclist tyres and rushing air fade away into the distance, decelerating |
 | Gritty Motorcycle Rev Pass.mp3 | 3.5 s | Gritty motorcycle engine revving past with quick acceleration and fading tail |
 | Light Bicycle Wheels Asphalt.mp3 | 5.0 s | Light bicycle wheels roll on asphalt with soft chain ticks and rubber texture |
 | Motorbike Engine Idling.mp3 | 6.0 s | Small four-stroke motorbike engine idling with a steady low throaty rumble |
@@ -27,6 +33,8 @@
 | Scooter Engine Cutoff Clunk.mp3 | 2.0 s | Small scooter engine cutting out with a short mechanical clunk and cooling metal tick |
 | Scooter Revving Away.mp3 | 4.0 s | A small scooter engine revving and accelerating away, fading into the distance |
 | Steel Kickstand Clank.mp3 | 2.0 s | Steel motorbike kickstand dropped onto brick paving with a sharp metallic clank |
+| Wheel Set On Table 02.mp3 | 2.0 s | A bicycle wheel is gently set onto a wooden table, with a soft rubber touchdown and spoke ting |
+| Wheel Set On Table.mp3 | 2.0 s | A bicycle wheel is gently set onto a wooden table, with a soft rubber touchdown and spoke ting |
 
 ## Cars & Engines
 
@@ -42,6 +50,7 @@
 | Car Door Engine Start.mp3 | 4.0 s | Solid car door latch click followed by engine ignition and settling rumble |
 | Car Driving Away Gravel.mp3 | 6.0 s | A car engine and gravel crunch fade into the distance on a dirt road |
 | Car Ignition Starter Cranking.mp3 | 5.0 s | Starter motor whirs and cranks metallically before an engine settles into idle |
+| Car Ignition Starts.mp3 | 4.0 s | A car key turns and the engine starts with a starter whirr and idle |
 | Car Interior Driving Loop.mp3 | 6.0 s | Continuous tyres rolling on asphalt with a low steady cabin drone inside a car |
 | Car Pulls Away On Gravel.mp3 | 4.0 s | A small car engine idles then pulls away, crunching over loose gravel outdoors |
 | Car Slowing Gravel Decel.mp3 | 4.0 s | A car decelerates with engine burble, soft gear-down blip and gravel crunch under tires |
@@ -80,6 +89,7 @@
 
 | File | Duration | Description |
 |---|---|---|
+| Brake Pedal Release Scrape.mp3 | 2.0 s | Car brake pedal released slowly, with soft rubber scraping and a faint spring return |
 | Car Boot Slam.mp3 | 2.5 s | A heavy car boot lid slams shut on a metal latch |
 | Car Door Close Idle.mp3 | 4.0 s | Distant car door closes with a muffled taxi engine idling and fading away |
 | Car Door Handle Pull.mp3 | 6.0 s | A hand pulls a metal door handle, latch clicking and body creaking briefly |
@@ -100,6 +110,7 @@
 | Heavy Trunk Latch Thunk.mp3 | 3.0 s | A damped electric latch closing with a deep warm thunk and short tail |
 | Leather Steering Wheel Creak.mp3 | 2.0 s | A leather-wrapped steering wheel creaking with a subtle polymer grip squeak |
 | Metal Car Door Latch.mp3 | 2.0 s | A car door closes with a solid metal latch click and a damped thud |
+| Metal Truck Door Slam.mp3 | 2.5 s | A heavy metal truck door shuts with a deep hollow thud and loose rattles |
 | Police Car Door Thunk Siren.mp3 | 5.0 s | A heavy car door slams shut, followed by a short siren wail starting up |
 | Premium Sealed Car Door Close.mp3 | 4.0 s | A sealed soft-metal car door thunks shut with controlled weight and padded tail |
 | Soft Car Door Chime.mp3 | 2.5 s | Warm two-note tone with a rounded attack, heard in a dry car interior |
@@ -180,10 +191,18 @@
 | Metal Brake Screech Impact.mp3 | 4.0 s | High-friction steel squeal over dense low thud with long decaying tail |
 | Muddy Tire Splash Impact.mp3 | 3.0 s | Single wet mud splash with rounded earthy weight and a brief textured tail |
 | Pneumatic Brake Release Hiss.mp3 | 3.0 s | Compressed air hisses sharply with a metallic clunk from brake shoes |
+| Rolling Wheel Spoke Tinkle 02.mp3 | 4.0 s | A bicycle wheel rolls across a hard floor with tinkling spokes and soft rubber texture |
+| Rolling Wheel Spoke Tinkle.mp3 | 4.0 s | A bicycle wheel rolls across a hard floor with tinkling spokes and soft rubber texture |
 | Rubber Tire Blowout Burst.mp3 | 3.5 s | Sharp rubber tire blowout with hissing air rush and short uneven tail |
+| Rubber Tyre Bead Squeak 02.mp3 | 2.5 s | A rubber tyre bead is pressed onto a steel rim with a soft squeak and rubbery slip |
+| Rubber Tyre Bead Squeak.mp3 | 2.5 s | A rubber tyre bead is pressed onto a steel rim with a soft squeak and rubbery slip |
+| Rubber Tyre Mat Squeak 02.mp3 | 2.5 s | A rubber bicycle tyre is pressed onto a dense rubber mat with a soft squeaky thud |
+| Rubber Tyre Mat Squeak.mp3 | 2.5 s | A rubber bicycle tyre is pressed onto a dense rubber mat with a soft squeaky thud |
 | Rubber Wheel Skid Brake.mp3 | 3.0 s | Short rubber wheel skidding on smooth concrete and stopping abruptly outdoors |
 | Second Rubber Tire Pop.mp3 | 3.0 s | Taut rubber bang with breathy air hiss and fast fade |
 | Spinning Tire Rubber Whir.mp3 | 4.0 s | Rubber tire whirs steadily over asphalt with a faint bearing hum |
+| Spinning Wheel On Workbench 02.mp3 | 4.0 s | A bicycle wheel spins freely with ticking steel spokes and a rubber tyre touching wood |
+| Spinning Wheel On Workbench.mp3 | 4.0 s | A bicycle wheel spins freely with ticking steel spokes and a rubber tyre touching wood |
 | Sports Car Drift Screech.mp3 | 5.0 s | A sports car drifts around a corner with long rubber screech and strained engine underneath |
 | Stroller Wheels Rolling.mp3 | 4.0 s | Rubber stroller wheels roll over smooth pavement with faint concrete grit |
 | Tire Screech Skid.mp3 | 3.0 s | Rubber tires skidding on asphalt with gritty midrange screech and quick decay |

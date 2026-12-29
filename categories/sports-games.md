@@ -1,6 +1,6 @@
 # Sports & Games
 
-128 sounds.
+133 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -36,8 +36,10 @@
 | Boot Kick Ball Sand.mp3 | 1.5 s | A boot kicks a ball with a crisp thump and faint sandy scuff |
 | Bowling Ball Lane Roll.mp3 | 4.0 s | Polyurethane bowling ball rolling along a smooth lane, fading into distance |
 | Crisp Leather Glove Catch.mp3 | 2.0 s | A hard cricket ball snaps cleanly into a stiff leather glove with a short damped tail |
+| Damp Tennis Ball Bounce.mp3 | 2.0 s | A damp tennis ball bounces once on hardwood with a dull thump |
 | Dusty Floor Rubber Thud.mp3 | 3.0 s | Soft dull rubber ball thud on dusty floor with short tail |
 | Falling Basketball Swish.mp3 | 3.0 s | Basketball falls through empty air with an airy descending swish |
+| Fast Rolling Ball Whoosh.mp3 | 3.0 s | A steel ball rolls down a long wooden ramp, accelerating into a sharp arrival |
 | Firm Sneaker Ball Crack.mp3 | 1.5 s | Leather futsal ball struck firmly by a sneaker, followed by faint squeak |
 | Football Net Impact.mp3 | 3.0 s | Taut leather and net snapping against a goal post in a dry pitch |
 | Goal Net Canvas Thwack.mp3 | 3.0 s | Taut canvas net thwack with wool body and brief damping tail |
@@ -94,6 +96,8 @@
 | Sharp Wood Tile Tap.mp3 | 2.5 s | A wooden cue stick taps once against a hard tile floor in a dry space |
 | Snapping Foam Paddle Hit.mp3 | 2.5 s | A hard foam paddle smacks a stiff leather target with a crisp snap |
 | Tennis String Snap Ping.mp3 | 2.5 s | Racket strings snap a tennis ball with crisp bright ping and short tail |
+| Two Wooden Paddles Slap 02.mp3 | 1.5 s | Two wooden paddles strike together in a single sharp dry crack |
+| Two Wooden Paddles Slap.mp3 | 1.5 s | Two wooden paddles strike together in a single sharp dry crack |
 | Willow Bat Crack.mp3 | 2.5 s | A bright cricket bat strikes a leather ball with a crisp willow crack |
 | Wooden Paddle Knocks Rock.mp3 | 2.5 s | Wooden paddle blade knocking against damp stone in a cave passage |
 
@@ -131,6 +135,7 @@
 | Striker Slide Coin Tick.mp3 | 2.0 s | A wooden striker slides quickly across a carrom board, then taps a coin with a clean tick |
 | Two Coins Tiny Click.mp3 | 1.0 s | Two carrom coins touch with a tiny bright wooden click and quick decay |
 | Wooden Chess Piece Click.mp3 | 1.5 s | Lacquered wood piece set down firmly with a small felt thud |
+| Wooden Dice Leather Cup.mp3 | 3.0 s | Three wooden dice drop one by one into a leather cup with short clacks |
 | Wooden King Tip Over.mp3 | 2.5 s | Lacquered wooden piece gently topples onto a board with soft knock |
 | Wooden Pawn Board Slide.mp3 | 2.0 s | Small wooden piece slides and clicks onto a board square with tap |
 | Wooden Pocket Coin Knock.mp3 | 2.5 s | A wooden carrom coin drops into a hollow pocket with a sharp knock and short resonance |

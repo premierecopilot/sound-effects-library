@@ -1,6 +1,6 @@
 # Glitches & Tech
 
-123 sounds.
+126 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -12,6 +12,7 @@
 | Electrical Buzz Constant Hum.mp3 | 2.0 s | A constant low electrical buzz hums with slight modulation and dry texture |
 | Energy Rifle Charging.mp3 | 4.5 s | A sci-fi energy rifle charging with a rising electric hum and crackle |
 | Ethereal Energy Hum Shimmer.mp3 | 6.0 s | A sustained sci-fi energy hum with bright shimmer and warm mid-range core |
+| Faulty Lamp Switch Pop.mp3 | 3.0 s | A sharp crackling electrical pop comes from a faulty desk lamp switch |
 | Flickering Flashlight Buzz.mp3 | 2.0 s | A cheap handheld flashlight flickers and buzzes as its batteries fail |
 | Flickering Neon Sign Buzz.mp3 | 3.0 s | Electric buzzing hum with a sharp relay click and thin glassy crackle |
 | Fluorescent Power Cutout.mp3 | 2.5 s | Sudden electrical power cutout with a relay click and a dying fluorescent hum |
@@ -48,6 +49,7 @@
 | Digital Glitch Failure Sweep.mp3 | 3.0 s | A distorted digital artifact sweep descends like technological failure |
 | Digital Glitch Reveal.mp3 | 1.3 s | Digital glitch texture with a soft tonal bloom and quick fade |
 | Digital Glitch Stutter Burst.mp3 | 1.8 s | Fragmented digital stutters with brief static bursts and a low atmospheric texture |
+| Digital Glitch Stutter Tick.mp3 | 1.5 s | A bit-crushed electronic tick repeats as a sharp, clean digital stutter |
 | Digital Glitch Stutter.mp3 | 2.0 s | A dry plastic relay tick followed by a short descending bit-crushed tone |
 | Digital Glitch Sweep.mp3 | 3.0 s | Stuttering chirps and granular bursts sweep past, ending in a sharp peak |
 | Digital Scan Line Disruption.mp3 | 3.0 s | Brief brittle electronic crackle with descending grit and a sharp clipped tail |
@@ -57,6 +59,7 @@
 | Gated Electronic Ticks Glitch.mp3 | 2.0 s | Tight gated electronic crackle with a few brittle ticks and abrupt clean ending |
 | Gentle Data Shimmer Sweep.mp3 | 4.0 s | Quiet granular ticking shimmer rising gently across a soft low-mid bed |
 | Glassy Digital Screen Shimmer.mp3 | 3.0 s | A rising synthetic tone shimmers like glass, then cuts off immediately |
+| Glitch Card Scratch Stutter.mp3 | 1.2 s | Plastic card rapidly scratched across a metal tray, creating broken digital stutters |
 | Glitch Hard Cut Burst.mp3 | 3.0 s | A sharp digital static burst cuts abruptly and dies away instantly |
 | Glitch Stutter Metallic Sparkle.mp3 | 1.8 s | A short digital stutter with metallic resonance and high sparkle |
 | Glitch Tick Stutter Build.mp3 | 3.0 s | Stuttering digital ticks speeding up toward a dull padded thump |

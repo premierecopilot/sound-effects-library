@@ -1,6 +1,6 @@
 # Footsteps
 
-345 sounds.
+347 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -287,6 +287,8 @@
 | Two Walkers Outdoor Ground.mp3 | 4.0 s | Two people walking on firm outdoor ground with soft steps and rustling plastic bags |
 | Two Women Walking Pavement.mp3 | 5.0 s | Alternating footsteps on pavement with light plate clinks and cloth movement |
 | Walking Away With Case.mp3 | 5.0 s | Boot footsteps alternate with rolling wheels receding across outdoor ground |
+| Wet Pavers Footsteps.mp3 | 4.0 s | Men's shoes step across wet stone pavers with soft soles and light scuffs |
+| Wet Stone Footsteps.mp3 | 4.0 s | Shoes walk on damp stone pavers with soft steps and light scuffing sounds |
 | Wood Knock Stone Floor.mp3 | 3.0 s | A warm muted wooden knock on stone floor in a quiet reverberant hall |
 | Worn Boot Footsteps Gravel.mp3 | 4.0 s | Four slow boot steps on cracked concrete with scuffed leather and gravel |
 | Wrestler Steel Ramp Footsteps.mp3 | 3.0 s | Deliberate boot steps on hollow steel with subtle low-end resonance and open air |
