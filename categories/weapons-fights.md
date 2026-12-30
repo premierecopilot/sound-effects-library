@@ -1,6 +1,6 @@
 # Weapons & Fights
 
-124 sounds.
+125 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -27,6 +27,7 @@
 | Metal Rings Strap Flex.mp3 | 2.0 s | Close small armor pieces shifting with rattling metal and creaking leather |
 | Metal Shield Block Impacts.mp3 | 4.0 s | Three rapid steel strikes ring out with a gritty, metallic warehouse echo |
 | Metallic Shuriken Throw Whine.mp3 | 1.5 s | Metal shuriken flying through air with a high whine and short decay |
+| Padded Metal Armour Knock.mp3 | 3.0 s | A light padded clank of a shoulder plate struck against hard metal |
 | Rapid Sword Slashes Swish.mp3 | 4.5 s | Series of quick sword slashes through air with sharp metallic swishes |
 | Rubber Armour Piece Knock.mp3 | 2.0 s | Rigid rubber-coated armour piece set down on a wooden table with a solid knock |
 | Sharp Metallic Stone Scrape.mp3 | 1.5 s | A brief precise metal scrape dragged across a dry stone surface |

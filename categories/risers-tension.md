@@ -1,6 +1,6 @@
 # Risers & Tension
 
-241 sounds.
+244 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -8,6 +8,7 @@
 
 | File | Duration | Description |
 |---|---|---|
+| Accelerating Wooden Spool Tension.mp3 | 4.2 s | A wooden spool turns and rolls over soft felt, speeding up to a sharp peak |
 | Air Implosion Ember Rumble.mp3 | 4.0 s | A low guttural air implosion rises to a peak amid crackling embers and rumbling |
 | Airy Build Swell.mp3 | 4.0 s | Soft airy swell builds with warm tonal body to a clean peak |
 | Airy Dry Ticks Rising.mp3 | 3.0 s | Layered dry clicks and airy ticks speed up into a single sharp peak |
@@ -73,6 +74,7 @@
 | Glassy Digital Swipe Rise 02.mp3 | 3.0 s | A glassy digital swipe accelerates upward to one clean airy peak with tight width |
 | Glassy Digital Swipe Rise 03.mp3 | 3.0 s | A glassy digital swipe accelerates upward to one clean airy peak with tight width |
 | Glassy Digital Swipe Rise.mp3 | 3.0 s | A glassy digital swipe accelerates upward to one clean airy peak with tight width |
+| Glassy Metal Riser Swell.mp3 | 6.0 s | A thin metal sheet is bowed in a smooth rising glassy swell that peaks |
 | Glassy Tone Swell.mp3 | 4.2 s | Smooth glassy tone swells over a soft brushed metal resonance |
 | Granular Glitch Riser.mp3 | 3.0 s | A subtle glitchy granular texture rising to one light airy peak |
 | Granular Upward Glitch Riser.mp3 | 3.0 s | A glitchy granular texture rising upward into a clean airy peak |
@@ -123,6 +125,7 @@
 | Rising Synth Pad Tone.mp3 | 3.0 s | A soft synthesizer pad bends upward in pitch for a brief moment |
 | Rising Wind Mountain Sweep.mp3 | 6.2 s | Smooth wind layer rising over a grounded tonal low mid body |
 | Rising Wire Air Riser.mp3 | 6.0 s | A metal wire wound tight and rushing air rising steadily to a single peak |
+| Rising Wooden Block Riser.mp3 | 6.0 s | Ticking wooden blocks accelerate into a rising bell tone shimmer |
 | Sand Riser Canvas Pour.mp3 | 4.0 s | Fine sand poured steadily across a taut canvas sheet, accelerating to a peak |
 | Shimmer Riser Low Impact.mp3 | 3.5 s | Bright filtered air riser with metallic shimmer ends in a tight low impact |
 | Silk Air Resolving Sweep.mp3 | 4.0 s | An airy riser sweeps down into a settled glassy silk peak with a smooth decay |

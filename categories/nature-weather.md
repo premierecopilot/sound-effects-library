@@ -1,6 +1,6 @@
 # Nature & Weather
 
-166 sounds.
+167 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -57,6 +57,7 @@
 | Dry Coconut Shells Knock.mp3 | 2.5 s | Two dry coconut shells knocked together in one light hollow knock |
 | Dry Grass Gust Swoosh.mp3 | 3.0 s | Dry grass and stalks rustle in a single cool gust of wind across a wide empty field |
 | Dry Leaf Rustle Accent.mp3 | 1.3 s | Dry crisp leaves rustling with a slight wind push, naturally detailed |
+| Dry Leaf Water Landing.mp3 | 2.0 s | A single dry leaf lands softly on still water with a tiny splash and papery rustle |
 | Dry Leaves Branch Rustle.mp3 | 3.0 s | A small branch rustling with dry leaves and faint outdoor air |
 | Dry Stem Snap Leaves.mp3 | 2.0 s | Dry fruit stem snapping lightly as a branch sways against thin leaves outdoors |
 | Dry Twig Snap 02.mp3 | 1.5 s | A single dry twig snaps sharply in a quiet forest with a woody crack |

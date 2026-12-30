@@ -1,6 +1,6 @@
 # Ambiences
 
-663 sounds.
+665 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -219,6 +219,7 @@
 | Medium Distance Diesel Idle.mp3 | 10.0 s | Heavy diesel machinery idles far away with a steady low chug |
 | Metal Cabinet Air Pad.mp3 | 10.0 s | Soft moving air with a faint hollow resonance inside a closed metal cabinet |
 | Modern Lobby Ventilation Tone.mp3 | 10.0 s | Soft diffuse ventilation with distant indistinct movement in a quiet modern lobby |
+| Neon Sign Buzz Loop.mp3 | 10.0 s | A steady high-voltage glass sign hum with light electrical crackle, looping seamlessly |
 | Neon Sign Electric Hum.mp3 | 6.0 s | A steady electric hum with faint glass buzz and gentle flickering texture |
 | Old Engine Idling.mp3 | 10.0 s | An old car engine idles unevenly with faint belt rattle and exhaust ticks |
 | Outboard Motor Night Chug.mp3 | 10.0 s | Steady outboard motor chugging with water churning under a hull at night |
@@ -557,6 +558,7 @@
 | Quiet Court Atmosphere Bed.mp3 | 10.0 s | Very low court atmosphere with a faint player standing still, steady and continuous |
 | Quiet Dust Settling Room.mp3 | 8.0 s | Fine debris particles drift and fall softly in a close empty room |
 | Quiet Indoor Room Tone.mp3 | 8.0 s | Very soft, steady room tone with a faint echo of a medium-sized room |
+| Quiet Living Room Ambience.mp3 | 10.0 s | Soft air movement in a warm room with faint wooden table resonance and distant muffled household activity |
 | Quiet Lounge Room Tone.mp3 | 10.0 s | Calm lounge atmosphere with faint distant murmur and soft air conditioning hum |
 | Quiet Office Air Hum.mp3 | 10.0 s | Quiet occupied office tone with faint distant chair creaks and soft air hum |
 | Quiet Office Room Tone 02.mp3 | 10.0 s | Quiet room tone with faint air handling and warm low-mid body, steady and seamless |

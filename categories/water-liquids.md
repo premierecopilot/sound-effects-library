@@ -1,6 +1,6 @@
 # Water & Liquids
 
-215 sounds.
+220 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -14,6 +14,7 @@
 | Deep Watery Suction Riser.mp3 | 6.0 s | A deep watery suction rises upward in pressure and accelerates into one peak |
 | Delicate Bubble Pop Blip.mp3 | 1.5 s | A single thin glassy bubble pops softly and leaves a tiny watery trail |
 | Dense Water Pressure Rumble.mp3 | 6.0 s | Steady dense low rumble of pressurized water without sudden transients |
+| Gentle Shallow Water Bubbling.mp3 | 2.0 s | Shallow dark water gently disturbed in a glass dish with soft small bubbles |
 | Heavy Pump Water Submerge.mp3 | 5.0 s | A heavy metal pump lowers smoothly into water, a muffled whoosh slowing to submersion |
 | Murky Underwater Drift Stop.mp3 | 4.0 s | Murky water motion slows and settles into stillness with a gentle fade |
 | Narrow Underwater Cave Entry.mp3 | 5.0 s | A descending watery whoosh narrows inward into an enclosed reverberant stone space |
@@ -126,6 +127,7 @@
 | Chrome Faucet Turn Water.mp3 | 3.0 s | Chrome faucet handle squeaks as a clean water burst hits the sink |
 | Continuous Liquid Stream Glass.mp3 | 2.0 s | A steady liquid stream hits a glass bottom with resonant body and airy top |
 | Descaling Steam Water Jets.mp3 | 3.5 s | Steam and water jets rushing from nozzles with a dense forceful hiss |
+| Descending Water Basin Whoosh.mp3 | 5.0 s | Still water drawn down through a porcelain basin, softening toward the end |
 | Faucet Water Into Hands.mp3 | 5.0 s | Bright steady water flows from a metal tap into cupped hands with light splashing |
 | Fine Sand Funnel Pour.mp3 | 3.0 s | Fine sand pours steadily through a metal funnel with light metallic clinks |
 | Fine Water Mist Spray.mp3 | 3.0 s | Fine water mist spraying with light fizz and a soft diffuse decay |
@@ -189,9 +191,11 @@
 | Light Jar Water Lift.mp3 | 3.0 s | Water splashes as a light plastic jar is lifted from shallow water, droplets falling back |
 | Liquid Splash Bubbly Wet.mp3 | 2.5 s | A liquid splash with bright attack, bubbly body and a wet short tail |
 | Liquid Splash Droplets.mp3 | 3.0 s | Liquid splashes onto fabric and plastic, with sticky droplets and a dull knock |
+| Murky Water Tray Splash.mp3 | 2.0 s | Murky water stirred in a shallow plastic tray with gentle splashing and a slight gurgle |
 | Paper Cup Liquid Slosh.mp3 | 1.2 s | Faint liquid sloshes inside a paper cup while held still |
 | Plastic Jar Splash Crown.mp3 | 3.0 s | A plastic jar drops into shallow water, producing a bright liquid crown and droplets outdoors |
 | Pressurized Water Gushing Concrete.mp3 | 5.0 s | Pressurized water rushing out of a hose, splashing against stone into a drain |
+| Puddle Water Splash Burst.mp3 | 3.0 s | Shallow water bursts from a wide puddle in a sharp splash that spreads outward |
 | Rain On Plastic Sheet.mp3 | 4.0 s | Light rain falling on a thin plastic sheet with soft splashy water texture |
 | Rhythmic Water Splashing Loop.mp3 | 4.0 s | Repeated wet water splashes on a surface with a steady seamless rhythm |
 | Rippling Pool Water Splashes.mp3 | 4.0 s | Gentle water ripples with small splashes and soft bubbling across an open pool |
@@ -208,6 +212,7 @@
 | Street Flood Water Splash.mp3 | 2.5 s | Heavy water splashes and sloshes under a rubber boot step on a flooded street |
 | Submersible Pump Tank Splash.mp3 | 4.0 s | A submersible pump drops into deep water, splashing, bubbling, then clunking |
 | Surfboard Fin Slice.mp3 | 3.0 s | Surfboard fin slices through seawater, wet swish with bright splash crest |
+| Swirling Water Rush Whoosh.mp3 | 5.0 s | Water swirls rushing through a porcelain basin, rising then splashing at the end |
 | Trough Drinking Animals.mp3 | 4.0 s | Water lapping from a long concrete trough as several animals drink with wet slurps |
 | Underwater Surface Emergence Whoosh.mp3 | 4.0 s | Dense water rushes upward past the listener and releases into a soft airy wash |
 | Upward Water Flick Splash.mp3 | 3.0 s | A refreshing water flick rises upward and lands in a light splash |

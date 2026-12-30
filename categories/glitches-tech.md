@@ -1,6 +1,6 @@
 # Glitches & Tech
 
-126 sounds.
+129 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -10,6 +10,7 @@
 |---|---|---|
 | Electric Arc Taser Crackle.mp3 | 2.5 s | Crackling electric arc with dry buzzing sparks and brittle high snaps |
 | Electrical Buzz Constant Hum.mp3 | 2.0 s | A constant low electrical buzz hums with slight modulation and dry texture |
+| Electrical Transformer Crackle Burst.mp3 | 3.0 s | A sharp electrical discharge bursts as a heavy transformer switches on, crackling briefly |
 | Energy Rifle Charging.mp3 | 4.5 s | A sci-fi energy rifle charging with a rising electric hum and crackle |
 | Ethereal Energy Hum Shimmer.mp3 | 6.0 s | A sustained sci-fi energy hum with bright shimmer and warm mid-range core |
 | Faulty Lamp Switch Pop.mp3 | 3.0 s | A sharp crackling electrical pop comes from a faulty desk lamp switch |
@@ -26,6 +27,7 @@
 | Sci Fi Laser Charge Build.mp3 | 3.5 s | Humming energy buildup with oscillating electronic tone growing in intensity |
 | Screen Electrical Buzz Hum.mp3 | 5.0 s | Faint low electrical buzz humming from large display panels, barely perceptible |
 | Smooth Power Up Hum.mp3 | 4.5 s | Smooth rising electronic hum with warm midrange and steady sustain |
+| Tiny Digital Sparks Crackle.mp3 | 4.0 s | Fine granular electronic sizzle of tiny sparks with a bright sharp tail |
 
 ## Glitches & Bits
 
@@ -129,6 +131,7 @@
 
 | File | Duration | Description |
 |---|---|---|
+| Digital Glitch Ratchet Sweep.mp3 | 3.5 s | Stiff plastic ratchet and crackling dry paper sweep upward quickly |
 | Holographic Glassy UI Shimmer.mp3 | 1.0 s | Delicate glassy digital activation shimmers with a short luminous decay |
 | Rotor Sweep Digital Chirp.mp3 | 4.5 s | Small rotor spun in a circular sweep, layered with a glassy digital chirp |
 | Satellite Zoom Servo Click.mp3 | 2.5 s | Subtle mechanical servo zoom click followed by a short digital beep |

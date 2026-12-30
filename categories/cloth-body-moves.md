@@ -1,6 +1,6 @@
 # Cloth & Body Moves
 
-646 sounds.
+658 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -62,6 +62,7 @@
 | Cloth Rustle With Petals.mp3 | 3.0 s | Soft fabric rustling with a small flower petal settling in a quiet room |
 | Cloth Sack Whoosh.mp3 | 1.5 s | A light cloth sack swung through fast air and ending in a fabric pat |
 | Cloth Shift And Creaking Floor.mp3 | 2.5 s | Coarse cotton cloth shifts while a wooden floorboard creaks under weight |
+| Cloth Shift On Stone.mp3 | 2.0 s | A seated person shifts clothing against a cold limestone step with a brief scrape |
 | Cloth Shift Turning Breath.mp3 | 2.5 s | Soft garment friction and gentle breathy air as someone turns close by |
 | Cloth Slide Paper Rustle.mp3 | 2.5 s | Soft cloth slides across a wooden counter with a gentle paper rustle |
 | Cloth Slide Tap.mp3 | 2.0 s | A soft cloth slides slowly across worn leather, ending in a quiet tap |
@@ -213,6 +214,7 @@
 | Loose Linen Air Swish.mp3 | 3.0 s | Loose linen cloth sweeping quickly through still air, sharp arrival |
 | Loose Shirt Fabric Rub.mp3 | 2.0 s | Loose shirt fabric rubs softly as a person shifts weight, with light gravel crunching underneath |
 | Metal Pin Through Cloth.mp3 | 2.0 s | A straight metal pin pushed slowly through tight woven cloth with a tiny tick |
+| Metal Ring Satin Tap.mp3 | 3.0 s | A small metal ring tapping satin fabric with a crisp sharp attack |
 | Microfiber Wipe Stainless Steel.mp3 | 3.0 s | A cloth squeaks in repeated friction strokes across brushed metal with a ring |
 | Muffled Canvas Wall Slap.mp3 | 2.5 s | A thick canvas jacket slaps against a padded wall with a soft muffled thud |
 | Neoprene Sleeve Smoothing Squeak.mp3 | 2.0 s | A neoprene wetsuit sleeve is smoothed and tugged over a forearm with rubbery squeaks |
@@ -270,6 +272,7 @@
 | Silk Scarf Table Drag.mp3 | 3.5 s | A thin silk scarf is drawn slowly across a wooden tabletop with a soft rustle |
 | Silk Tie Sliding Knot.mp3 | 2.0 s | Silk fabric slides through a knot with soft woven friction and gentle shuffling |
 | Silk Veil Airy Whoosh.mp3 | 3.0 s | Sheer silk veil lifted slowly and drawn across brocade with soft airy whoosh |
+| Silky Cloth Drape Settle.mp3 | 2.0 s | Fabric cloth gently laid over a ceramic plate with a soft settling rustle |
 | Silky Cloth Gesture Swishes.mp3 | 2.0 s | Light silky fabric swishes from hand movements, short and dry |
 | Silver Flute Lift.mp3 | 2.5 s | A silver flute lifted from velvet, soft fabric friction and a light metallic touch |
 | Single Cloth Swish Rise.mp3 | 2.0 s | Soft cloth swish with fabric tension, light airy edge and clean tail |
@@ -278,6 +281,7 @@
 | Slow Canvas Sheet Swish.mp3 | 4.5 s | A heavy canvas sheet is dragged slowly through open air with a soft airy swish |
 | Slow Canvas Stage Drop.mp3 | 5.0 s | A taut canvas sheet slowly lowers and settles across a wooden stage floor |
 | Slow Heavy Curtain Swish.mp3 | 3.5 s | A heavy fabric curtain slides along a wooden rail, accelerating then settling softly |
+| Smooth Wool Fabric Whoosh.mp3 | 4.0 s | Heavy wool fabric slides across a dark wooden surface, accelerating to a warm finish |
 | Soft Cloth Chest Press.mp3 | 2.0 s | Gentle fabric press against chest with muted low-mid warmth and dry tail |
 | Soft Cloth Hand Rustle.mp3 | 2.0 s | Quick cloth rustle and hand movement with soft fabric friction and short tail |
 | Soft Cloth Low Rumble.mp3 | 1.0 s | Cloth brushing a dark surface with a short low rumble |
@@ -286,14 +290,21 @@
 | Soft Cloth Whoosh Transition.mp3 | 4.0 s | Muted wool fabric pushed forward with a gentle low-mid swell |
 | Soft Clothing Embrace Rustle.mp3 | 2.2 s | Gentle clothing rustle and fabric friction as two bodies embrace briefly |
 | Soft Cotton Curtain Swish.mp3 | 4.0 s | Cotton curtain drawn slowly along a wooden rail with a soft airy swish |
+| Soft Curtain Slide Downer.mp3 | 5.0 s | Fine cotton curtain slides slowly down a wooden rail with a falling pitch |
 | Soft Exhale With Fabric.mp3 | 2.5 s | A soft exhale of air mixed with a tiny fabric shift and gentle fade |
 | Soft Fabric Bag Rustle.mp3 | 2.0 s | A small cloth shopping bag shifts and rustles softly against fabric |
 | Soft Fabric Lap Settle.mp3 | 1.4 s | Hands settle into lap with soft fabric compression and a quick, rounded low thud |
 | Soft Fabric Movement Rustle.mp3 | 1.2 s | Fabric moves with a soft rustle and gentle natural decay |
+| Soft Fabric Rustle Wood 02.mp3 | 2.0 s | Soft cotton fabric shifts and settles briefly against a painted wooden seat outdoors |
+| Soft Fabric Rustle Wood 03.mp3 | 2.0 s | Soft cotton fabric shifts and settles briefly against a painted wooden seat outdoors |
+| Soft Fabric Rustle Wood 04.mp3 | 2.5 s | Soft cotton fabric shifts and settles briefly against a painted wooden seat outdoors |
+| Soft Fabric Rustle Wood 05.mp3 | 2.0 s | Soft cotton fabric shifts and settles briefly against a painted wooden seat outdoors |
+| Soft Fabric Rustle Wood.mp3 | 2.0 s | Soft cotton fabric shifts and settles briefly against a painted wooden seat outdoors |
 | Soft Fabric Shift Swish.mp3 | 1.2 s | A muted textile swish as someone shifts, with a natural room echo |
 | Soft Fabric Swish Motion.mp3 | 2.0 s | A gentle fabric swish of a hand moving through the air |
 | Soft Fabric Swish Pass.mp3 | 4.0 s | A single smooth fabric swish with soft rustling texture and presence |
 | Soft Fabric Weight Shift.mp3 | 3.0 s | Fabric shifts as weight settles, with a gentle rustle and warm body |
+| Soft Felt Glove Rub.mp3 | 1.5 s | A black cotton glove rubs lightly across a dark felt surface with a soft friction texture |
 | Soft Hand Cushion Brush.mp3 | 2.0 s | A hand brushes slowly across a padded fabric cushion with muffled friction |
 | Soft Satin Cloth Rustle.mp3 | 1.5 s | A satin sleeve brushes once against a wooden chair back with a soft, dry rustle |
 | Spandex Snap Back.mp3 | 1.5 s | Stretchy spandex snaps back with a rubbery latex twang |
@@ -610,6 +621,7 @@
 | Soft Leather Bellows Press.mp3 | 2.5 s | A soft cloth gets pressed while a dull leather bellows compresses slowly |
 | Soft Leather Desk Brush.mp3 | 2.0 s | A soft leather glove slowly brushes across a smooth wooden desk surface |
 | Soft Leather Jacket Shift.mp3 | 2.0 s | A soft leather jacket shifts against a wooden chair back with quiet cloth rustle |
+| Soft Leather Strap Slide.mp3 | 2.0 s | A soft leather strap is slowly dragged across a smooth wooden tabletop |
 | Suede Jacket Reverse Whoosh.mp3 | 3.0 s | Suede jacket is lifted through air in a reverse whoosh that slows to rest |
 | Thick Leather Glove Squeeze.mp3 | 2.0 s | Two thick leather gloves are pressed together in a firm, muffled squeeze |
 | Wet Hide Tearing.mp3 | 3.0 s | Heavy wet animal pelt is pulled taut and torn once, dense fibrous body with a short dry tail |

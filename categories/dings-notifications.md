@@ -1,6 +1,6 @@
 # Dings & Notifications
 
-239 sounds.
+240 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -144,6 +144,7 @@
 | Plate Tap Synthetic Ting.mp3 | 2.0 s | Metal plate tap with a glossy synthetic ting and short bell-like ring |
 | Playful Electric Doorbell Buzz.mp3 | 2.0 s | Two short electric buzzes from a metal reed, sharp and quick to fade |
 | Playful Pixel Chime Orb.mp3 | 3.0 s | A bright playful chime with a soft rounded pixel tone and shimmer |
+| Railing Steel Ring.mp3 | 4.0 s | A metal railing is lightly tapped, ringing steel with a dull wooden thunk beneath |
 | Reception Desk Bell Tap.mp3 | 3.0 s | Light paper shuffling on a reception desk, then a small brass bell tap |
 | Referee Whistle Blast.mp3 | 3.0 s | Single sharp pea-whistle blast with breathy attack and a short outdoor tail |
 | Retro Power Up Chime.mp3 | 3.0 s | Crisp digital chime gliding upward in pitch with a short warm tail |

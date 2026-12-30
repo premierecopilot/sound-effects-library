@@ -1,6 +1,6 @@
 # Magic & Sparkles
 
-63 sounds.
+65 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -12,6 +12,7 @@
 | Electronic Hum Illumination Burst.mp3 | 3.5 s | Layered electronic hum swelling into a bright expanding burst of sound |
 | Glassy Energy Shield Burst.mp3 | 3.0 s | Humming energy bubble bursting with a glassy attack and smooth long tail |
 | Lightbulb Idea Pop.mp3 | 3.0 s | Sudden bright pop with a faint electric filament hum and quick fade |
+| Pink Energy Crackle Swell.mp3 | 3.5 s | A brief electric crackle rising and peaking sharply, with an airy fading tail |
 | Protective Metallic Shield Shimmer.mp3 | 5.0 s | Warm metallic hum with rounded attack and slow fading resonant tail |
 | Rising Sine Power Up.mp3 | 3.5 s | Rising sine wave tone with subtle electrical hum and warm low-mid body |
 | Warm Electric Light Hit.mp3 | 2.5 s | A soft electric hum hit with gentle low weight and quiet shimmering tail |
@@ -77,6 +78,7 @@
 | Soft Bell Downer Transition.mp3 | 4.0 s | Soft bell shimmer descends smoothly into a warm airy sparkle tail |
 | Soft Bell Shimmer Downer.mp3 | 4.0 s | Soft bell shimmer descends smoothly into a warm airy sparkle tail |
 | Soft Marimba Twinkle Chime.mp3 | 2.0 s | A soft twinkling chime with a warm single marimba-like note and short shimmer |
+| Sparkler Fountain Whoosh.mp3 | 4.0 s | A pyrotechnic fountain whooshes as a sparkler hisses and crackles into a metallic peak |
 | Sparkly Disco Ball Shimmer.mp3 | 2.0 s | Bright glass-like tinkles of a spinning disco ball sparkling rhythmically |
 | Warm Bell Shimmer Downer.mp3 | 4.0 s | Descending bell shimmer with warm airy glow settles into a smooth sparkle |
 

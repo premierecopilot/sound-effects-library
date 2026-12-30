@@ -1,6 +1,6 @@
 # Sports & Games
 
-133 sounds.
+134 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -130,6 +130,7 @@
 | Quick Wooden Token Dart.mp3 | 1.4 s | A small wooden game token darting across a smooth tabletop and stopping abruptly |
 | Single Wooden Token Tap.mp3 | 2.5 s | Hollow wooden game token gives one neat tap on a tabletop |
 | Soft Coin Pocket Thunk.mp3 | 2.5 s | A carrom coin falls into a wooden pocket bed with a soft thunk and sharp wood edge |
+| Soft Plastic Balls Rustle.mp3 | 3.0 s | A handful of soft plastic balls shifts and rustles inside a shallow container with layered texture |
 | Striker Glide Sharp Stop.mp3 | 1.5 s | A wooden carrom striker glides along a polished board and ends in a sharp stop |
 | Striker Hits Coin Row.mp3 | 1.5 s | A wooden carrom striker strikes a row of coins, producing rapid sharp clicks |
 | Striker Slide Coin Tick.mp3 | 2.0 s | A wooden striker slides quickly across a carrom board, then taps a coin with a clean tick |

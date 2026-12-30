@@ -1,6 +1,6 @@
 # Impacts & Booms
 
-522 sounds.
+535 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -69,6 +69,7 @@
 | Soft Padded Low Boom.mp3 | 3.0 s | Soft padded low boom with gentle attack and quick controlled tail |
 | Soft Sub Bass Thump.mp3 | 2.5 s | Tight soft low-frequency thump with a clean body and minimal tail |
 | Spark Burst Sub Boom.mp3 | 4.0 s | Bright spark crackle hits over a deep sub boom with a dark hall tail |
+| Studio Sub Drop Impact.mp3 | 3.0 s | A synthetic heavy box landing with a tight transient and metallic tail |
 | Sub Boom Cash Drain Whoosh.mp3 | 4.0 s | A heavy low boom leads into a rapid descending cash drain whoosh |
 | Sub Boom Metallic Sweep.mp3 | 4.0 s | A deep sub boom leading into a quick metallic sweep with shimmer |
 | Sunken Hull Groan Impact.mp3 | 6.0 s | A deep wooden hull groans and booms, followed by a long echoing underwater decay |
@@ -99,6 +100,7 @@
 | Deep Leather Drum Boom 02.mp3 | 4.0 s | A deep low boom with a leather drum attack blends with a distant rumbling metal sheet |
 | Deep Leather Drum Boom.mp3 | 4.0 s | A struck taut leather drum booms with a short metal edge and warehouse tail |
 | Deep Leather Temple Drum.mp3 | 4.0 s | A muted leather drum strikes with warm low body and a reverberant stone tail |
+| Deep Stone Drum Hit.mp3 | 3.5 s | A taut stone drum is struck hard with a padded mallet, ringing into a brief hall |
 | Deep Taiko Drum Boom.mp3 | 4.0 s | Large taiko drum struck once, with a sharp attack and a long hall echo |
 | Deep Temple Drum Thump.mp3 | 3.0 s | Single deep skin and wood drum thump with warm body and short felt tail |
 | Distant Timpani Vaulted Hall.mp3 | 4.5 s | A deep timpani hit rings with a soft felt attack and long stone tail |
@@ -179,6 +181,7 @@
 | Deep Soft Metal Impact.mp3 | 3.5 s | Heavy soft-metal strike with deep sub weight and a long open tail |
 | Deep Vehicle Door Impact.mp3 | 4.0 s | A deep impact with a tight vehicle door thump in a concrete garage |
 | Dense Metal Hit.mp3 | 2.5 s | A decisive metal hit with dense body and a polished short tail |
+| Digital Firework Pop Thump.mp3 | 3.0 s | A sharp electrical crackle followed by a tight low thump and metallic tail |
 | Dissonant Low Metal Thud.mp3 | 3.0 s | Short dull metal thud with focused low weight and a tight tail |
 | Eerie Metal Bowl Stinger.mp3 | 4.0 s | A detuned metal bowl struck once, leaving a cold fading ring in a hollow space |
 | Firewood Steel Crack.mp3 | 3.0 s | Heavy firewood log striking a steel machine plate with a sharp wood-on-metal crack |
@@ -198,6 +201,7 @@
 | Glassy Light Burst Impact.mp3 | 3.5 s | Sharp bright glassy metallic burst with a dense body and short shimmering tail |
 | Hammered Bronze Impact.mp3 | 3.5 s | Warm hammered bronze strikes with a forged metal attack and long cathedral tail |
 | Hard Case Railing Hit.mp3 | 3.0 s | Plastic case lands on a metal railing with a short metallic ring |
+| Hardwood Steel Tray Knock.mp3 | 3.0 s | A dense hardwood block struck on a steel tray, sharp wooden attack |
 | Heavy Forged Steel Slam.mp3 | 4.5 s | A decisive forged steel slam with thick low-mid punch and tight tail |
 | Heavy Steel Beam Drop.mp3 | 4.0 s | Heavy steel beam dropped onto concrete, a sharp metallic impact and hollow tail |
 | Heavy Steel Concrete Impact.mp3 | 3.5 s | A heavy steel bumper slams hard against a concrete garage wall |
@@ -230,6 +234,7 @@
 | Muted Glassy Metal Impact.mp3 | 3.5 s | A soft uncanny impact with a muted glassy metal attack over a warm rounded body |
 | Oak Plank Steel Impact.mp3 | 3.0 s | A dense oak plank strikes a thick steel plate with a sharp forged impact |
 | Padded Steel Gong Hit.mp3 | 4.0 s | A heavy steel gong struck once with a padded mallet in a wooden hall |
+| Plastic Disc Metal Strike.mp3 | 4.0 s | A large rigid plastic disc is struck once against a hollow metal frame, resonating |
 | Plastic Part Steel Clack.mp3 | 3.0 s | A heavy plastic part dropped onto steel with a decisive clack and metallic ring |
 | Plucked Galvanized Fence Twang.mp3 | 3.0 s | A taut galvanized wire fence is twanged by a gloved hand, humming and decaying in an open field |
 | Polished Metal Bar Strike.mp3 | 3.0 s | Polished metal bar struck with a felt mallet, giving a clean metallic ring |
@@ -295,6 +300,7 @@
 | Digital Metallic Tick Stinger.mp3 | 3.0 s | Solid digital stinger with metallic tick attack and wide warehouse-style tail |
 | Distant Foghorn Low Drone.mp3 | 5.0 s | A muted brass-air note drones softly and fades across an open street |
 | Distorted Electric Guitar Strum.mp3 | 3.0 s | Punchy distorted electric guitar strum with sharp pick attack and amp tail |
+| Heavy Brass Gong Stinger.mp3 | 3.5 s | A struck brass gong with a dropped steel tray and a warm short tail |
 | Muffled Thump Dissonant Shimmer.mp3 | 2.5 s | A muffled low thump is followed by a brief dissonant string-like shimmer |
 | Orchestral Stinger Hit Boom.mp3 | 6.0 s | Epic brass swell, timpani boom and sustained string chord with long reverb |
 | Panicked Heartbeat Sting Impact.mp3 | 3.0 s | Single tight metallic thump with a ticking heartbeat pulse in a dry small room |
@@ -338,6 +344,7 @@
 | Brittle Stone Crack Burst.mp3 | 4.0 s | Brittle stone cracking with a sudden energetic burst and cavernous echo |
 | Bronze Timber Cinematic Impact.mp3 | 4.2 s | A rounded cinematic strike of muted bronze and solid wood with a polished tail |
 | Cabbage Crate Thump.mp3 | 3.0 s | Dense wet cabbage dropped onto a padded wooden crate with a muffled thump |
+| Canvas Sheet Stone Boom.mp3 | 3.0 s | A heavy canvas sheet drops onto a stone rooftop with a deep soft boom |
 | Cardboard Thump Impact.mp3 | 2.5 s | A tight cardboard thump with a bright snap and quick lively tail |
 | Case Drop Truck Bed.mp3 | 3.0 s | Hard plastic case drops onto a ribbed metal truck bed with open air ring |
 | Cello Swell Wood Thud.mp3 | 3.5 s | A soft cello string swell blends under a single heavy wooden drum thud in a small room |
@@ -369,6 +376,7 @@
 | Deep Wood Hammer Impact.mp3 | 6.0 s | Felt hammer striking massive wood with deep sub weight and long hall tail |
 | Deep Wooden Stage Thud.mp3 | 3.0 s | Heavy wooden floor struck with a dense cinematic thud resonating in a modest hall |
 | Dense Bronze Wood Thump.mp3 | 3.0 s | A dense muted bronze and wooden thump lands with a decisive attack and short dark tail |
+| Dense Hardwood Block Strike.mp3 | 3.0 s | A dense hardwood block struck sharply on a steel tray, short dry ring |
 | Dense Oak Block Hit.mp3 | 3.0 s | Padded mallet strikes a dense oak block with a sharp wooden attack |
 | Dense Oak Mallet Thump.mp3 | 3.0 s | Padded mallet strikes dense oak block with sharp wooden attack and short dry tail |
 | Dense Timber Impact Boom.mp3 | 3.5 s | Dense oak beam struck once with a sharp, heavy, echoing impact |
@@ -420,10 +428,12 @@
 | Heavy Palm Desk Thud.mp3 | 3.0 s | Palm slapping a heavy wooden desk, a dampened single muffled thud |
 | Heavy Palm Press Globe.mp3 | 2.5 s | A heavy palm presses onto a globe, creating a deep thump with short decay |
 | Heavy Platform Wood Drop.mp3 | 2.5 s | A heavy metal platform dropped onto a wooden floor with a dense thud and spring rattle |
+| Heavy Sandbag Soft Thud.mp3 | 3.0 s | A heavy padded sandbag set down on packed earth with a muffled thud |
 | Heavy Steel Block Drop.mp3 | 3.0 s | A heavy steel block drops onto gravel, producing a short gritty thud |
 | Heavy Stone Coaster Knock.mp3 | 2.5 s | A heavy stone coaster is set down firmly onto a marble counter |
 | Heavy Stone Door Boom.mp3 | 5.0 s | Deep low boom of a heavy stone door sealed shut with long concrete echo |
 | Heavy Stone Slab Drop.mp3 | 4.0 s | A large stone slab falls and strikes a wooden stage floor with a deep thud |
+| Heavy Wood Slate Hit.mp3 | 3.0 s | A heavy wooden block struck on a dense slate slab, short stone echo |
 | Heavy Wooden Block Thud.mp3 | 4.0 s | A padded wooden block strikes a thick oak floor with a dense, weighty tail |
 | Hollow Cardboard Tube Stinger.mp3 | 2.5 s | A cardboard tube strikes a padded wooden box with a hollow low thud |
 | Horror Drone Metal Thud.mp3 | 4.0 s | A detuned metal thud with an unsettling airy tail in a vast space |
@@ -441,6 +451,7 @@
 | Muscle Flex Thud.mp3 | 2.5 s | Muted deep body thud, a single soft impact with a fast tight decay |
 | Muted Brass Wood Strike.mp3 | 3.0 s | Muted brass-and-wood strike with a clear soft attack and rounded low-mid body |
 | Muted Brass Wood Thump.mp3 | 3.0 s | A neat muted brass and wooden thump lands with a crisp attack and short tidy tail |
+| Muted Chain Drop Thud.mp3 | 3.0 s | A small metal chain lands softly on velvet cushion over a wooden surface |
 | Muted Felt Cinematic Impact.mp3 | 3.5 s | Dense muffled impact with rich low-mid body and a short hall tail |
 | Muted Felt Mallet Thud.mp3 | 2.5 s | Soft muted felt mallet lands on a small damp wooden body |
 | Muted Foam Block Thud.mp3 | 2.5 s | A padded foam block drops onto thick carpet with a soft, dampened thud |
@@ -501,8 +512,10 @@
 | Soft Mattress Heavy Landing.mp3 | 4.0 s | Heavy soft landing sinks into a mattress with compressing springs and fabric thump |
 | Soft Muted Damage Tick.mp3 | 2.5 s | A subtle muted thud with a rounded attack and instant clean cutoff |
 | Soft Muted Thud.mp3 | 2.8 s | A muted rounded thud with a gentle body and no sharp initial hit |
+| Soft Plywood Panel Knock.mp3 | 3.0 s | A soft knuckle-like knock hits a thick plywood panel with a resonant wooden body |
 | Soft Rounded Low Thump.mp3 | 2.5 s | A soft rounded low-mid thump with a delicate airy edge and a controlled short tail |
 | Soft Stems Table Thud.mp3 | 3.0 s | A cushioned bundle of flower stems set down onto a padded wooden table |
+| Soft Wood Felt Tap.mp3 | 2.5 s | A cloth-wrapped wooden block tapped once onto a thick felt pad |
 | Soft Wooden Knock.mp3 | 2.5 s | A soft dense wooden knock with a warm, compact body |
 | Soft Wooden Metallic Thump.mp3 | 2.5 s | Soft rounded wooden thump with a delicate metallic overtone and short tail |
 | Solid Mid Thump Impact.mp3 | 2.5 s | A solid mid-range thump with a short sustain and confident tone |

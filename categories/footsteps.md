@@ -1,6 +1,6 @@
 # Footsteps
 
-347 sounds.
+352 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -44,8 +44,10 @@
 | Bare Feet Coarse Sand.mp3 | 3.0 s | Bare feet pivot and slide across coarse dry sand with a grainy shuffle |
 | Bare Feet Dusty Road.mp3 | 6.0 s | Many bare feet and sandals walking on dusty packed earth in an open canyon |
 | Bare Feet Gravel Steps.mp3 | 4.0 s | Bare footsteps crunching slowly across loose gravel in an open yard |
+| Bare Feet Sand Scuff.mp3 | 2.6 s | Bare feet slide and shuffle across fine dry sand with a gritty scuffing texture |
 | Barefoot Gravel Footsteps.mp3 | 3.0 s | Bare feet crunch across dry gravel, growing closer then settling onto smoother ground |
 | Bird Footsteps Dirt.mp3 | 3.0 s | Two light bird footsteps on dry packed dirt with tiny claw scratches on grit |
+| Boot Heel Dry Sand Step.mp3 | 3.5 s | A single boot heel striking dry packed sand with a gritty scuff |
 | Boots Approaching Dirt Stop.mp3 | 4.0 s | Work boots approaching across dirt and stopping, with distant worker voices in the air |
 | Boots on Packed Dirt.mp3 | 1.5 s | Boots crunch steadily on packed dirt with light mid-range texture |
 | Boots Step Gravel Asphalt.mp3 | 2.5 s | Two heavy boot footfalls crunch over gravel on an outdoor asphalt road |
@@ -223,6 +225,7 @@
 | Leather Shoe Footsteps.mp3 | 3.0 s | Leather dress shoes walking measured steps on concrete, then through a glass door |
 | Leather Shoe Heel Concrete.mp3 | 1.0 s | Soft leather shoe heel striking concrete with dry focused mid-range thud |
 | Leather Shoes Marble.mp3 | 4.0 s | Measured leather-soled footsteps tapping on a polished marble corridor floor |
+| Leather Shoes Metal Walkway.mp3 | 2.5 s | Leather-soled shoes take two measured footsteps on a bare metal walkway high above |
 | Leather Sole Asphalt Steps.mp3 | 3.0 s | Two or three even leather sole clicks walking across an outdoor asphalt lot |
 | Leather Soles Dusty Footsteps.mp3 | 3.0 s | Soft leather-soled footsteps cross dusty concrete, then cloth rustles during a slow crouch |
 | Light Boot Taps Shuffle.mp3 | 2.5 s | Light boot taps and cloth movement on stone with soft lively attacks |
@@ -247,6 +250,7 @@
 | Rock Shifting Sandal Scuff.mp3 | 3.0 s | Sandals scuff across rocks as a body shifts weight before a dive |
 | Rubber Sandals Tile Slaps.mp3 | 2.5 s | Two quick rubber sandal slaps strike a hard tiled hallway floor with a dry tail |
 | Rubber Shoes Terrace Pass.mp3 | 4.0 s | Soft rubber-soled shoes cross a stone terrace as cloth swishes past |
+| Rubber Sneaker Tile Drop.mp3 | 2.5 s | A small rubber sneaker drops onto a hard tile floor with a single sharp tick |
 | Rubber Sole Concrete Footsteps.mp3 | 4.0 s | Group of rubber-soled footsteps on smooth concrete at a natural pace |
 | Rubber Sole Concrete Steps.mp3 | 3.0 s | Three deliberate footsteps on worn concrete with a rubber sole scuffing |
 | Rubber Soled Footsteps.mp3 | 3.0 s | Measured muted rubber-soled footsteps on a hard floor with light heel-and-toe texture |
@@ -305,6 +309,7 @@
 | Sliding Footsteps Wet Tile.mp3 | 3.0 s | Rubber soles squeaking and slipping across wet tile with quick steps |
 | Sticky Footstep Pull.mp3 | 3.0 s | Shoe slowly pulling free from sticky surface with squelching suction on pavement |
 | Wet Cave Stone Footsteps.mp3 | 5.0 s | Slow squelching taps on wet stone with faint dripping echoes nearby |
+| Wet Foot Rock Scrape.mp3 | 2.0 s | A wet foot presses onto a damp mossy rock with a gritty scrape and suction release |
 | Wet Sandals Boardwalk Water.mp3 | 4.0 s | Wet rubber sandals slap down onto a wooden boardwalk beside gently trickling river water |
 | Wet Tile Footsteps.mp3 | 5.0 s | Slow heavy steps on cracked wet tile, hollow muffled reverberant thuds in a corridor |
 | Woman Walking Wet Stone.mp3 | 4.0 s | Light sandal steps on wet stone with a small water sheen underfoot |

@@ -1,6 +1,6 @@
 # Paper & Writing
 
-514 sounds.
+522 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -179,6 +179,7 @@
 | Dental Tray Click.mp3 | 3.0 s | A metallic instrument tray clicks beside a quiet paper rustle |
 | Fabric Rustle Buckle Snap.mp3 | 2.5 s | Soft fabric brushes against a small plastic clasp that ticks shut up close |
 | Felt Pad Stone Lift.mp3 | 2.0 s | A soft felt pad lifts from a stone table with a faint rustle |
+| Hollow Stage Board Tap.mp3 | 2.0 s | A light wooden stage board is tapped once with a hard plastic object, leaving a hollow tail |
 | Metal Clip Leather Snap.mp3 | 1.2 s | A small metal clip snaps shut on a leather folder with a bright tight attack |
 | Oak Sign Knock Paper.mp3 | 2.0 s | A dry knock on aged oak planks followed by a soft paper rustle |
 | Plastic Strip Friction Scrape.mp3 | 2.5 s | A flexible plastic strip is dragged slowly across a textured black plate |
@@ -232,6 +233,7 @@
 | Heavy Book Marble Set Down.mp3 | 4.0 s | A heavy leather-bound book is set down onto a polished marble surface with a soft thud |
 | Heavy Book Page Turn.mp3 | 2.0 s | Soft double page turn of a heavy book with papery texture and crisp attack |
 | Heavy Leather Book Close.mp3 | 1.5 s | Thick leather book cover slamming shut with compressed pages and short tail |
+| Heavy Leather Ledger Drop.mp3 | 4.0 s | A leather-bound book hits a stone floor, echoing softly through a large empty warehouse |
 | Heavy Ledger Book Drop.mp3 | 3.0 s | Heavy ledger book dropped flat onto thick carpet with a muted dull thud |
 | Heavy Ledger Table Slam.mp3 | 3.0 s | A heavy steel ledger closes firmly onto a wooden table |
 | Heavy Money Stack Slap.mp3 | 2.0 s | A thick banknote pack slaps against wood with a papery crack and dense thump |
@@ -295,6 +297,7 @@
 | Sharp Paper Page Turn.mp3 | 2.5 s | A paper page turns with a crisp snap and quick decay from a book spine |
 | Soft Book Closing.mp3 | 1.5 s | A hardcover book closing softly with a muffled thud and slight page compression |
 | Soft Paper File Folder Shuffle.mp3 | 3.0 s | Case folder pages shuffle and settle on a desk in a close dry room |
+| Soft Paper Page Smoothing.mp3 | 2.0 s | Two thick paper pages gently smoothed flat, with a soft papery brushing close by |
 | Thick Book Floor Drop.mp3 | 3.5 s | A thick leather-bound book drops flat onto a wooden floor |
 | Thick Page Turn Rustle.mp3 | 2.5 s | Single thick paper page turned slowly over a wooden desk, crisp fibrous rustle |
 | Thick Paper Pages Flip.mp3 | 2.0 s | Stack of thick paper pages flipped sharply over on a wooden desk |
@@ -309,6 +312,7 @@
 | Ballpoint Pen Clicks.mp3 | 1.5 s | Ballpoint pen clicked twice on smooth hardwood desk with crisp plastic attack |
 | Ballpoint Pen Handwriting Scratch.mp3 | 4.0 s | A ballpoint pen scratching steadily across paper on a wooden desk with light pauses |
 | Ballpoint Pen Looping Line.mp3 | 4.0 s | A black ballpoint pen drawing continuous loops on heavy paper with scratchy friction |
+| Ballpoint Pen Notebook Tap.mp3 | 1.2 s | Ballpoint pen set down on a spiral notebook with paper and plastic contact |
 | Ballpoint Pen Scribble Click.mp3 | 3.0 s | A ballpoint pen clicks open, scribbles on rough paper, then clicks shut |
 | Ballpoint Pen Tapping.mp3 | 2.0 s | A ballpoint pen tapped twice against a thin glass desk surface |
 | Ballpoint Pen Writing Strokes.mp3 | 5.0 s | A ballpoint pen scratching steady strokes on a form with subtle page movement |
@@ -408,6 +412,7 @@
 
 | File | Duration | Description |
 |---|---|---|
+| Airy Gift Paper Whoosh.mp3 | 3.5 s | Soft airy gift paper rustles with air rushing across thick cardboard |
 | Airy Paper Folder Swish.mp3 | 3.0 s | A thick paper folder slides quickly across glass and lands softly flat |
 | Banknote Bundle Shuffle.mp3 | 2.5 s | Thick banded paper currency bundles shuffled and fanned across a rough wooden table |
 | Banknote Envelope Slide.mp3 | 2.5 s | Thick envelope of banknotes pulled from a pocket and slid across a table |
@@ -429,6 +434,7 @@
 | Cloth Laid On Ceramic.mp3 | 2.0 s | Light cloth laid flat on ceramic, soft papery contact with a faint glass tap |
 | Confetti Popper Burst.mp3 | 2.5 s | Sharp paper popper crack with airy expansion and scattered small debris |
 | Contract Paper Slide Friction.mp3 | 2.0 s | A contract sheet slides across a wooden desk with soft paper friction and a dry close sound |
+| Crackling Paper Burst.mp3 | 3.0 s | Crackling dry paper and plastic ticks sweep quickly side to side |
 | Crinkly Plastic Film Rustle.mp3 | 2.5 s | Thin clear plastic film crinkling crisply as a hand grips and shifts it |
 | Crisp Cardstock Paper Fold.mp3 | 2.0 s | One decisive fold of stiff cardstock with a dry papery crackle on a desk |
 | Crisp Paper Air Swipe.mp3 | 3.0 s | Subtle paper swipe with crisp high-frequency texture and light airy body |
@@ -476,6 +482,7 @@
 | Paper Envelope Slide Tap.mp3 | 2.0 s | A thick paper envelope slides across a wooden table and taps down |
 | Paper Envelope Slide.mp3 | 2.0 s | Paper envelope slides across a wooden table with a light cardboard flap lifting |
 | Paper Fan Opening Swish.mp3 | 4.0 s | Folded paper fan opened quickly through air, rising in a soft airy swish |
+| Paper Fan Snap.mp3 | 3.2 s | A soft paper fan snapping open quickly through still air |
 | Paper Film Reel Rustle.mp3 | 2.0 s | Paper film reel rolled between two fingers with a crisp, tactile rustle |
 | Paper Flap Peel.mp3 | 1.5 s | Fingers peel a cardboard flap, with thin paper tearing and tiny foil crinkle |
 | Paper Flex Lift.mp3 | 2.0 s | A sheet of paper flexes and flutters softly in dry desert air |
@@ -543,6 +550,7 @@
 | Tissue Paper Airy Whoosh.mp3 | 3.5 s | Fine tissue paper lifted through still air, gradually accelerating gently |
 | Tissue Pulled From Box.mp3 | 2.0 s | Soft paper tissue slides out of a box with gentle papery friction |
 | Unfolding Stiff Paper Rustle.mp3 | 2.0 s | Thin stiff paper unfolded slowly and smoothed flat on a wooden table |
+| Vinyl Air Sheet Squeak.mp3 | 3.5 s | A thin air-filled vinyl sheet is pressed and released, producing a soft squeak |
 | Warm Vintage Paper Snap.mp3 | 3.0 s | A warm vintage paper pop with a delicate snap and fast tidy decay |
 | Wax Seal Envelope Set.mp3 | 2.0 s | Cardstock envelope set gently on wooden desk, with paper rustle and tiny wax tap |
 | White Paper Bowls Rustle.mp3 | 3.0 s | White paper bowls are lifted and set back on a cloth table with soft rustling and light knocks |
