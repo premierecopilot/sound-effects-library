@@ -1,6 +1,6 @@
 # Cloth & Body Moves
 
-658 sounds.
+659 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -285,6 +285,7 @@
 | Soft Cloth Chest Press.mp3 | 2.0 s | Gentle fabric press against chest with muted low-mid warmth and dry tail |
 | Soft Cloth Hand Rustle.mp3 | 2.0 s | Quick cloth rustle and hand movement with soft fabric friction and short tail |
 | Soft Cloth Low Rumble.mp3 | 1.0 s | Cloth brushing a dark surface with a short low rumble |
+| Soft Cloth Mat Rub.mp3 | 3.0 s | Soft cloth slowly rubbing across a smooth leather mat with gentle fabric rustle |
 | Soft Cloth Rustle Bump.mp3 | 2.0 s | Soft costume fabric rustle with a muted low-mid bump and short decay |
 | Soft Cloth Shift Settle.mp3 | 2.0 s | Soft fabric shifts and a light wooden touch settle in a dry space |
 | Soft Cloth Whoosh Transition.mp3 | 4.0 s | Muted wool fabric pushed forward with a gentle low-mid swell |

@@ -1,6 +1,6 @@
 # Whooshes & Swishes
 
-624 sounds.
+626 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -222,6 +222,7 @@
 | Airy Fast Whoosh.mp3 | 3.5 s | An airy whoosh passes sideways and ends abruptly without residual noise |
 | Airy Gesture Swish Sound.mp3 | 2.5 s | A consistent airy swish of hand movement with natural decay and minimal body |
 | Airy Inward Whoosh Swish.mp3 | 3.0 s | A swift airy swish sweeping inward to a crisp arrival with light shimmer |
+| Airy Plastic Swish Whoosh.mp3 | 4.0 s | A fast airy whoosh passes across a wide space with a rubbery plastic swish |
 | Airy Plastic Tray Swish.mp3 | 4.0 s | Plastic tray swishes steadily through the air, accelerating and sharply stopping near a seat |
 | Airy Swish Stamped Pop.mp3 | 3.0 s | An airy swish arrives into a crisp, stamped pop with a clean envelope |
 | Airy Text Swoosh.mp3 | 3.0 s | Airy swoosh with slight metallic sheen and a short decay |
@@ -377,6 +378,7 @@
 | Dumbbell Metallic Swing Whoosh.mp3 | 3.0 s | Quick metallic whoosh of a heavy dumbbell swinging into place |
 | Falling Metal Sheet Sweep.mp3 | 4.0 s | A heavy metal sheet drags down a steel rail, decelerating into a low fading tail |
 | Fast Digital Glide Sweep.mp3 | 3.0 s | Clean digital sweep gliding quickly with subtle synthetic texture and direction |
+| Fast Robotic Arm Whoosh.mp3 | 4.0 s | A robotic arm swishes past a plastic crate with a quick metallic whine |
 | Footbridge Pass Whoosh.mp3 | 3.5 s | Airy rush passes over a steel footbridge, faint metal vibration rising to arrival |
 | Glass Beads Granular Rush.mp3 | 4.0 s | Tiny glass beads sliding across a metal tray, rushing into a soft whoosh |
 | Glass Metal Digital Swish.mp3 | 3.5 s | A short gentle upward swish with refined glass and metal tonal texture |

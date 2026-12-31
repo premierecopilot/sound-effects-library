@@ -1,6 +1,6 @@
 # Clicks & UI
 
-596 sounds.
+598 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -250,6 +250,7 @@
 | Console Pop Whoosh.mp3 | 3.0 s | Soft muted whoosh followed by a plastic console pop and light switch toggle |
 | Crisp Digital Lock Click.mp3 | 1.2 s | A sharp mechanical snap that ends quickly, like a setting being confirmed |
 | Crisp Metal Click.mp3 | 1.5 s | Crisp bright click on a small metal and glass interface |
+| Crisp Metallic Watch Clasp.mp3 | 2.0 s | A heavy steel wristwatch clasp snaps shut against polished leather with a tight, bright click |
 | Crisp Mouse Double Click.mp3 | 1.4 s | Dry tactile mouse-button double snap with a tiny digital blip body |
 | Crisp Plastic Case Click.mp3 | 1.2 s | A small plastic phone case snaps shut onto a hard glass tabletop |
 | Crisp Switch Snap Click.mp3 | 1.0 s | Crisp mechanical switch snaps on with a short body and clean release |
@@ -565,6 +566,7 @@
 | Short Bubbly Cartoon Pop.mp3 | 1.5 s | Short bubbly cartoon pop with a rubbery cork-like bounce and rounded tail |
 | Silicone Earbud Fingertip Tap.mp3 | 1.5 s | A dry fingertip tap on a soft silicone earbud with tiny hollow click |
 | Silicone Pouch Pops Open.mp3 | 3.0 s | A pressurised air burst pops a sealed silicone pouch open with a crisp attack |
+| Silicone Suction Pop Release.mp3 | 2.5 s | A soft silicone toy is pressed slowly onto a flat plastic token, releasing with a wet pop |
 | Small Capsule Soft Click.mp3 | 1.5 s | Small microphone capsule clicks softly as it passes between gloved fingers |
 | Small Metallic Tick.mp3 | 2.0 s | Small metallic chime-like click with a thin body and crisp dry decay |
 | Small Object Palm Click.mp3 | 1.5 s | A small plastic or metal object taps against a palm, producing a crisp transient and short body |

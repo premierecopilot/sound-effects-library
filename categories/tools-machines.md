@@ -1,6 +1,6 @@
 # Tools & Machines
 
-525 sounds.
+528 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -185,6 +185,7 @@
 | Three Wooden Tick Taps.mp3 | 2.0 s | Three light soft mallet clicks on wood with even spacing and clean decay |
 | Tool Handle Pull Whoosh.mp3 | 3.0 s | Metal and plastic tool handle yanked away with a frictional scrape and soft thump |
 | Trowel Scrape Soil.mp3 | 2.5 s | Metal trowel scraping lightly across packed soil with a gritty scrape |
+| Trowel Scraping Dry Soil.mp3 | 4.0 s | Small trowel scraping through dry packed soil with crumbling dirt and small stones shifting |
 | Trowel Scraping Wet Plaster.mp3 | 3.0 s | Trowel dragged through wet plaster on brick with gritty mineral drag and soft body |
 | Trowel Tap Dry Soil.mp3 | 1.5 s | A metal trowel taps dry soil once, with a crisp woody click outdoors |
 | Wooden Gavel Crack.mp3 | 2.5 s | A single gavel taps solid oak, producing a sharp, dry, wooden crack |
@@ -214,6 +215,7 @@
 | Brass Telegraph Lever Clunk.mp3 | 3.5 s | A heavy brass lever clunks with a metallic clack and mechanical return in a cabin |
 | Brass Valve Nozzle Click.mp3 | 2.5 s | A heavy metal sprayer nozzle clicks open on a brass valve |
 | Brass Valve Pipe Knock.mp3 | 2.5 s | A brass valve handle taps once against hollow steel pipe with a ringing tail |
+| Bright Chain Clink Underground.mp3 | 3.0 s | Single bright metal link striking another under packed soil with a brief ring |
 | Bronze Pasta Die Grain.mp3 | 4.0 s | Dry grain trickling through bronze slots with granular metallic texture |
 | Cable Drop Plate Clank.mp3 | 2.0 s | Weight stack plates clanking as a cable drops, tight steel-on-steel attack, short ringing tail |
 | Cable Handle Clack.mp3 | 1.5 s | Short cable handle clack against a metal frame with a tight wooden-metal attack |
@@ -222,6 +224,7 @@
 | Cast Iron Roller Rumble.mp3 | 3.0 s | Cast iron rollers turning over bearings under load, steady mechanical rumble with rattle |
 | Chain Gate Metallic Rattle.mp3 | 2.5 s | A heavy chain-link gate rattles briefly against a steel post with a metallic clink |
 | Chain Links Jingle.mp3 | 2.5 s | Chain links rattling against a T-bar handle with a light metallic jingle |
+| Chain Ticking Through Soil.mp3 | 4.0 s | Many small black metal links knocking and sliding through loose soil with fine ticks |
 | Chrome Pipe Ring Rattle.mp3 | 3.5 s | Hollow chrome pipe knocked lightly with a threaded collar whirring and ringing |
 | Coil Rolling Roller Line.mp3 | 3.5 s | A heavy steel coil moves slowly along a metal roller line with rhythmic rumble |
 | Coolant Jet Spray Hiss.mp3 | 3.0 s | Pressurised coolant hisses from a steel nozzle onto metal, with a fine wet spray |

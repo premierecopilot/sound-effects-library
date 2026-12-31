@@ -1,6 +1,6 @@
 # Risers & Tension
 
-244 sounds.
+249 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -39,6 +39,7 @@
 | Brushed Cymbal Synth Riser.mp3 | 5.0 s | Soft brushed cymbal noise blending with a rising filtered synth pad |
 | Brushed Metal Riser Impact.mp3 | 5.0 s | A rising airy swell resolves into one restrained metallic impact |
 | Brushed Metal Rising Riser.mp3 | 5.0 s | A slowly accelerating brushed metal air swell rising to one peak |
+| Brushed Metal Rising Slide.mp3 | 4.0 s | A brushed metal plate slides across glass, accelerating upward into a bright peak |
 | Brushed Snare Riser.mp3 | 5.0 s | Soft brushed snare roll over a wooden body, accelerating into one peak |
 | Brushed Steel Riser.mp3 | 6.0 s | Brushed steel tray dragged across stone, rising in pitch to a peak |
 | Brushed Steel Shimmer Riser.mp3 | 4.0 s | Brushed steel friction accelerating upward into a thin airy metallic peak |
@@ -114,6 +115,7 @@
 | Rising Crystal Hum Swell.mp3 | 6.0 s | A dense crystal shard hums and gathers energy, climbing steadily to a single peak |
 | Rising Digital Data Sweep.mp3 | 5.0 s | Filtered electronic chirps rise and tighten over a cold metal server chassis |
 | Rising Fabric Swish Riser.mp3 | 4.0 s | Accelerating airy fabric swishes climbing into one soft wooden tap |
+| Rising Glassy Synth Riser.mp3 | 6.0 s | A synthetic tonal riser of soft plastic wobble and glassy shimmer rises steadily to a peak |
 | Rising Grass Air Sweep.mp3 | 3.2 s | Layered grass-like air sweeps upward in open space to one clean peak with warm support |
 | Rising Low Rumble.mp3 | 5.0 s | A low rumble slowly rises into a tight peak with subtle texture |
 | Rising Metal Gong Swell.mp3 | 6.0 s | A bowed metal gong swells upward into a pale tonal riser filling a wide hall |
@@ -155,6 +157,7 @@
 | Warm Rising Power Swell.mp3 | 3.0 s | Rising tonal swell with warm saturation and a positive progression feel |
 | Warm Rising Riser.mp3 | 5.5 s | A warm swelling tone rises and accelerates into a bright arrival |
 | Warm Rising Wooden Swell.mp3 | 6.0 s | A warm tonal swell rises from a low wooden hum, peaking sharply |
+| Warm Soft Air Swell.mp3 | 3.0 s | A gentle warm swell of soft air rises and peaks into a clean smooth tail |
 | Warm Wooden Rising Swell.mp3 | 4.0 s | A warm wooden resonance swelling steadily upward to one defined peak |
 | Wind Across Plastic Vent.mp3 | 3.5 s | Steady breath of wind across a plastic vent, gradually intensifying into a soft peak |
 | Wind Riser Mountain Arrival.mp3 | 6.8 s | Smooth airy wind layer rising steadily into a firm arrival with grounded tonal core |
@@ -222,6 +225,7 @@
 | Bowed Bass Reverse Swell.mp3 | 6.0 s | A bowed upright double bass string swells upward into a wide stone room |
 | Brass Cymbal Reverse Swell.mp3 | 5.0 s | A tightly wound brass cymbal is drawn across a wooden floor in a rising swell |
 | Cold Reverse Air Drone.mp3 | 6.0 s | Slow reverse swell of hollow room air rising toward one quiet dark peak |
+| Eerie Reverse Sweep Drone.mp3 | 5.0 s | Slow eerie reverse sweep fading downward over a deep low drone, then silence |
 | Eerie Reverse Tone Rise.mp3 | 3.0 s | Eerie reverse tone with detuned warmth rises into a dead stop |
 | Faint Reverse Air Swell.mp3 | 4.0 s | A soft airy swell rising and fading out smoothly with light weight |
 | Felt Brush Reverse Swell.mp3 | 4.0 s | A soft felt brush is dragged backward across a taut snare drum skin, fading to silence |
@@ -248,6 +252,7 @@
 | Reverse Swell Transition.mp3 | 4.0 s | A reverse swell with warm filtered texture that resolves quietly and softly |
 | Reverse Tape Riser.mp3 | 6.0 s | A soft filtered tape swell rises with warm grain and dissolves into air |
 | Reversed Glass Bowl Swell.mp3 | 5.0 s | A mallet-struck glass bowl swells backward and collapses inward into silence |
+| Reversed Metallic Supernatural Decay.mp3 | 5.0 s | Reversed eerie sound with metallic resonance decaying into air, then sudden silence |
 | Reversed Soft Gong Swell.mp3 | 3.0 s | A brass gong struck softly with felt rises quickly then hushes |
 | Reversed Wind Swell.mp3 | 3.5 s | Reversed wind swelling through a metal screen, then cutting off abruptly |
 | Soft Airy Reverse Swell.mp3 | 3.0 s | Delicate reverse swell of breath and felt rising softly then fading into warm air |

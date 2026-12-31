@@ -1,6 +1,6 @@
 # Cartoon & Comedy
 
-113 sounds.
+114 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -16,6 +16,7 @@
 | Cartoon Fabric Whoosh Boing.mp3 | 4.0 s | Soft fabric whoosh rises and settles with a gentle cartoon boing undertone |
 | Cartoon Metal Spring Boing.mp3 | 2.0 s | A metal coil is stretched and released, producing one bouncy overshooting boing |
 | Cartoon Rubber Bonk Bucket.mp3 | 1.5 s | A rubber mallet bonks a hollow tin bucket with a quick springy ring |
+| Cartoon Rubber Spring Boing.mp3 | 3.0 s | A cartoon rubber spring bounces off a wooden board with a bonk |
 | Cheeky Wooden Xylophone Taps.mp3 | 1.5 s | Three bright wooden xylophone mallet taps rising in a cheeky playful wobble |
 | Comic Punch Impact Swoosh.mp3 | 2.5 s | A stylized wind-up swoosh leads into a sharp punch crack with an exaggerated tail |
 | Double Rubbery Spring Boing.mp3 | 2.0 s | Two quick rubbery boings with spring wobble, midrange body and light bounce |

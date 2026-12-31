@@ -1,6 +1,6 @@
 # Impacts & Booms
 
-535 sounds.
+539 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -19,6 +19,7 @@
 | Dark Thud Whoosh.mp3 | 4.0 s | Dark muted thud with a long low tail in a wide room |
 | Deep Bass Punch Hit.mp3 | 2.5 s | Tight bass impact with deep low-end punch and a quick fade |
 | Deep Boom Shimmer Stinger.mp3 | 5.0 s | Deep boom with a shimmering high tail decaying naturally into silence |
+| Deep Cinematic Bass Impact.mp3 | 5.0 s | Heavy dark bass hit with a soft metallic knock fading into silence |
 | Deep Cinematic Boom.mp3 | 2.5 s | A powerful low sub boom with a tight punchy onset and controlled decay |
 | Deep Cinematic Padded Impact.mp3 | 5.0 s | Single padded low impact with controlled sub weight and soft warehouse tail |
 | Deep Cinematic Sub Boom.mp3 | 4.0 s | Deep cinematic sub-bass impact with a clean, short, smooth trailing tail |
@@ -259,6 +260,7 @@
 | Vacuum Seal Clank.mp3 | 4.0 s | A heavy metal container clanks shut with a sharp mechanical impact and dry tail |
 | Violent Steel Jaw Slam.mp3 | 3.0 s | Heavy steel bear trap jaws slamming shut with a rattling chain tail |
 | Warm Forged Metal Impact.mp3 | 2.8 s | Warm forged metal impact with softened edges and a short polished ring |
+| Wooden Pestle Brass Strike.mp3 | 3.0 s | A wooden pestle strikes a heavy brass mortar, ringing with a short metallic tail |
 | Wooden Plank Scaffold Clang.mp3 | 3.5 s | Heavy wooden plank dropped onto a steel scaffold tube with a metallic clang |
 
 ## Other
@@ -413,6 +415,7 @@
 | Hardwood Gavel Crack.mp3 | 3.5 s | Hardwood gavel striking marble with a decisive crack and long hall tail |
 | Heavy Body Fall Thump.mp3 | 3.0 s | Heavy body falls onto a hollow wooden deck with a soft cloth muffled thump |
 | Heavy Body Floor Thud.mp3 | 3.5 s | Heavy body dropping flat onto a hard floor with a deep dry thud |
+| Heavy Brass Pan Thud.mp3 | 3.0 s | A heavy brass pan settles onto a stone hearth with a rounded, short thud |
 | Heavy Clay Block Slap.mp3 | 3.0 s | Heavy clay block slapped into open palms with a muted gritty thud |
 | Heavy Closing Impact Slam.mp3 | 2.5 s | A dense low impact with a sharp attack and short controlled tail |
 | Heavy Composite Slab Thud.mp3 | 2.0 s | A heavy pale composite slab is set down onto a wooden workbench with a dense thud and gritty slide |
@@ -425,6 +428,7 @@
 | Heavy Iron Weight Impact.mp3 | 3.0 s | A heavy iron weight is set down firmly onto a wooden crate |
 | Heavy Mechanical Thud.mp3 | 3.5 s | Decisive heavy mechanical hit with dense low-end weight and a short room tail |
 | Heavy Oak Beam Impact.mp3 | 3.5 s | Dense oak beam struck once with a sharp, heavy, echoing impact |
+| Heavy Padded Stone Thump.mp3 | 3.0 s | A dense cushion lands with a soft thud onto a marble slab |
 | Heavy Palm Desk Thud.mp3 | 3.0 s | Palm slapping a heavy wooden desk, a dampened single muffled thud |
 | Heavy Palm Press Globe.mp3 | 2.5 s | A heavy palm presses onto a globe, creating a deep thump with short decay |
 | Heavy Platform Wood Drop.mp3 | 2.5 s | A heavy metal platform dropped onto a wooden floor with a dense thud and spring rattle |

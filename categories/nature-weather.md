@@ -1,6 +1,6 @@
 # Nature & Weather
 
-167 sounds.
+168 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -151,6 +151,7 @@
 | Gravel Debris Dump Cascade.mp3 | 4.0 s | Rocks and dirt cascading from a truck bed with gritty settling rumble |
 | Gravel Dust Trickle.mp3 | 3.0 s | Small gravel and dust trickling on concrete with a gentle attack |
 | Gravel Stone Slab Scrape.mp3 | 2.5 s | A stone slab is lowered slowly onto packed gravel with a grainy scrape |
+| Gritty Soil Sliding Stone.mp3 | 3.0 s | Dry soil scraping across a flat stone with pebbles shifting and rolling |
 | Gritty Stone Block Crumble.mp3 | 2.0 s | Gritty mineral crumble with a small rocky snap as stone breaks |
 | Hand Sifting Dry Soil.mp3 | 2.0 s | Crisp granular rustle of earthy grains brushing together as soil is sifted |
 | Heavy Basalt Rock Slam.mp3 | 3.5 s | Dry heavy basalt rock slams down with firm granular attack and short dust tail |

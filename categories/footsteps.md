@@ -1,6 +1,6 @@
 # Footsteps
 
-352 sounds.
+355 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -210,6 +210,7 @@
 | Heavy Footstep Pavement Thud.mp3 | 2.5 s | Single footstep on pavement with a sharp heel strike and low-mid thud |
 | Heavy Footsteps Carrying Tank.mp3 | 3.0 s | Workers walk measured heavy footsteps in muted shoe soles while carrying a water tank indoors |
 | Heavy Light Footsteps Concrete.mp3 | 4.0 s | A heavy and a lighter pair of footsteps walk along a concrete wall outdoors |
+| Heavy Metal Machine Footsteps.mp3 | 3.0 s | Two heavy metal-jointed machine footsteps tap crisply on a polished hall floor |
 | Heeled Footsteps On Concrete.mp3 | 4.0 s | Steady low heeled footsteps echo lightly on polished concrete in a hall |
 | High Heels On Asphalt.mp3 | 4.0 s | Four or five crisp high heel strikes on asphalt with open outdoor air |
 | High Heels Stone.mp3 | 4.0 s | High heels approach a hard stone floor with bright sharp clicks |
@@ -293,6 +294,7 @@
 | Walking Away With Case.mp3 | 5.0 s | Boot footsteps alternate with rolling wheels receding across outdoor ground |
 | Wet Pavers Footsteps.mp3 | 4.0 s | Men's shoes step across wet stone pavers with soft soles and light scuffs |
 | Wet Stone Footsteps.mp3 | 4.0 s | Shoes walk on damp stone pavers with soft steps and light scuffing sounds |
+| Winter Boots Wet Pavement.mp3 | 4.0 s | Several pairs of rubber-soled boots walk steadily on damp concrete with gravel grit |
 | Wood Knock Stone Floor.mp3 | 3.0 s | A warm muted wooden knock on stone floor in a quiet reverberant hall |
 | Worn Boot Footsteps Gravel.mp3 | 4.0 s | Four slow boot steps on cracked concrete with scuffed leather and gravel |
 | Wrestler Steel Ramp Footsteps.mp3 | 3.0 s | Deliberate boot steps on hollow steel with subtle low-end resonance and open air |
@@ -370,6 +372,7 @@
 | Soft Carpet Footstep Behind.mp3 | 3.0 s | Single slow heavy footstep on carpet with dull fabric and floorboard body |
 | Soft Cat Paw Steps.mp3 | 2.0 s | A cat's soft paws take two light steps across a wooden floor |
 | Soft Felt Downer Sweep.mp3 | 4.0 s | A felt pad drags slowly across polished wood, descending and slowing gently |
+| Soft Felt Floor Drag.mp3 | 3.0 s | A soft felt pad slowly dragged across a polished wooden floor |
 | Soft Floorboard Creak Weight.mp3 | 3.0 s | A soft wooden floorboard creaks under weight with a faint squeak and short decay |
 | Soft Shoe Wood Landing.mp3 | 1.5 s | A soft shoe sole landing on wooden floor with a warm, restrained thud |
 | Soft Sneaker Wooden Step.mp3 | 1.8 s | One subtle cushioned sneaker sole press on a wooden floor surface |

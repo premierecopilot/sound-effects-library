@@ -1,6 +1,6 @@
 # Ambiences
 
-665 sounds.
+668 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -351,6 +351,8 @@
 | Muffled Night Wind Bed.mp3 | 10.0 s | Distant night wind drifts past heavy hide tent walls in a soft airy bed |
 | Murky Swamp Water Ambience.mp3 | 10.0 s | Deep water movement and distant frogs croaking in a humid swamp |
 | Night Air Bed.mp3 | 6.0 s | Quiet distant outdoor night air with gentle, steady open-air texture |
+| Night Crickets Leaf Rustle.mp3 | 10.0 s | Nighttime outdoor ambience with crickets, insects, gentle wind and rustling leaves |
+| Night Insects Horror Drone.mp3 | 10.0 s | Outdoor night crickets and wind in leaves beneath a low eerie drone |
 | Night Open Air Ambience.mp3 | 10.0 s | Quiet open-air tone with faint distant traffic hum and soft night breeze |
 | Night Outdoor Air Bed.mp3 | 10.0 s | Faint distant wind and low evening air create a steady outdoor texture |
 | Night Wind Leaves Ambience.mp3 | 10.0 s | Low ominous wind moves across distant leaves with a faint metallic hum |
@@ -400,6 +402,7 @@
 | Wind Over Stone Ruins.mp3 | 10.0 s | Soft distant wind drifts over ancient stone ruins with a faint low drone |
 | Wind Turbine Drone.mp3 | 10.0 s | Deep mechanical drone of slowly rotating wind turbines with steady low tone |
 | Windy Field Tone Narration.mp3 | 10.0 s | Faint steady wind drifts across a dusty empty pitch with no distinct activity |
+| Windy Pine Trail Loop.mp3 | 10.0 s | Wind moves through dry grass and pine branches while a distant river hushes |
 | Winter Wind Concrete Bed.mp3 | 10.0 s | Sparse cold wind over bare concrete with a faint distant hum |
 | Workshop Loom Breeze Ambience.mp3 | 10.0 s | Gentle outdoor breeze with distant rhythmic loom clatter and open room air |
 

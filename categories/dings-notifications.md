@@ -1,6 +1,6 @@
 # Dings & Notifications
 
-240 sounds.
+242 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -158,6 +158,7 @@
 | Small Brass Bell Hit.mp3 | 2.5 s | A small brass bell is struck once on a wooden block with a sharp, solid attack |
 | Soft Digital Text Reveal 02.mp3 | 1.5 s | A clean synthetic chime with a gentle airy sweep and short decay |
 | Soft Digital Text Reveal.mp3 | 1.5 s | A clean synthetic chime with a gentle airy sweep and short decay |
+| Soft Glass Bangle Clink.mp3 | 2.5 s | Thin glass bangles clink lightly together on a soft fabric tray with a short shimmering tail |
 | Soft Glass Counting Tick.mp3 | 2.0 s | Soft glass and wood tick with gentle low-mid body and quick decay |
 | Soft Notification Chime Bell.mp3 | 1.2 s | Gentle bell-like digital chime with a slight reverb tail and quick decay |
 | Soft Temple Bell Strike.mp3 | 3.5 s | Single wooden temple bell strike with warm aged timber resonance and short tail |
@@ -232,6 +233,7 @@
 | Retro Coin Pickup Blip.mp3 | 2.5 s | A two-step square-wave coin blip with soft clipped edges and a snappy finish |
 | Silver Coins Clinking Stone.mp3 | 2.0 s | Several silver coins are tossed onto stone, bright metallic clinks settling into a short rattle |
 | Small Metallic Clink Contact.mp3 | 1.0 s | A small metal object makes a bright centered clink with short decay |
+| Spinning Brass Coin.mp3 | 3.0 s | Small metal coin spinning on a flat stone, then settling with a bright ring |
 | Spinning Coin Rattle.mp3 | 3.0 s | Metal coin spun rapidly on a wooden table then settling with a ticking rattle |
 | Two Coins Tapped Click.mp3 | 2.0 s | Two metal coins tapped together on a counter with a dry, sharp click |
 

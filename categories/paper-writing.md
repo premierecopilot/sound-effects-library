@@ -1,6 +1,6 @@
 # Paper & Writing
 
-522 sounds.
+527 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -95,6 +95,7 @@
 | Pizza Box Cardboard Opening.mp3 | 3.0 s | A cardboard flap creaks and paper slides as a pizza box opens |
 | Plastic Cup Paper Crinkle.mp3 | 2.0 s | Plastic cup and paper wrapper set down on laminate, light clack and paper crinkle |
 | Racing Box Steadied Handling.mp3 | 1.5 s | Firm paperboard flexing and a faint sticker rub as a box is held |
+| Rapid Bubble Wrap Pops.mp3 | 3.0 s | A rapid sequence of tight bubble wrap pops sounds on a cardboard table |
 | Receipt Slips Tapped Flat.mp3 | 2.0 s | Soft cardboard receipt slips are stacked and tapped flat on a wooden table |
 | Rising Cardboard Swish.mp3 | 3.5 s | Wide cardboard sheet dragged swiftly across polished wood, accelerating into a sharp arrival |
 | Ruler Taps Cardboard.mp3 | 1.4 s | Light wooden ruler taps twice on a cardboard box with a quick hollow knock |
@@ -114,6 +115,7 @@
 | Card Slides Leather Wallet.mp3 | 2.0 s | A thin card slides into a leather wallet with quiet papery friction |
 | Card Swish Glass Breath.mp3 | 1.8 s | A thin paper card slides quickly over smooth glass, breathy and airy |
 | Cardboard Box Tape Rip.mp3 | 2.5 s | Cardboard box sealed by pulling and pressing a long strip of tape |
+| Cardboard Slide Paper Flick.mp3 | 1.5 s | A stiff cardboard photo slides across wood and stops with a soft papery flick |
 | Cardstock Paper Flutter.mp3 | 4.0 s | Layered cardstock whispers flutter softly as tied notes sway and settle |
 | Coated Card Slap.mp3 | 2.0 s | Coated paper card slapped firmly onto a pile with a sharp dry impact |
 | Exam Paper Stamp.mp3 | 2.0 s | Single firm stamp on a desk pad with a dry paper flick |
@@ -296,6 +298,7 @@
 | Script Pages Flipping.mp3 | 4.0 s | Two or three crisp paper flips with light rustle settle onto a wooden desk |
 | Sharp Paper Page Turn.mp3 | 2.5 s | A paper page turns with a crisp snap and quick decay from a book spine |
 | Soft Book Closing.mp3 | 1.5 s | A hardcover book closing softly with a muffled thud and slight page compression |
+| Soft Notebook Close Desk.mp3 | 2.0 s | A leather notebook closes gently onto a wooden desk with a light paper rustle |
 | Soft Paper File Folder Shuffle.mp3 | 3.0 s | Case folder pages shuffle and settle on a desk in a close dry room |
 | Soft Paper Page Smoothing.mp3 | 2.0 s | Two thick paper pages gently smoothed flat, with a soft papery brushing close by |
 | Thick Book Floor Drop.mp3 | 3.5 s | A thick leather-bound book drops flat onto a wooden floor |
@@ -356,6 +359,7 @@
 | Marker Tap Notebook Click.mp3 | 1.5 s | Felt-tipped marker tapped once on thick paper notebook, light dry click |
 | Marker Tapped On Cardboard.mp3 | 1.5 s | A felt-tip marker tip taps twice on glossy cardboard with a sharp attack |
 | Match Strike Flick.mp3 | 2.0 s | A brief scratchy wooden match-strike flick with a soft attack and quick decay |
+| Metal Pen Click Tabletop.mp3 | 1.2 s | A small metal ballpoint pen clicks and is set down on glass |
 | Metal Stapler Press Click.mp3 | 1.5 s | A steel stapler is pressed and released on a hardwood desk |
 | Metallic Pen Click.mp3 | 1.5 s | Pen clicking sharply on a notepad with a tight, dry, resonant body |
 | Paper Marker Friction.mp3 | 3.0 s | Dry marker and paper friction with a light passing air movement |
@@ -532,6 +536,7 @@
 | Scissors Cut Through Paper.mp3 | 2.0 s | Scissors make one clean snappy cut through a sheet of paper |
 | Slow Polymer Banknote Fold.mp3 | 2.5 s | A thin plastic banknote folded slowly, producing a gentle crinkle and crease |
 | Soft Airy Fan Whoosh.mp3 | 4.0 s | A folded paper fan closes slowly through open air, fading with a gentle airy tail |
+| Soft Old Paper Flutter.mp3 | 3.0 s | Thin aged paper lifting and settling gently against a wooden table |
 | Soft Paper Fabric Rustle.mp3 | 2.5 s | Gentle paper rustling mixed with light cloth movement and organic texture |
 | Soft Paper Friction Swipe.mp3 | 2.5 s | Soft paper swipe with light friction and an airy tail |
 | Soft Paper Packet Toss.mp3 | 2.0 s | A paper noodle packet is tossed onto a wooden table with a crisp rustle |
