@@ -1,6 +1,6 @@
 # Objects & Doors
 
-1,262 sounds.
+1,265 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -421,6 +421,7 @@
 | Gravel Poured On Wood.mp3 | 4.0 s | A shovelful of dry gravel pours slowly onto a hollow wooden box lid |
 | Gravel Sack Crate Drop.mp3 | 2.0 s | A heavy sack of loose gravel drops onto a wooden crate and settles with rattling |
 | Grocery Item Basket Drop.mp3 | 2.0 s | Soft thud followed by a brief plastic rattle in a shopping basket |
+| Headphones Set Down.mp3 | 2.0 s | Over-ear headphones are set down on a padded wooden desk with a soft thud |
 | Heavy Cardboard Box Thud.mp3 | 2.5 s | A heavy cardboard game box is set down firmly on a wooden table |
 | Heavy Crate Metal Set.mp3 | 3.0 s | Heavy wooden crate set down onto metal floor with a dull thud |
 | Heavy Crate Stone Drop.mp3 | 3.5 s | Heavy wooden crate dropped onto stone floor with a booming echo |
@@ -893,6 +894,7 @@
 | Damped Classical Guitar Pluck.mp3 | 1.5 s | A nylon classical guitar string is plucked and quickly damped by a fingertip |
 | Doll Shoe Leather Tap.mp3 | 1.5 s | A tiny doll shoe set on wood with a soft leather tap |
 | Foldable Phone Lifted.mp3 | 2.0 s | Lightweight foldable phone lifts off a wooden table with a soft scrape and settle |
+| Gritty Cardboard Box Drag.mp3 | 2.0 s | A sturdy cardboard box is dragged briefly across a rough concrete floor |
 | Gritty Oyster Shell Friction.mp3 | 3.0 s | Gritty shell rubbing against skin with sandy particles and small wet resonance |
 | Guitar Strings Strum.mp3 | 2.5 s | Open guitar strings strummed lightly with a flat pick, bright and ringing |
 | Handheld Mic Adjust Knock.mp3 | 2.5 s | A handheld microphone lifted and adjusted with plastic knock and light cable slide |
@@ -1038,6 +1040,7 @@
 | Remote Set Down Thud.mp3 | 2.0 s | A soft rounded plastic thud on a wooden table with a small settle tick |
 | Rope Snap Jerrycan.mp3 | 3.0 s | Braided rope snapping taut against a hollow plastic jerrycan with a sharp fibrous crack |
 | Rubber Grip Countertop Press.mp3 | 1.5 s | A soft rubber pad lands on a countertop with a muted low-mid thump and fast decay |
+| Rubber Hose Concrete Drag.mp3 | 2.5 s | A rubber hose is dragged slowly across a concrete floor in a small garage |
 | Shampoo Bottle Pickup.mp3 | 2.0 s | A plastic bottle knocked and lifted with faint liquid slosh inside |
 | Snap Fit Plastic Click.mp3 | 2.0 s | A snap fit plastic shell pressed into place with one hollow click |
 | Soft Plastic Object Placement.mp3 | 1.6 s | Soft plastic and paper objects set down gently on a wooden table surface |

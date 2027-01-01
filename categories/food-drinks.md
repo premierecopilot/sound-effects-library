@@ -1,6 +1,6 @@
 # Food & Drinks
 
-397 sounds.
+400 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -44,6 +44,7 @@
 | Soft Moist Chewing Bites.mp3 | 4.0 s | Human mouth chewing with two slow bites and steady soft moist mastication |
 | Soft Throat Swallow Gulp.mp3 | 2.0 s | A warm soft gulp of a person swallowing with wet throat body |
 | Steel Nutcracker Shell Snap.mp3 | 1.5 s | Crab shell cracked with a steel nutcracker on a ceramic plate |
+| Straw Sipping Coconut Slurp.mp3 | 1.5 s | A thin plastic straw is sipped through a coconut, producing a wet slurp with air bubbles |
 | Tearing Flaky Pastry.mp3 | 6.0 s | Hands tear a baked flaky pastry with crackling crust and crumbs |
 | Two Crunchy Bites Gulp.mp3 | 3.0 s | Two soft crunchy bites followed by a small gulp, close and dry |
 | Two Gummy Candies Tapping.mp3 | 2.0 s | Two soft gummy candies tap together with a dense wobbly jelly texture |
@@ -129,6 +130,7 @@
 | Knife Slicing Crust Scrape.mp3 | 3.0 s | A knife cuts through crisp bread crust and scrapes gritty ceramic plate |
 | Knife Slicing Fresh Mushroom.mp3 | 2.0 s | A sharp knife cuts cleanly through a moist mushroom on a wooden board |
 | Light Wood Knife Chop.mp3 | 1.3 s | A knife chops lightly into wood, leaving a crisp impact and a short resonant thud |
+| Machete Slicing Coconut Husk.mp3 | 1.5 s | A machete chops cleanly through a green coconut husk with a metallic slice and fibrous crunch |
 | Meat Tray Peel.mp3 | 2.0 s | Fingers lifting raw meat from a metal tray with a brief wet peel |
 | Metal Cheese Grater Rasp.mp3 | 4.0 s | Coarse metal grater rasping firm cheese with dry strokes and falling crumbs |
 | Metal Cookie Cutter Press.mp3 | 2.0 s | A metal cutter is pressed firmly into soft dough on a wooden board |
@@ -421,6 +423,7 @@
 | Egg Setting Thud Foley.mp3 | 2.0 s | A soft spongy thud as a fried egg settles onto fries and sausages |
 | Fruit Set On Counter.mp3 | 2.0 s | Fruit set down onto a counter with soft organic contact and small body |
 | Green Banana Board Thump.mp3 | 2.0 s | A ripe green banana is set down on a rough wooden board with a soft dense thump |
+| Green Coconuts Knocking Together.mp3 | 2.5 s | Dry green coconuts knock softly together as they are lifted and set on a wooden table |
 | Gritty Metal Peel Scrape.mp3 | 3.0 s | A long metal peel slowly scrapes across a rough stone floor with gritty friction |
 | Hand Rustling Tomato Crate.mp3 | 3.0 s | A hand moves through ripe tomatoes with soft fruit rustle and rolling contact |
 | Knife Unsheathing Leather Draw.mp3 | 2.5 s | Steel sliding smoothly out of leather, ending with a bright metallic release ring |

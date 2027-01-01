@@ -1,6 +1,6 @@
 # Impacts & Booms
 
-539 sounds.
+540 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -355,6 +355,7 @@
 | Clapperboard Snap Shut.mp3 | 2.0 s | A film clapperboard snaps shut with a dense hardwood and metal hinge attack |
 | Cloth Block Tap Stone.mp3 | 3.0 s | Cloth-covered wooden block tapping once softly against a stone surface |
 | Cloth Muffled Thump.mp3 | 2.5 s | Padded cloth-muffled thump with a soft rounded attack and short tail |
+| Coconut Shell Splitting Thud.mp3 | 3.0 s | A single dense thud as a coconut shell splits open outdoors with a short tail |
 | Cold Concrete Sub Boom.mp3 | 4.0 s | A sharp concrete slam with a deep cavernous boom and wide tail |
 | Comic Brass Wood Hit.mp3 | 3.2 s | Bright brass-edged wooden hit with rounded body and a short dry tail |
 | Compact Hardwood Block Strike.mp3 | 2.5 s | A compact hardwood block is struck once, producing a crisp, firm, quickly decaying knock |

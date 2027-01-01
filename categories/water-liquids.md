@@ -1,6 +1,6 @@
 # Water & Liquids
 
-221 sounds.
+224 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -21,10 +21,12 @@
 | Playful Glass Bubble Pops.mp3 | 1.5 s | Three soft wet bubble pops tapping quickly against a glass surface in a playful cluster |
 | Playful Soft Bubble Pop.mp3 | 2.5 s | Soft rounded bubble pop with a light airy finish |
 | Quick Glass Bubble Pops.mp3 | 1.5 s | Three soft wet bubble pops tapping quickly against a glass surface in a playful cluster |
+| Regulator Underwater Air Burst.mp3 | 2.5 s | A diver's regulator releases a short sharp burst of bubbling air underwater |
 | Rising Bubble Squeak Chirp.mp3 | 1.8 s | A small liquid chirp rises in pitch and trails off into rounded watery bubbles |
 | Rising Glassy Bubble Trails.mp3 | 4.0 s | Continuous glassy bubble trails rise past with wet blub attacks and drifting movement |
 | Soft Bubbles Popping Foam.mp3 | 2.5 s | Bubbles pop softly inside a thick pile of foam in a ceramic tub |
 | Soft Glass Bubble Pops.mp3 | 1.5 s | Three soft wet bubble pops tapping quickly against a glass surface in a playful cluster |
+| Soft Pebbles Shifting Underwater.mp3 | 3.0 s | Small pebbles shift gently over sandy seabed with a soft granular texture underwater |
 | Steeping Leaves Bubbling Water.mp3 | 2.0 s | Leaves steeping in hot water with gentle bubbling and soft liquid movement |
 | Submerged Water Whoosh.mp3 | 4.0 s | A gentle underwater whoosh with bubbly texture and a long wet tail |
 | Sustained Underwater Pressure Rumble.mp3 | 5.0 s | Deep low rumble with dense fluid texture, sustained and underwater |
@@ -65,6 +67,7 @@
 | Single Kitchen Sink Drip.mp3 | 4.0 s | Single water drip from a kitchen sink, hollow metallic ring |
 | Single Water Droplet Plip.mp3 | 1.5 s | One droplet falls from a faucet into a steel sink with a tiny ring |
 | Slow Oil Drops Bronze.mp3 | 4.0 s | Thick oil droplets fall slowly into a bronze vessel with resonant tones |
+| Slow Water Pour Trickle.mp3 | 3.0 s | Water trickles slowly from a small metal jug into a ceramic basin with soft droplets |
 | Steady Water Basin Drain.mp3 | 3.0 s | Clean water flows steadily through a ceramic basin drain with gentle splashing |
 | Thick Sauce Drip Splat.mp3 | 3.0 s | One thick viscous droplet lands with a small wet splat and second drip |
 | Valve Click Liquid Trickle.mp3 | 3.0 s | Metal tank tap clicks open and oil trickles steadily into a glass bottle |

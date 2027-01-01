@@ -1,6 +1,6 @@
 # Sports & Games
 
-136 sounds.
+137 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -69,6 +69,7 @@
 | Sneaker Inside Ball Strike.mp3 | 2.0 s | Leather ball struck by a sneaker's inside on a wooden court floor |
 | Sneaker Kick Rubber Slap.mp3 | 1.5 s | Sneaker toe kicks a leather ball, followed by a quick rubber slap on wood |
 | Sneaker Toe Ball Kick.mp3 | 1.5 s | Leather futsal ball struck by a sneaker toe on varnished hardwood |
+| Soft Rubber Ball Catch.mp3 | 2.0 s | A hand tosses a soft rubber ball and catches it with a dry slap |
 | Soft Volleyball Set Touch.mp3 | 2.0 s | Ball bouncing softly off fingertips with a muted thump on an indoor court |
 | Synthetic Ball Rolling Dribble.mp3 | 3.0 s | Synthetic futsal ball rolls and dribbles across a wooden court in soft taps |
 | Tennis Ball Hard Bounce.mp3 | 1.5 s | Hollow rubber tennis ball bounces once on a hard outdoor court surface |

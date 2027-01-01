@@ -1,6 +1,6 @@
 # Tools & Machines
 
-528 sounds.
+536 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -227,6 +227,7 @@
 | Chain Ticking Through Soil.mp3 | 4.0 s | Many small black metal links knocking and sliding through loose soil with fine ticks |
 | Chrome Pipe Ring Rattle.mp3 | 3.5 s | Hollow chrome pipe knocked lightly with a threaded collar whirring and ringing |
 | Coil Rolling Roller Line.mp3 | 3.5 s | A heavy steel coil moves slowly along a metal roller line with rhythmic rumble |
+| Cold Metal Bar Scrape.mp3 | 2.0 s | Hands slide onto a cold metal bar, producing a quick metallic scrape and tap |
 | Coolant Jet Spray Hiss.mp3 | 3.0 s | Pressurised coolant hisses from a steel nozzle onto metal, with a fine wet spray |
 | Crane Chain Clinking Swing.mp3 | 4.0 s | Hoist chain tightening and a steel hook swinging, with clinking links and whine |
 | Creaking Boxing Ring Rope.mp3 | 3.0 s | A taut braided rope creaks slowly as it presses against a steel post |
@@ -290,6 +291,7 @@
 | Manual Rebar Bender Scrape.mp3 | 2.5 s | Steel is pressed through a metal guide on a wooden platform with a firm mechanical scrape |
 | Mechanical Pivot Clack Hit.mp3 | 2.5 s | Firm mechanical pivot hit with skeletal clack and dry echoing room tail |
 | Metal Arch Stick Ring.mp3 | 2.0 s | A light metal arch frame is tapped once by a wooden stick, ringing briefly |
+| Metal Boom Arm Click.mp3 | 2.0 s | A brushed metal microphone arm is tightened with a crisp click on wood |
 | Metal Cabinet Circuit Slide.mp3 | 3.5 s | A metal cabinet panel unlatches and a circuit board slides out along rails |
 | Metal Cart Grate Rattle.mp3 | 3.0 s | A metal cart rolls across a steel grate, with hollow rattling of perforated mesh |
 | Metal Jaws Snap Twang.mp3 | 3.0 s | Metal jaws snap shut on wood with a spring twang and brief ring |
@@ -315,6 +317,8 @@
 | Propeller Guard Tap Ping.mp3 | 1.5 s | A carbon guard tapped on metal, a short bright ping and plastic rattle |
 | Pump Chug Valve Clicks.mp3 | 5.0 s | Rhythmic mechanical chug with metallic valve clicks and surging liquid |
 | Ratcheted Trap Setting Clicks.mp3 | 4.0 s | Metal trap spring ratcheting, chain dragging, then a firm metallic jaw snap |
+| Rattling Metal Grille.mp3 | 2.5 s | A hand lightly rattles thin iron bars, producing a short metallic ring and dull rattle |
+| Rings Chain Pendulum Creak.mp3 | 3.0 s | Steel rings creak under load while aged chain links clink during a slow swing |
 | Rollers Grinding Low Rumble.mp3 | 4.0 s | Heavy rollers grind under a steel plate, a low rumble with metallic rasp |
 | Rope Pulley Hoist Sweep.mp3 | 5.0 s | A rope runs over a wooden pulley and creaking metal pole, rising to a crisp peak |
 | Rubber Steel Gym Thud.mp3 | 4.0 s | Punchy rubber and steel clamp thud with a warm short room tail |
@@ -330,6 +334,8 @@
 | Small Steel Pieces Clinking.mp3 | 2.0 s | Two or three small steel pieces touch with restrained clinks and a faint wooden contact |
 | Spring Gym Mechanism Release.mp3 | 3.0 s | Coiled steel spring tension releasing with a clean mechanical attack |
 | Steel Bar Iron Plate Strike.mp3 | 4.0 s | A metal steel bar struck against a thick iron plate, ringing in a warehouse |
+| Steel Bar Weight Creak.mp3 | 2.0 s | Forged steel pull-up bar takes a firm load with a short metallic creak and knock |
+| Steel Cable Car Groan.mp3 | 5.0 s | A gondola rolls along a steel cable, creaking with metallic groans and wheel rumble outdoors |
 | Steel Cable Settle.mp3 | 3.0 s | Thick steel cables gently vibrating and settling with a warm, soft decaying ring |
 | Steel Chain Lock Drop.mp3 | 2.0 s | Steel chain and lock released and dropped with metallic rattle and click |
 | Steel Chain Table Pour.mp3 | 3.0 s | Heavy steel chain links pour onto a solid wooden table with metallic clattering and ringing |
@@ -356,6 +362,7 @@
 | Steel Teeth Asphalt Scrape.mp3 | 3.0 s | Gritty steel teeth scraping across fresh tar with a coarse midrange texture |
 | Steel Track Slat Rattle.mp3 | 2.0 s | A metal slat rattles sharply along a steel guide track with a short ring |
 | Steel Weight Plate Clank.mp3 | 3.0 s | Steel weight plates colliding with bright metallic ring and gym room tail |
+| Swinging Steel Ring Clink.mp3 | 2.5 s | Metal gymnastics rings and steel chains creak, swing, and give a short ringing clink |
 | Tank Cannon Loading.mp3 | 2.0 s | Heavy steel bolt ratcheting with oiled metal clacks and brief hydraulic hiss |
 | Taut Wire Release.mp3 | 3.0 s | Taut barbed wire lifted and released, twanging with a brief rattle on wood |
 | Tile Press Mortar Squelch.mp3 | 2.5 s | A ceramic tile is pressed into wet mortar, squelching then settling with a thud |
@@ -366,6 +373,7 @@
 | Weight Plate Metallic Clank.mp3 | 2.5 s | Close steel weight plate sliding on a guide rod with a crisp metallic click |
 | Weight Plate Thud.mp3 | 1.5 s | Heavy metal weight plate set down on rubber with a short thud and clatter |
 | Weight Stack Soft Clank.mp3 | 2.0 s | Weight stack plates clanking softly with controlled steel contact and a brief tail |
+| Welded Tube Slow Creak.mp3 | 2.5 s | A welded steel dip bar creaks gently as a slow load settles onto it |
 | Wire Binding Rebar Scrape.mp3 | 2.0 s | Wire is twisted around steel rebar, producing a precise metallic scrape and tight cinch |
 | Wire Hanger Metal Rack Slide.mp3 | 2.0 s | A wire coat hanger slides along a metal rack and settles with a faint ring |
 | Wooden Log Knock.mp3 | 2.0 s | A solid log knocks against a steel machine frame with a faint metal ring |

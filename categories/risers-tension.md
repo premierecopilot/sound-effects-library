@@ -1,6 +1,6 @@
 # Risers & Tension
 
-249 sounds.
+251 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -128,6 +128,7 @@
 | Rising Wind Mountain Sweep.mp3 | 6.2 s | Smooth wind layer rising over a grounded tonal low mid body |
 | Rising Wire Air Riser.mp3 | 6.0 s | A metal wire wound tight and rushing air rising steadily to a single peak |
 | Rising Wooden Block Riser.mp3 | 6.0 s | Ticking wooden blocks accelerate into a rising bell tone shimmer |
+| Rubber Mat Rising Air Swell.mp3 | 6.0 s | A rubber mat dragged across concrete builds into a rising, filtered air swell |
 | Sand Riser Canvas Pour.mp3 | 4.0 s | Fine sand poured steadily across a taut canvas sheet, accelerating to a peak |
 | Shimmer Riser Low Impact.mp3 | 3.5 s | Bright filtered air riser with metallic shimmer ends in a tight low impact |
 | Silk Air Resolving Sweep.mp3 | 4.0 s | An airy riser sweeps down into a settled glassy silk peak with a smooth decay |
@@ -187,6 +188,7 @@
 | Steel Cable Tension.mp3 | 5.0 s | Taut steel cable pulled tighter, rising steadily in pitch to a sharp peak |
 | Taut Nylon Line Strain.mp3 | 4.0 s | Nylon fishing line creaks under strain while a reel clicks and fibrous groans rise |
 | Taut Rope Creak Canyon.mp3 | 4.0 s | Rope creaking under tension with a distant hollow echo in a canyon |
+| Taut Rubber Band Release.mp3 | 5.0 s | A rubber band is slowly stretched tighter and then released into a dry room |
 | Taut Steel Cable Swell.mp3 | 5.0 s | A bowed steel cable under tension slowly rises to one peak and fades cleanly |
 | Tense Cane Air Riser.mp3 | 4.0 s | Thin wooden cane held in hand with faint creak and rising air swell |
 | Tense Creaking Wood Riser.mp3 | 4.0 s | Bowed wooden tone rises steadily in a dark, close room, creaking tension |

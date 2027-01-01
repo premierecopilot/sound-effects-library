@@ -1,6 +1,6 @@
 # Ambiences
 
-668 sounds.
+670 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -149,6 +149,7 @@
 | Vibrato Low Power Drone.mp3 | 6.0 s | Low drone with steady energy, slight vibrato and deep sub body |
 | Warm Ambient Harmonic Bed.mp3 | 10.0 s | A warm ambient bed with subtle harmonic content and steady low presence |
 | Warm Analog Drone.mp3 | 10.0 s | A low warm drone slowly swelling with steady tape-like mid hum |
+| Warm Church Organ Drone.mp3 | 10.0 s | A sustained single organ pipe produces a warm reedy drone within a large cathedral space |
 | Warm Low Hum Drone 02.mp3 | 10.0 s | A soft ambient drone with a warm low hum and gentle atmospheric texture |
 | Warm Low Hum Drone.mp3 | 10.0 s | A soft ambient drone with a warm low hum and gentle atmospheric texture |
 | Warm Resonant Soft Hum.mp3 | 3.0 s | A sustained soft resonant hum with gentle rise and release |
@@ -318,6 +319,7 @@
 | Distant Thunder Roll.mp3 | 10.0 s | Deep distant thunder rolls with a soft crack and long decaying bass rumble |
 | Distant Village Construction Bed.mp3 | 10.0 s | Faint distant work, soft outdoor breeze, and rural birds form a steady unobtrusive bed |
 | Distant Waterfall Through Window.mp3 | 10.0 s | Soft steady water falls onto rock while birch foliage rustles in the distance |
+| Dry Grass Wind Ambience.mp3 | 10.0 s | Gentle wind moves across dry grass with a faint distant metal creak in open air |
 | Dry Path Open Air.mp3 | 10.0 s | Calm open-air ambience on a dry dirt path with faint breeze and distant traffic |
 | Dusk Cricket Night Ambience.mp3 | 10.0 s | Sparse cricket chirps float over faint warm night air in a steady, wide bed |
 | Dusk Village Crow Bed.mp3 | 10.0 s | Distant crow calls over a low evening air tone |

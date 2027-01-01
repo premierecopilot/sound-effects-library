@@ -1,6 +1,6 @@
 # Vehicles
 
-216 sounds.
+218 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -34,6 +34,7 @@
 | Powerful Motorcycle Engine Roar.mp3 | 6.0 s | Large motorcycle engine revving hard, then roaring as it rushes past |
 | Scooter Engine Cutoff Clunk.mp3 | 2.0 s | Small scooter engine cutting out with a short mechanical clunk and cooling metal tick |
 | Scooter Revving Away.mp3 | 4.0 s | A small scooter engine revving and accelerating away, fading into the distance |
+| Scooter Two-Stroke Pass-By.mp3 | 5.0 s | A light plastic two-stroke scooter engine whines as it accelerates away along a dirt path |
 | Steel Kickstand Clank.mp3 | 2.0 s | Steel motorbike kickstand dropped onto brick paving with a sharp metallic clank |
 | Wheel Set On Table 02.mp3 | 2.0 s | A bicycle wheel is gently set onto a wooden table, with a soft rubber touchdown and spoke ting |
 | Wheel Set On Table.mp3 | 2.0 s | A bicycle wheel is gently set onto a wooden table, with a soft rubber touchdown and spoke ting |
@@ -233,6 +234,7 @@
 | Canoe Paddle Hull Tap.mp3 | 2.5 s | A wooden canoe paddle taps gently against a hollow wooden hull on still water |
 | Classic Steamboat Whistle Blasts.mp3 | 6.0 s | Two bright steam whistle blasts with a brassy tone fading over open water |
 | Close Police Siren Burst.mp3 | 3.5 s | Siren wail rising sharply, then holding steady with a slightly distorted edge |
+| Deep Underwater Boat Pass.mp3 | 5.0 s | A large hull glides past underwater with a rising and fading low swell |
 | Desperate Wooden Oar Rowing.mp3 | 5.0 s | Wooden oars stroke rhythmically through water with splashing pulls and creaking oarlocks |
 | Diesel Boat Chug.mp3 | 6.0 s | A small boat engine chugs steadily over water with rhythmic hull slaps |
 | Diesel Boat Pass Rattle.mp3 | 5.0 s | Slow diesel boat passing across open water with hull rattling and water slapping |

@@ -1,6 +1,6 @@
 # Paper & Writing
 
-527 sounds.
+530 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -134,6 +134,7 @@
 | Official Rubber Stamp.mp3 | 3.0 s | Heavy rubber seal pressed onto paper with a crisp crackle and thump |
 | Packing Tape Dispenser Zip.mp3 | 2.0 s | Plastic tape dispenser zips as a cardboard box is sealed |
 | Paper Card Fast Slide.mp3 | 1.8 s | A thin paper card glides fast over glass, rising then settling softly |
+| Paper Card Flick Click.mp3 | 1.5 s | A light paper card is flicked onto glass, producing a tiny crisp click |
 | Paper Card Rising Slide.mp3 | 4.0 s | A heavy paper card slides across a polished desk, accelerating to a clean stop |
 | Paper Card Table Slide.mp3 | 2.0 s | Paper card slid smoothly across a glossy wooden table and tapped to a stop |
 | Paper Card Tap.mp3 | 1.5 s | Light paper card set onto glass with a crisp soft tap |
@@ -298,6 +299,7 @@
 | Script Pages Flipping.mp3 | 4.0 s | Two or three crisp paper flips with light rustle settle onto a wooden desk |
 | Sharp Paper Page Turn.mp3 | 2.5 s | A paper page turns with a crisp snap and quick decay from a book spine |
 | Soft Book Closing.mp3 | 1.5 s | A hardcover book closing softly with a muffled thud and slight page compression |
+| Soft Leather Notebook Close.mp3 | 2.0 s | A soft leather notebook gently closes on a wooden desk, pages settling |
 | Soft Notebook Close Desk.mp3 | 2.0 s | A leather notebook closes gently onto a wooden desk with a light paper rustle |
 | Soft Paper File Folder Shuffle.mp3 | 3.0 s | Case folder pages shuffle and settle on a desk in a close dry room |
 | Soft Paper Page Smoothing.mp3 | 2.0 s | Two thick paper pages gently smoothed flat, with a soft papery brushing close by |
@@ -433,6 +435,7 @@
 | Chocolate Foil Wrapper Crinkle.mp3 | 2.5 s | A chocolate foil wrapper peeled slowly and crumpled in a loose hand |
 | Cinematic Paper Tear Impact.mp3 | 3.0 s | A crisp fibrous paper tear snaps with woody body and a short dry tail |
 | Clipboard Knock Paper Slide.mp3 | 1.5 s | Plastic clipboard set onto counter with light knock and soft paper slide |
+| Clipboard Paper Rustle Tick.mp3 | 1.5 s | A clipboard is placed flat on a wooden desk with paper rustle and a plastic clip tick |
 | Cloth Bag Paper Rustle.mp3 | 3.0 s | Cloth bag shifting and papers fluttering with quick delicate soft friction |
 | Cloth Fold Paper Turn.mp3 | 2.0 s | Soft cloth folding and a light paper page turning on a wooden table |
 | Cloth Laid On Ceramic.mp3 | 2.0 s | Light cloth laid flat on ceramic, soft papery contact with a faint glass tap |

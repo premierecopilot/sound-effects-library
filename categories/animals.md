@@ -1,6 +1,6 @@
 # Animals
 
-81 sounds.
+84 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -66,12 +66,15 @@
 | Horse Hooves On Dirt.mp3 | 5.0 s | Steady horse hooves walking on packed dirt with leathery tack creaking underneath |
 | Horse Hooves on Planks.mp3 | 4.0 s | A small horse's hooves clip-clop carefully on wooden planks with a harness jingle |
 | Horse Hooves Trotting Dirt.mp3 | 5.0 s | Horse hooves trot on hard dirt with uneven rhythm and muffled leather |
+| Horses Stamping Dirt Pen.mp3 | 3.0 s | Horses stamp and shuffle hooves on packed dirt, releasing soft dust in an outdoor pen |
 | Light Pig Snort Oink.mp3 | 2.0 s | Quick nasal oink with light snorting texture from a close pig |
 | Low Muffled Pig Grunt.mp3 | 1.5 s | Short nasal animal vocal with soft chest resonance from a pig |
+| Multiple Horses Trotting Frost.mp3 | 5.0 s | Several horses trot across hard frozen ground with crisp rhythmic hoof strikes outdoors |
 | Sheep Grazing Grass.mp3 | 3.0 s | Sheep graze in grass, pulling blades with soft hoof pressure and wool movement |
 | Single Sheep Bleat.mp3 | 3.0 s | A single sheep bleating from a moderate distance across an open outdoor space |
 | Soft Pig Oink.mp3 | 2.0 s | Short nasal pig grunt with a light snort, close and dry |
 | Trotting Hooves Approach.mp3 | 4.5 s | Horse hooves clopping on dry sand at a trot approaching the listener |
+| Trotting Horse Hooves Grass.mp3 | 4.0 s | Steady horse hooves trot with soft thuds across dry grassy ground, moving left to right |
 | Woolly Sheep Bleat.mp3 | 4.0 s | A woolly sheep shifting its weight and softly bleating in an outdoor pasture |
 
 ## Insects

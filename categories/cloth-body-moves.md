@@ -1,6 +1,6 @@
 # Cloth & Body Moves
 
-659 sounds.
+669 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -16,6 +16,7 @@
 | Apron Strings Tied Knot.mp3 | 3.0 s | Crisp cotton rustling as strings are pulled firmly and a knot snaps shut |
 | Baby Bassinet Stirring.mp3 | 4.0 s | Tiny fabric shifts, a small wicker squeak, and quiet blanket rustling |
 | Banner Fabric Flap Slap.mp3 | 2.0 s | Heavy vinyl banner cloth slapping outdoors with quick decay and soft body |
+| Bare Feet Rug Press.mp3 | 2.0 s | Bare feet and hands press softly onto a thick woven rug with a muted fabric compression |
 | Basket Handle Handover.mp3 | 2.0 s | Woven basket fabric rustling with light wooden handle contact and a short tail |
 | Batting Glove Snap.mp3 | 1.5 s | A batting glove snaps sharply against a leather strap with a tight fabric crack |
 | Beekeeper Hive Handling.mp3 | 3.0 s | Protective suit fabric shifts while wooden hive boxes are handled gently nearby |
@@ -31,9 +32,11 @@
 | Canvas Curtain Rail Swish.mp3 | 2.0 s | Soft canvas curtain whisking quickly across a metal rail with airy fabric movement |
 | Canvas Drag Wooden Floor.mp3 | 2.0 s | Thick canvas fabric is dragged quickly across a wooden floor with a swish |
 | Canvas Fire Hose Unroll.mp3 | 3.5 s | A heavy canvas fire hose unrolls across packed soil, leaves and gravel |
+| Canvas Hammock Creak Shift.mp3 | 2.0 s | Canvas and rope creak softly as weight shifts, followed by a wooden hook knock |
 | Canvas Hose Dragged Gravel.mp3 | 4.0 s | A coiled canvas hose is dragged slowly across loose outdoor gravel |
 | Canvas Jacket Steel Crouch.mp3 | 2.5 s | A thick canvas jacket rustles as someone crouches onto cold steel |
 | Canvas Net Stone Thump.mp3 | 2.0 s | Coarse canvas net snaps over stone with rope rattle and dull thump |
+| Canvas Sleeve Overhead Rustle.mp3 | 2.5 s | Canvas fabric drawn smoothly overhead, rustling lightly against a wooden rack |
 | Canvas Sleeve Whisper.mp3 | 2.0 s | Stiff canvas jacket sleeve rubbing slowly against itself, soft fabric whisper |
 | Canvas Table Swish.mp3 | 2.5 s | A heavy canvas sheet is dragged quickly across a wooden table surface |
 | Canvas Tent Fabric Scuffle.mp3 | 3.0 s | Nylon tent canvas scrapes against skin and ground in quick staggered scuffles |
@@ -86,6 +89,7 @@
 | Cotton Cloth Table Brush.mp3 | 2.0 s | Soft cotton cloth brushes a wooden table with light fabric warmth |
 | Cotton Cloth Wipe.mp3 | 3.0 s | Soft cotton cloth wipes a glossy surface with gentle circular swishes |
 | Cotton Collar Brush Rustle.mp3 | 2.0 s | A soft cotton shirt collar brushing lightly against skin with fabric rustle |
+| Cotton Dress Soft Rustle.mp3 | 2.0 s | A straw hat brim and cotton dress rustle softly as the fabric shifts in a garden |
 | Cotton Fabric Lift Unfold.mp3 | 3.0 s | Airy cotton fabric lifting and unfolding with a gentle falling fibrous texture |
 | Cotton Fabric Surface Brush.mp3 | 2.0 s | Soft cotton cloth brushing gently across a hard surface with a short natural tail |
 | Cotton Garment Metal Slide.mp3 | 2.5 s | Dark cotton garment folded and laid over metal, soft fabric slide and settle |
@@ -289,6 +293,7 @@
 | Soft Cloth Rustle Bump.mp3 | 2.0 s | Soft costume fabric rustle with a muted low-mid bump and short decay |
 | Soft Cloth Shift Settle.mp3 | 2.0 s | Soft fabric shifts and a light wooden touch settle in a dry space |
 | Soft Cloth Whoosh Transition.mp3 | 4.0 s | Muted wool fabric pushed forward with a gentle low-mid swell |
+| Soft Cloth Wooden Slide.mp3 | 2.5 s | A soft cloth gently slides across a wooden table, ending in a long exhale |
 | Soft Clothing Embrace Rustle.mp3 | 2.2 s | Gentle clothing rustle and fabric friction as two bodies embrace briefly |
 | Soft Cotton Curtain Swish.mp3 | 4.0 s | Cotton curtain drawn slowly along a wooden rail with a soft airy swish |
 | Soft Curtain Slide Downer.mp3 | 5.0 s | Fine cotton curtain slides slowly down a wooden rail with a falling pitch |
@@ -450,6 +455,7 @@
 | Fingertips Sliding On Tile.mp3 | 2.5 s | Fingertips tapping and sliding across glazed ceramic tile with crisp clicks |
 | Fingertips Touching Porcelain.mp3 | 3.0 s | Fingertips lightly touching cold glazed porcelain with soft skin friction |
 | Firm Hands Clasp Pop.mp3 | 2.0 s | Hands clasp firmly with compressed skin contact and a slight knuckle pop |
+| Firm Knuckle Wood Squeeze.mp3 | 2.0 s | Hands tightening their grip on worn wooden bars with a soft timber creak |
 | Firm Porcelain Grip Shift.mp3 | 3.0 s | Hand firmly gripping cold porcelain with skin friction and a tight grip shift |
 | Gentle Cheek Palm Glide.mp3 | 6.0 s | Palms gliding slowly along cheeks with soft skin friction and gentle smearing |
 | Gentle Knee Adjustment Touch.mp3 | 3.0 s | Soft fabric rustle and faint skin contact as hands gently reposition a knee |
@@ -509,6 +515,7 @@
 | Muffled Hand Cover Thud.mp3 | 3.0 s | A hand covers fabric with a soft compression and dull muffled thud |
 | Muted Palm Clap Tap.mp3 | 1.8 s | Two soft palms meet in a muted, clap-like tap with a dense low body and short tail |
 | Open Ground Hand Clap.mp3 | 2.5 s | A sharp hand clap on open dusty ground with a tight woody body |
+| Open Palm Foam Smack.mp3 | 3.0 s | Two open palms slap a padded foam target with a dull, leathery, damped smack |
 | Open Palm Table Slap.mp3 | 2.0 s | Open palm slapping a tabletop with crisp skin contact and light thump |
 | Padded Glove Clap.mp3 | 2.5 s | Two padded leather gloves meet in midair with a sharp, flat clap |
 | Palm Brush Polished Paint.mp3 | 3.0 s | Palm gliding across smooth polished paint with gentle friction and quick fade |
@@ -537,6 +544,7 @@
 | Sharp Plastic Hand Grab.mp3 | 1.2 s | A hand sharply grabs plastic with a distinct snap and quick decay |
 | Sharp Woody Finger Point.mp3 | 1.0 s | A crisp, precise finger point with a woody texture and quick definite attack |
 | Shell Gathering Sand Clicks.mp3 | 3.0 s | Hands collecting small shells from wet sand with gritty damp movement |
+| Single Knuckle Wood Rap.mp3 | 2.0 s | A knuckle taps a solid hardwood pew back, producing a dry, short wooden knock |
 | Skin Clap Palms Slap.mp3 | 1.5 s | Two palms slapping together with a bright skin-on-skin attack and quick tail |
 | Skin Hand Thump.mp3 | 1.5 s | A hand lands once on a wooden tabletop with a muted thump |
 | Slate Gripped Cloth Creak.mp3 | 2.0 s | Hands grip a painted wooden slate with a soft wood creak and cloth rustle |
@@ -639,6 +647,7 @@
 | Foam Pad Frame Thud.mp3 | 2.0 s | Dense foam padding presses against metal with a muted soft fibrous thud |
 | Hemp Rope Cut Falling.mp3 | 2.5 s | Thick hemp rope cut and falling slack onto dusty ground |
 | Light Head Turn Whoosh.mp3 | 1.0 s | A brief air whoosh with faint cloth rustle as a head turns |
+| Loose Rope Slapping Mast.mp3 | 3.0 s | Loose rope slaps against a metal mast with wood and metal clatter in a light breeze |
 | Metal Pot Set Down.mp3 | 2.0 s | A small metal pot placed on a wooden counter while cloth rustles nearby |
 | Metal Railing Rattle.mp3 | 2.0 s | A hand runs along a metal mesh railing, producing a light metallic rattle |
 | Mic Stand Metal Flex.mp3 | 2.0 s | Light metal stand flexes with a tiny click and dry metallic midrange |
@@ -646,6 +655,7 @@
 | Player Diving Floor Slap.mp3 | 2.5 s | Cloth slapping and a padded body thudding onto a wooden court floor |
 | Rope Dragged Earth Scrape.mp3 | 3.0 s | Thick braided rope dragged slowly across packed earth with rough friction |
 | Rope Net Hauling Riser.mp3 | 7.0 s | Taut rope and mesh netting being hauled upward with subtle wooden resonance |
+| Rope Tapping Wooden Mast.mp3 | 3.0 s | Loose rope lines knock rhythmically against a tall wooden mast in a harbor |
 | Rubbery Silicone Mask Flex.mp3 | 2.5 s | Soft rubbery silicone flexes with a faint electronic hum, gentle and dry |
 | Silicone Mask Handling Hum.mp3 | 2.5 s | Soft rubbery silicone flexes with a faint electronic hum and smooth decay |
 | Stomach Growl Low Rumble.mp3 | 3.5 s | A close organic stomach growl with deep low rumble and slow swell |

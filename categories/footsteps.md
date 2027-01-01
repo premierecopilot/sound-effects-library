@@ -1,6 +1,6 @@
 # Footsteps
 
-355 sounds.
+360 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -20,6 +20,7 @@
 | Footsteps On Autumn Leaves.mp3 | 3.0 s | Relaxed footsteps crunching lightly through dry autumn leaves with gentle rustle |
 | Forest Floor Footsteps.mp3 | 3.0 s | Two earthy heel and toe steps crunch through leaf litter and packed soil |
 | Fresh Snow Footsteps Squeak.mp3 | 4.0 s | Boots compress crisp fresh snow with soft crunches and alternating squeaks outdoors |
+| Frosted Grass Hoof Crunch.mp3 | 2.0 s | A horseshoe crunches through frost-hardened grass and ice crystals, then settles softly |
 | Grass Block Footsteps.mp3 | 4.0 s | Four soft footsteps cross grassy ground with an earthy and even pace |
 | Grass Footsteps Rustle.mp3 | 5.0 s | Two people walking through dry tall grass with crisp straw-like rustling |
 | Grass Footsteps Walking Pairs.mp3 | 6.0 s | Several pairs of footsteps walk across lawn grass with soft turf crunching |
@@ -69,6 +70,7 @@
 | Heavy Hoof Thud Landing.mp3 | 3.5 s | A heavy hoof lands on sand, followed by a wooden pole rattling briefly |
 | Hurried Gravel Running Steps.mp3 | 2.5 s | Hurried running steps crunch across loose gravel with light sole pressure |
 | Leather Boot Dirt Shuffle.mp3 | 1.5 s | A soft leather boot shuffles on packed dirt, leaving a short muted scuff |
+| Leather Boot Frozen Dirt.mp3 | 2.0 s | A firm leather boot steps onto frozen compacted dirt with a short crunch |
 | Light Footstep Gravel Ground.mp3 | 1.5 s | A single light footstep lands on soft ground with faint gravel grit |
 | Light Footsteps On Dirt.mp3 | 4.5 s | Light shoe scuffs and small gravel crunches while walking on dry dusty dirt |
 | Marching Boots On Gravel.mp3 | 5.0 s | Synchronized boots march on gravel with heavy rhythmic impacts and scuffing |
@@ -195,6 +197,7 @@
 | Descending Boot Steps.mp3 | 3.0 s | Boots stepping down concrete stairs, three or four steps moving away |
 | Distant Family Footsteps Leaves.mp3 | 4.0 s | Soft unhurried footsteps on paved road with faint leaves rustling nearby |
 | Distant Rubber Sole Footsteps.mp3 | 3.0 s | Soft rubber-soled steps echo faintly across concrete in a distant hall |
+| Dog Paws Ceramic Tiles.mp3 | 3.0 s | Light dog paws click rhythmically across ceramic floor tiles with crisp short taps |
 | Dress Shoe Tile Tap.mp3 | 2.0 s | Leather dress shoe tapped once on polished tile with a crisp heel click |
 | Dry Plaster Step.mp3 | 2.0 s | Single dry step pressing broken plaster and grit on tile |
 | Fast Running Street Footsteps.mp3 | 4.0 s | Fast running footsteps hit asphalt with a firm stride and light clothing rustle |
@@ -361,6 +364,7 @@
 | Quiet Sock Tiptoe Steps.mp3 | 2.0 s | Light tiptoe steps in socks land softly on a hardwood floor |
 | Rising Wooden Stair Creaks.mp3 | 5.0 s | Creaking wooden stair steps layered into a rising airy sweep ending at a peak |
 | Rubber Sole Box Scrape.mp3 | 2.0 s | A light rubber sole scraping across a waxed wooden box top with a soft tap |
+| Running Footsteps Wooden Planks.mp3 | 2.5 s | Quick leather-soled footsteps striking aged wooden boards with a hollow knock |
 | Shoe Pivot On Wood.mp3 | 1.3 s | A shoe sole pivoting on hardwood with a soft heel settle and light friction |
 | Shoe Sole Wooden Stage.mp3 | 1.6 s | A shoe sole shifts quietly on a wooden stage floor with a soft scuff |
 | Single Footstep Wooden Floor.mp3 | 2.4 s | One soft leather footstep meets a quiet wooden floor with a slight creak |
@@ -374,6 +378,7 @@
 | Soft Felt Downer Sweep.mp3 | 4.0 s | A felt pad drags slowly across polished wood, descending and slowing gently |
 | Soft Felt Floor Drag.mp3 | 3.0 s | A soft felt pad slowly dragged across a polished wooden floor |
 | Soft Floorboard Creak Weight.mp3 | 3.0 s | A soft wooden floorboard creaks under weight with a faint squeak and short decay |
+| Soft Palms Hardwood Thud.mp3 | 2.0 s | Palms and feet land softly on hardwood, creating a muffled wooden thud |
 | Soft Shoe Wood Landing.mp3 | 1.5 s | A soft shoe sole landing on wooden floor with a warm, restrained thud |
 | Soft Sneaker Wooden Step.mp3 | 1.8 s | One subtle cushioned sneaker sole press on a wooden floor surface |
 | Soft Stadium Floor Stomp.mp3 | 3.0 s | A single soft stomp on a wooden platform with a short reverberant tail |
