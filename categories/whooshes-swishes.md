@@ -1,6 +1,6 @@
 # Whooshes & Swishes
 
-627 sounds.
+628 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -21,6 +21,7 @@
 | Airy Fabric Whoosh.mp3 | 4.0 s | Soft airy whoosh of brushed fabric and air sweeping across the stereo field |
 | Airy Fast Whoosh.mp3 | 3.0 s | Brushed fabric swishing quickly through the air, soft and intimate |
 | Airy Grain Swish Pass.mp3 | 3.0 s | Grains shifting in a soft airy papery swish, accelerating into a pass |
+| Airy Nylon Bag Swish.mp3 | 3.5 s | A lightweight nylon bag swings once through open air, with a quick airy swish fading away |
 | Airy Reverse Fabric Swish.mp3 | 3.0 s | Reverse swish building backward into a gentle arrival with airy fabric texture |
 | Airy Rising Cardboard Swish.mp3 | 4.0 s | Air pulled through a thin cardboard tube, accelerating to a gentle airy peak |
 | Airy Rising Rope Swish.mp3 | 6.0 s | A thin rope pulled taut through a wooden pulley, accelerating into a clean fade |

@@ -1,6 +1,6 @@
 # Nature & Weather
 
-168 sounds.
+169 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -43,6 +43,7 @@
 | Airy Blossom Petal Whoosh.mp3 | 3.0 s | Delicate petals and light branch rustle drift through an open airy space |
 | Airy Branch Gust Rustle.mp3 | 4.0 s | Light gust moving through dry leafy branches, accelerating then fading into open air |
 | Airy Foliage Wind Swish.mp3 | 3.0 s | Wind rushing through dense leafy branches with a clean airy swish |
+| Airy Leaves Swept Gravel.mp3 | 5.0 s | Dry autumn leaves swept across loose gravel outdoors, rising then fading away |
 | Bamboo Lanterns Knock.mp3 | 3.0 s | Dry bamboo lanterns swaying on cord with hollow knocks and soft rustle |
 | Body Thud Into Leaves.mp3 | 4.0 s | A soft body thuds into leaves and branches with rustling foliage nearby |
 | Breeze Through Lone Tree.mp3 | 3.0 s | Light branches and dry leaves rustle softly in a gentle breeze outdoors |

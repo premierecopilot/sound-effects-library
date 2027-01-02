@@ -1,6 +1,6 @@
 # Clicks & UI
 
-598 sounds.
+599 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -38,6 +38,7 @@
 | Finger Taps Metal Mic.mp3 | 2.0 s | Two firm finger taps on a metal microphone grille with a thumpy body |
 | Game Cartridge Console Insert.mp3 | 2.0 s | A plastic game cartridge is pushed firmly into a console slot, with a brief spring rattle |
 | Gentle Plastic Device Handling.mp3 | 2.0 s | Delicate grip creaks and a light touch on a small hollow plastic device |
+| Laptop Lid Soft Close.mp3 | 2.0 s | A metal and plastic laptop lid gently closes onto its keyboard base with a tiny settle |
 | Lens Cap Snap Shut.mp3 | 2.5 s | A metal lens cap snaps shut onto a glass housing with a bright, crisp click |
 | Mechanical Camera Shutter Click.mp3 | 1.5 s | Precise metallic shutter click with crisp transient and instant dry decay |
 | Mechanical Shutter Clicks Swish.mp3 | 3.0 s | Two quick mechanical camera shutter clicks leading into a soft airy swish |

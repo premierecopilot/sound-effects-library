@@ -1,6 +1,6 @@
 # Dings & Notifications
 
-242 sounds.
+243 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -225,6 +225,7 @@
 | Loose Coins Ceramic Dish.mp3 | 2.5 s | A handful of loose coins drops into a ceramic dish with bright metallic ringing |
 | Metal Coin Glass Set.mp3 | 2.0 s | A small metal coin is set down on a glass tabletop with a bright ringing tail |
 | Metal Coin Wooden Strike.mp3 | 3.0 s | A solid metal coin drops onto a thick wooden table with a bright metallic strike |
+| Metal Coins Clinking Tray.mp3 | 2.0 s | Small metal coins tip slowly onto a felt-covered wooden tray, producing bright clinks |
 | Metallic Coin Tick Cluster.mp3 | 3.0 s | Light steel and coin clicks cluster together with sharp attacks and a bright tail |
 | Muted Cash Register Thock.mp3 | 3.0 s | Muted register-style thock with rounded attack and a short warehouse-like decay |
 | Punchy Cash Register Hit.mp3 | 2.5 s | Sharp mechanical cash register tick with woody body and a brief airy tail |

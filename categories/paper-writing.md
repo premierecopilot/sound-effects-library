@@ -1,6 +1,6 @@
 # Paper & Writing
 
-530 sounds.
+535 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -42,6 +42,7 @@
 | Cardboard Cups Nudged Table.mp3 | 2.0 s | Stacked cardboard cups get nudged on a wooden table with a dry paper knock and scuff |
 | Cardboard Drum Roll.mp3 | 2.5 s | Cardboard drum roll played briefly on a wooden table with rapid light taps |
 | Cardboard Egg Carton Tap.mp3 | 2.0 s | Soft cardboard egg carton taps with a dry papery thump |
+| Cardboard Flap Fold Tap.mp3 | 2.0 s | A soft cardboard box flap is folded shut on a wooden tabletop with light paper rustle and a small tap |
 | Cardboard Flap Fold Thump.mp3 | 2.5 s | A soft cardboard flap folds shut on a wooden shelf with a light paper rustle |
 | Cardboard Flap Fold.mp3 | 2.5 s | Stiff cardboard flap bending with a dull, muffled crease sound |
 | Cardboard Flap Paper Rustle.mp3 | 2.5 s | A cardboard flap lifts and settles on paper invoices with quick dry rustling |
@@ -315,6 +316,7 @@
 |---|---|---|
 | Adding Machine Keys Scratch.mp3 | 3.0 s | Crisp adding-machine keys clatter followed by a pencil scratch on paper |
 | Ballpoint Pen Clicks.mp3 | 1.5 s | Ballpoint pen clicked twice on smooth hardwood desk with crisp plastic attack |
+| Ballpoint Pen Desk Click.mp3 | 1.5 s | A ballpoint pen clicks twice against a hard plastic desk edge in a dry space |
 | Ballpoint Pen Handwriting Scratch.mp3 | 4.0 s | A ballpoint pen scratching steadily across paper on a wooden desk with light pauses |
 | Ballpoint Pen Looping Line.mp3 | 4.0 s | A black ballpoint pen drawing continuous loops on heavy paper with scratchy friction |
 | Ballpoint Pen Notebook Tap.mp3 | 1.2 s | Ballpoint pen set down on a spiral notebook with paper and plastic contact |
@@ -400,6 +402,8 @@
 | Single Eraser Drag Wood.mp3 | 1.5 s | A dry rubber eraser dragged once across a wooden tabletop with a soft fade |
 | Smooth Paper Marker Line.mp3 | 2.0 s | Felt marker draws a steady line on smooth paper with soft squeak |
 | Soft Brush Pigment Dabs.mp3 | 2.5 s | A soft synthetic paint brush dabs pigment twice onto a small plastic surface |
+| Soft Cloth Brush Swish.mp3 | 2.0 s | A soft cloth-wrapped brush gliding across a smooth matte cardboard sheet |
+| Soft Ink Brush Stroke.mp3 | 2.0 s | A calligraphy brush drags ink across rice paper with a soft rasp |
 | Soft Marker Paper Swipe.mp3 | 3.0 s | Soft marker dragged across paper with dry friction and short tail |
 | Soft Pencil Desk Tap.mp3 | 1.5 s | A soft pencil taps a wooden desk with a crisp dry attack and very short tail |
 | Soft Rubber Pen Tap.mp3 | 2.5 s | A rubber-tipped pen taps once on glass, leaving a brief clean ring |
@@ -493,6 +497,7 @@
 | Paper Film Reel Rustle.mp3 | 2.0 s | Paper film reel rolled between two fingers with a crisp, tactile rustle |
 | Paper Flap Peel.mp3 | 1.5 s | Fingers peel a cardboard flap, with thin paper tearing and tiny foil crinkle |
 | Paper Flex Lift.mp3 | 2.0 s | A sheet of paper flexes and flutters softly in dry desert air |
+| Paper Fold Crease Settle.mp3 | 2.0 s | A thin sheet of paper is folded once and set flat with a quick crease |
 | Paper Fold Flat Slap.mp3 | 2.2 s | A sheet of paper folded slowly and set down on a wooden table with a crinkle |
 | Paper Folder Latch Click.mp3 | 2.0 s | Paper slides open from a folder followed by a crisp mechanical latch click |
 | Paper Folder Slap Flip.mp3 | 1.5 s | Paper folder flipped open on glass with a quick papery slap |

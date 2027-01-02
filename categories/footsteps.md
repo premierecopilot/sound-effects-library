@@ -1,6 +1,6 @@
 # Footsteps
 
-360 sounds.
+361 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -394,6 +394,7 @@
 | Tiptoe Wooden Footstep Taps.mp3 | 4.0 s | Light tiptoeing footsteps tapping on wood with a dry, rhythmic pattern |
 | Trainer Steps Wooden Floor.mp3 | 3.0 s | Rubber-soled trainers walking steadily across a polished wooden gym floor |
 | Wet Sandals Boardwalk River.mp3 | 4.0 s | Wet rubber sandals slap down onto a wooden boardwalk beside gently trickling river water |
+| Wooden Boardwalk Case Creak.mp3 | 4.0 s | Rolling case wheels creak rhythmically over light wooden boardwalk planks in an open outdoor space |
 | Wooden Dance Floor Steps.mp3 | 2.0 s | Two confident footsteps on wooden planks, heel-toe with creaking boards |
 | Wooden Plank Footsteps.mp3 | 4.0 s | Four soft creaking steps cross wooden planks with a steady natural pace |
 | Wooden Staircase Descending Whoosh.mp3 | 4.0 s | Creaking wooden steps blend with falling air pressure in a narrow damp stairwell |

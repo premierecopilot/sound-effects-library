@@ -1,6 +1,6 @@
 # Food & Drinks
 
-400 sounds.
+406 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -202,6 +202,7 @@
 | Ladle Scraping Curry Sauce.mp3 | 4.0 s | A metal ladle slowly stirs and scrapes thick sauce inside a steel pan |
 | Ladle Stir Metal Pot.mp3 | 3.0 s | A ladle stirs once in a metal pot with warm stainless resonance |
 | Leaf Parcel Steamer Settle.mp3 | 6.0 s | A leaf-wrapped parcel rustles and clinks softly into a metal steamer |
+| Light Spoon Ceramic Tap.mp3 | 2.5 s | A metal spoon gently taps a small ceramic dish once with a short dry ring |
 | Marrow Bone Knock.mp3 | 2.0 s | A marrow bone is placed on a wooden board with a soft wooden knock |
 | Metal Baking Tray Rattle.mp3 | 3.0 s | Metal tray sliding on steel runners, rattling to a firm metallic stop |
 | Metal Cup Tink.mp3 | 2.0 s | Thin metal cup tapped lightly against metal with a small sip of water |
@@ -217,6 +218,7 @@
 | Metal Spoon Rice Scoop.mp3 | 3.0 s | Metal spoon scooping rice from a steel bowl with a grainy scrape |
 | Metal Spoon Stirring Pan.mp3 | 6.0 s | A metal spoon stirs and scrapes a hot pan with gritty steel contact |
 | Metal Spoon Swish.mp3 | 3.4 s | A light metal spoon flicked quickly through open air with a shimmer |
+| Metal Tongs Ceramic Clink.mp3 | 1.5 s | Metal tongs clink lightly against a ceramic plate with a bright short ring |
 | Metal Tongs Double Click.mp3 | 2.0 s | Metal tongs click twice against ceramic as soft food settles on the plate |
 | Metal Tongs Grill Clink.mp3 | 1.8 s | Metal tongs lifted and set down on a cast iron grill, one ringing clink |
 | Metal Utensil Foam Scrape.mp3 | 2.0 s | A perforated metal utensil slowly scrapes across a foam container rim with a soft crinkle |
@@ -318,8 +320,10 @@
 | Espresso Steam Wand Hiss.mp3 | 4.0 s | Pressurized steam hisses from a machine wand into a paper cup with a low hum |
 | Fine Coffee Grounds Pour.mp3 | 4.0 s | Fine ground coffee pours steadily into a brass bowl with a soft airy sheen |
 | Foamy Beer Pour Fizz.mp3 | 3.0 s | Beer fizzes and bubbles into a glass with soft glass resonance |
+| Glass Bottles Clinking Pour.mp3 | 4.0 s | Glass bottles clink lightly, then liquid pours steadily into a tin cup with sips |
 | Glass Drinking Swallow Gulps.mp3 | 3.0 s | Someone drinking from a glass, water lift, soft swallows and small ripple |
 | Glass Stopper Liquid Pour.mp3 | 4.0 s | A glass stopper lifts from a vial and liquid trickles slowly into a ceramic cup |
+| Granular Tea Leaves Pour.mp3 | 3.0 s | Dried tea leaves pour softly from ceramic into a glass teapot with faint resonance |
 | Group Plastic Bottles Drink.mp3 | 2.5 s | Several plastic bottles tilt and settle with subtle liquid sloshing and soft flexing |
 | Ice Cubes Clinking Cup.mp3 | 2.0 s | Two small ice cubes clink together inside a plastic cup with a bright shimmer |
 | Lighter Flick Cork Pop.mp3 | 2.0 s | A small metal lighter scrape is followed by a tight champagne cork pop with fizz |
@@ -338,6 +342,7 @@
 | Plastic Cup Liquid Slosh.mp3 | 2.0 s | A plastic cup tilts as liquid swirls softly inside with a few ice rattles |
 | Plastic Water Bottle Handling.mp3 | 2.0 s | Plastic water bottle crinkling in hand with a small cap tap |
 | Single Bottle Tilt Sip.mp3 | 2.0 s | A plastic bottle tilts with a quiet liquid shift and a soft container creak |
+| Smooth Liquid Pour Gurgle.mp3 | 3.0 s | Amber liquid pours smoothly from a glass teapot into a ceramic cup |
 | Soda Can Tab Crack.mp3 | 2.0 s | A sharp carbonated soda can tab cracks open with a bright metallic snap and fizzy spray |
 | Squeeze Bottle Creamy Drizzle.mp3 | 3.0 s | Plastic bottle squeezed, thick creamy sauce drizzling out in a glossy ribbon |
 | Squeezed Fruit Trickle.mp3 | 2.0 s | A small fruit is gently squeezed, releasing milky liquid with a soft wet trickle |
@@ -400,6 +405,7 @@
 | Sauce Spread Wet Smear.mp3 | 3.0 s | Thick tomato sauce is spread across smooth dough with a wet soft smear |
 | Soft Brush Dough Stroke.mp3 | 2.0 s | A soft silicone brush gently strokes across smooth dough with a quiet wet friction |
 | Soft Dough Drop Taps.mp3 | 3.0 s | Four soft doughy taps drop in quick succession onto a surface |
+| Soft Tea Leaves Tumble.mp3 | 2.0 s | Dry tea leaves tumble lightly out of a small ceramic bowl onto a flat surface |
 | Spice Paste Kneading Squelch.mp3 | 4.0 s | Dense spice paste squelches and cloth wraps around in a close kitchen |
 | Spice Powder Sprinkle Sizzle.mp3 | 2.5 s | Fine powder sprinkled over a hot pan with tiny crackling sizzle bursts |
 | Spices Pouring Plastic Clatter.mp3 | 3.0 s | Toasted spices poured from metal bowl into plastic cup, grains clattering on plastic |

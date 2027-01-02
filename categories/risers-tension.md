@@ -1,6 +1,6 @@
 # Risers & Tension
 
-251 sounds.
+254 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -24,6 +24,7 @@
 | Bowed Cymbal Airy Swell.mp3 | 4.5 s | Soft airy swell of a felt covered cymbal drawn with a bow, gently rising |
 | Bowed Cymbal Rising Riser.mp3 | 5.0 s | Bowed metal cymbal edge and stretching rubber band create a rising tension build |
 | Bowed Drone Rising Swell.mp3 | 5.0 s | Filtered wooden bowed drone rises steadily upward to a single peak |
+| Bowed Metal Air Riser.mp3 | 6.0 s | A bowed metal plate and breathy air through cardboard build steadily toward a single peak |
 | Bowed Metal Riser.mp3 | 6.0 s | Deep bowed metal swells upward from low rumble into a thin strained high tone |
 | Bowed Wire Board Riser.mp3 | 6.0 s | Bowed metal wire drawn over a taut wooden board, rising steadily to one peak |
 | Brass Bowl Rising Riser.mp3 | 8.0 s | A struck brass bowl glides steadily upward in pitch, ending in a wide hall tail |
@@ -140,6 +141,7 @@
 | Smooth Synthetic Tension Riser.mp3 | 4.0 s | A smooth synthetic tonal swell rising steadily over about one second |
 | Soft Air Riser.mp3 | 5.0 s | A gentle air and felt friction swell rising to one peak, then fading cleanly |
 | Soft Airy Rising Swell.mp3 | 4.0 s | Soft breathy air and faint hushed vocal-like texture swelling to one gentle peak |
+| Soft Bronze Bowl Swell.mp3 | 4.0 s | A struck singing bowl and dry wooden bell rise gently into a warm swell |
 | Soft Brushed Cymbal Swell.mp3 | 3.5 s | A gentle brushed brass cymbal swell rising slowly in a small close room |
 | Street Ambience Rising Swell.mp3 | 3.0 s | Ambient street noise rising in a gentle swell with smooth balanced spectrum |
 | Synth Riser Build Up.mp3 | 3.0 s | Ascending synthesizer sweep rising in tension and cutting off abruptly |
@@ -226,6 +228,7 @@
 | Airy Reverse Cymbal Riser.mp3 | 3.0 s | Filtered airy texture accelerating upward to one soft peak with warm body |
 | Bowed Bass Reverse Swell.mp3 | 6.0 s | A bowed upright double bass string swells upward into a wide stone room |
 | Brass Cymbal Reverse Swell.mp3 | 5.0 s | A tightly wound brass cymbal is drawn across a wooden floor in a rising swell |
+| Breathy Reverse Air Swell.mp3 | 6.0 s | A slow rising swell of low breathy air drifting through a dark wooden hallway |
 | Cold Reverse Air Drone.mp3 | 6.0 s | Slow reverse swell of hollow room air rising toward one quiet dark peak |
 | Eerie Reverse Sweep Drone.mp3 | 5.0 s | Slow eerie reverse sweep fading downward over a deep low drone, then silence |
 | Eerie Reverse Tone Rise.mp3 | 3.0 s | Eerie reverse tone with detuned warmth rises into a dead stop |

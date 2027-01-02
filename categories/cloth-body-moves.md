@@ -1,6 +1,6 @@
 # Cloth & Body Moves
 
-669 sounds.
+672 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -211,6 +211,7 @@
 | Light Cloth Settle Shift.mp3 | 2.0 s | A light cloth shifting and settling softly with a gentle attack and short tail |
 | Light Cotton Hand Rustle.mp3 | 3.0 s | Light cotton fabric rustles with small hand movements, soft and uneven |
 | Linen Cloth Rustle Tap.mp3 | 3.0 s | Soft linen cloth rustles while a light plastic bag gets tapped |
+| Linen Curtain Rustle Pull.mp3 | 2.0 s | A folded linen curtain is pulled by hand along a brass rail with a gentle close room tail |
 | Linen Shift Wooden Surface.mp3 | 2.0 s | Light linen slides across a wooden surface with a brief natural tail |
 | Linen Sleeve Brush.mp3 | 3.0 s | Soft linen sleeve brushing across a rough wool robe with a gentle rustle |
 | Linen Tablecloth Smooth Rustle.mp3 | 2.0 s | Linen tablecloth smoothed flat over a round table, with soft fabric rustle |
@@ -612,6 +613,7 @@
 | Leather Grip Tightening.mp3 | 2.0 s | Fingers tightening around a worn leather grip with creaking hide |
 | Leather Handbag Strap Swing.mp3 | 1.5 s | Leather handbag strap swung over a shoulder with creaking and a buckle tap |
 | Leather Jacket Brush Crinkle.mp3 | 2.0 s | Leather jacket brushing wood with soft crinkle and a metal clip tick |
+| Leather Jacket Chair Whump.mp3 | 2.0 s | A heavy leather jacket tossed onto a wooden chair back, with a soft knock |
 | Leather Saddle Creak.mp3 | 2.5 s | A soft leather saddle creaks as a rider settles onto a wooden frame |
 | Leather Seat Creak Steering.mp3 | 2.5 s | Leather seat shifts under weight with a faint creak and hands gripping wheel |
 | Leather Seat Creak.mp3 | 2.5 s | Soft leather car seat creak and cloth rustle as someone shifts inside a vehicle |
@@ -675,6 +677,7 @@
 | Backpack Zipper Pull Rustle.mp3 | 2.0 s | Plastic backpack zipper pull and clothing rustle as a shoulder strap is lifted |
 | Braided Rope Tied Jerrycan.mp3 | 2.0 s | Stiff braided nylon rope looped and tied around a plastic jerrycan |
 | Canvas Strap Lift Slide.mp3 | 2.0 s | Canvas strap slides softly across the floor as it is lifted, buckle clinking |
+| Chain Links Pocket Rustle.mp3 | 2.5 s | Heavy iron chain links slide slowly into thick cloth, producing a soft muffled metallic rustle |
 | Equipment Case Rustle.mp3 | 3.0 s | Padded dividers shift and a camera lifts with soft strap friction and buckle tick |
 | Glass Bangle Jingle Cluster.mp3 | 4.0 s | Delicate glass bangles jingle together on a wrist with crisp high detail |
 | Gold Chain Bracelet Rustle.mp3 | 2.0 s | A delicate gold chain and bracelet rustling with a tiny crystalline shimmer |

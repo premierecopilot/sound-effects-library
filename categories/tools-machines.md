@@ -1,6 +1,6 @@
 # Tools & Machines
 
-536 sounds.
+544 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -130,6 +130,7 @@
 | Metal Rod Tap Ring.mp3 | 3.0 s | A metal rod taps a solar panel frame outdoors, leaving a short metallic ring |
 | Metal Tool Snap.mp3 | 1.2 s | A single metal tool snaps with a thin ring and a compact thock |
 | Metal Tool Stone Tap.mp3 | 2.0 s | Small metal tool tapping twice on a stone block with a crisp wooden-sounding click |
+| Metal Tool Wood Knock.mp3 | 2.0 s | A glossy metal tool is set onto a wooden table with a hard knock and rattle |
 | Metal Wrench Workbench Clank.mp3 | 2.0 s | A metal wrench clanks against a steel workbench with a sharp forged ring |
 | Metallic Pickaxe Click.mp3 | 1.3 s | A compact crisp click with slightly metallic muted wooden undertone |
 | Metallic Stone Tool Clang.mp3 | 3.0 s | A forged metal tool strikes stone with a sharp, dense clang and hall echo |
@@ -170,6 +171,7 @@
 | Soft Padded Mallet Taps.mp3 | 2.0 s | A padded wooden mallet taps twice on thick leather with a muffled attack |
 | Soft Pickaxe Stone Tap.mp3 | 1.5 s | A muted pickaxe tap on rock with a faint metallic residue and brief tail |
 | Soft Rubber Mallet Tap.mp3 | 1.5 s | A soft rubber mallet taps a thick wooden board with a dull, damped knock |
+| Spade Digging Dragged Chain.mp3 | 5.0 s | A metal spade digs dry soil, then a heavy iron chain drags through loose earth |
 | Springy Ratchet Wrench Clicks.mp3 | 2.5 s | Three steel detents click and release springily from a wrench |
 | Steel Fence Post Hammer.mp3 | 2.5 s | A metal hammer strikes a steel fence post with a sharp metallic ring |
 | Steel Hammer Strike Wood.mp3 | 3.0 s | Sharp steel hammer striking a wooden beam outdoors with a short slap-back echo |
@@ -238,6 +240,7 @@
 | Dented Steel Panel Clank.mp3 | 2.0 s | Dented steel panel struck once, dull resonant ring with quick attack |
 | Distant Butcher Hook Clank.mp3 | 2.0 s | Cold steel meets steel with a sharp clank and a short reverberant ring |
 | Distant Metal Chain Clang.mp3 | 3.0 s | Far-off loose chain rattles with a faint metallic ring and short echo |
+| Dragged Iron Chain Grind.mp3 | 5.0 s | A heavy iron chain slowly drags out of dry soil, links scraping through gritty earth |
 | Dull Metal Scrape Downer.mp3 | 4.0 s | Dull industrial metal scrapes downward with decelerating drag and a harsh grind |
 | Dumbbell Lowering Creak Ring.mp3 | 2.0 s | Dumbbell lowered with a soft rubber creak and a quiet steel ring |
 | Dumbbell Lowers Onto Mat.mp3 | 2.0 s | Dumbbell lowering onto rubber mat with soft metallic tick |
@@ -260,6 +263,7 @@
 | Heavy Cable Slow Fall.mp3 | 5.0 s | A heavy steel cable slowly unspools through a wooden pulley while pitch steadily drops |
 | Heavy Chain Drag Rattle.mp3 | 4.0 s | Thick rusted iron chain links scraping slowly across concrete, ending in a brief rattle |
 | Heavy Chain Gate Drop.mp3 | 3.0 s | Heavy steel chain dragged across a metal gate then dropped, links rattling |
+| Heavy Iron Chain Resonance.mp3 | 6.0 s | A heavy iron chain lifted through the air, ringing with a long metallic decay |
 | Heavy Iron Chain Settle.mp3 | 2.0 s | A heavy iron chain settles once against a dark metal cleat nearby |
 | Heavy Iron Dumbbell Clang.mp3 | 3.0 s | Clanging iron plates strike rubber gym flooring with a short metallic tail |
 | Heavy Machine Padded Thunk.mp3 | 4.5 s | Padded seat contact and steel frame resonance with a dense low thunk |
@@ -271,6 +275,7 @@
 | Heavy Reverse Gear Clunk.mp3 | 1.5 s | Heavy lever dropping into a slot with a dull metal body and fast decay |
 | Heavy Roller Table Rumble.mp3 | 4.0 s | Iron bearings and rollers turning under load, low grinding rumble with metallic rattle |
 | Heavy Safe Bolts Retracting.mp3 | 4.0 s | Thick steel bolts retracting with deep metallic clunks and a lingering tail |
+| Heavy Steel Beam Clank.mp3 | 2.5 s | A heavy steel beam drops onto a metal bracket, ringing with a short metallic tail in a workshop |
 | Hospital Cart Tray Clatter.mp3 | 3.0 s | A heavy hollow cart wheel rolls over a metal threshold, then a steel tray clatters on tile |
 | Hot Press Steam Venting.mp3 | 3.0 s | Pressurized air venting from a hot press with soft hiss and faint crackle |
 | Hot Steel Rack Ticking.mp3 | 3.0 s | Hot steel settling onto a metal rack, with faint cooling ticks and light scrape |
@@ -430,11 +435,13 @@
 | Robot Wheels Grinding Roll.mp3 | 4.0 s | Robot wheels roll slowly over wooden floorboards with a light grinding texture |
 | Robotic Servo Whir Snap.mp3 | 2.5 s | Short robotic servo motor whir ending in a crisp metallic click |
 | Roller Conveyor Rumble.mp3 | 3.0 s | Cast iron rollers turning over bearings under load, steady mechanical rumble with rattle |
+| Rotary Machine Switch On.mp3 | 2.0 s | A small rotary motor whirrs upward, ending in a crisp metallic click on vinyl |
 | Rowing Flywheel Whoosh Build.mp3 | 4.0 s | A rowing machine flywheel accelerating from slow spin to a fast rush |
 | Rusty Engine Knock Thuds.mp3 | 3.0 s | Three irregular metallic thuds of a rusty engine rod bearing in a dry garage |
 | Seat Motor Servo Chirp.mp3 | 3.0 s | A soft electric motor whirs with a small servo tick and cushion air |
 | Sewing Machine Needle Tick.mp3 | 1.5 s | A quick mechanical tick of a sewing needle on a metal plate, with light fabric rustle |
 | Sewing Machine Stitch Ticks.mp3 | 6.0 s | Rhythmic mechanical needle ticks and soft fabric pull from a sewing machine |
+| Sharp Tattoo Machine Buzz.mp3 | 4.0 s | A compact tattoo machine buzzes steadily with a small plastic housing rattle |
 | Slow Ceiling Fan Whirr.mp3 | 4.0 s | Slow wooden ceiling fan blades turning on a steel rod with soft rhythmic whirr |
 | Small Generator Rotor Hum.mp3 | 5.0 s | Smooth low rotor tone with faint metallic rattle from a small quiet generator |
 | Small Robot Servo Click.mp3 | 2.0 s | A precise tiny mechanical servo movement ending in a soft click |
@@ -442,6 +449,7 @@
 | Smooth Motor Lift Hum.mp3 | 3.0 s | Small electric motor whirring smoothly upward with a soft mechanical hum |
 | Smooth Rail Wheel Glide.mp3 | 4.0 s | A rubber wheel rolls smoothly along a metal rail with a soft mechanical hum |
 | Steady Conveyor Belt Hum.mp3 | 4.5 s | Conveyor belt running steadily with soft mechanical hum and fine repetitive vibration |
+| Steady Rotary Machine Hum.mp3 | 4.0 s | A rotary tattoo machine idles on a padded table with a dry mechanical hum |
 | Submersible Motor Spin Up.mp3 | 4.0 s | An electric submersible pump motor spins up from rest with a rising whine |
 | Throttle Grip Twist Click.mp3 | 2.0 s | Rubber throttle grip twisted briefly with a soft plastic click and cable tension |
 | Vacuum Pump Whine Cutout.mp3 | 3.5 s | Small electric vacuum pump whines briefly, then cuts out with a plastic seal click |

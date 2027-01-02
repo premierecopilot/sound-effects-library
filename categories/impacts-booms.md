@@ -1,6 +1,6 @@
 # Impacts & Booms
 
-540 sounds.
+541 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -209,6 +209,7 @@
 | Industrial Copper Steel Slam.mp3 | 4.0 s | A heavy copper and steel slam hits with a bright metallic attack and deep warehouse tail |
 | Iron Bell Crate Slam.mp3 | 4.0 s | A heavy iron bell and a timber crate strike together in a deep, sharp cinematic impact |
 | Iron Cage Clang Impact.mp3 | 3.0 s | A single hollow iron clang rings out with a thin rattling tail in a narrow room |
+| Iron Chain Clink Strike.mp3 | 4.0 s | A black iron chain link knocks sharply against hard stone, leaving a short metallic ring |
 | Iron Chain Snap.mp3 | 3.5 s | Heavy iron chain snapping taut and breaking apart with a sharp metallic crack |
 | Iron Chain Steel Floor Drop.mp3 | 3.0 s | A heavy iron chain drops onto a steel floor plate with a sharp metallic clang |
 | Iron Gate Slam Boom.mp3 | 5.0 s | A large iron gate slams shut with a forged metal boom that echoes across a yard |
